@@ -900,6 +900,13 @@
       "sent": 1,
       "failed_feeds": [],
       "problem": null
+    },
+    {
+      "date": "2026-11-29T11:11:49.389624+00:00",
+      "claude_ok": true,
+      "sent": 0,
+      "failed_feeds": [],
+      "problem": null
     }
   ],
   "feedback": [
@@ -927,13 +934,11 @@
     ]
   },
   "last_run": {
-    "at": "2026-11-29T05:28:15.633032+00:00",
+    "at": "2026-11-29T11:11:49.389624+00:00",
     "dry_run": false,
-    "candidates": 439,
-    "scored": 40,
-    "changes": [
-      "sent (exploring Dylan Patel, score 84): TBPN / \"Jensen Huang's Exit Could Change the AI Industry Forever\" - Dylan Patel"
-    ],
+    "candidates": 433,
+    "scored": 3,
+    "changes": [],
     "errors": []
   },
   "checkin_meta": {

@@ -4224,15 +4224,15 @@
     "score": 58,
     "category": "business",
     "filler": false,
-    "reason": "Merchant cash advances are a fraud-adjacent, under-regulated finance story; NPR reporter Alina Selyukh explains it well, though it's only loosely on your core topics.",
-    "scored_at": "2026-11-22T11:05:29.841351+00:00"
+    "reason": "A fraud-adjacent look at the merchant cash advance industry, an unregulated corner of finance that fits your business and crime-as-economics interests.",
+    "scored_at": "2026-11-29T11:11:49.389624+00:00"
   },
   "21802ca578b9": {
-    "score": 22,
+    "score": 25,
     "category": "news",
     "filler": false,
-    "reason": "Domestic political focus-group analysis with Jon Favreau; not a topic you follow and far from your core interests.",
-    "scored_at": "2026-11-22T11:05:29.841351+00:00"
+    "reason": "Partisan US politics focus-group analysis; it falls outside your topics and isn't a major event explained well.",
+    "scored_at": "2026-11-29T11:11:49.389624+00:00"
   },
   "07d57f4fb0a6": {
     "score": 35,
@@ -5388,5 +5388,12 @@
     "filler": false,
     "reason": "Tim Dillon on boomers, AI worries and Jensen Huang's return. It's comedy with an ideas bent, close to Nick Mullen's circle.",
     "scored_at": "2026-11-29T05:28:15.633032+00:00"
+  },
+  "f42b642d2739": {
+    "score": 40,
+    "category": "news",
+    "filler": false,
+    "reason": "Well-reported NPR feature, but it's a cultural-politics story outside your core interests, so only a modest fit.",
+    "scored_at": "2026-11-29T11:11:49.389624+00:00"
   }
 }
