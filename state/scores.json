@@ -3241,11 +3241,11 @@
     "scored_at": "2026-11-27T11:14:17.812523+00:00"
   },
   "6799a207b219": {
-    "score": 58,
+    "score": 40,
     "category": "big_ideas",
     "filler": false,
-    "reason": "Cal Newport on flourishing in a technological world is short and on theme, but it mostly promotes his book.",
-    "scored_at": "2026-11-19T12:21:10.365547+00:00"
+    "reason": "Short promo-style episode about Cal Newport's new book. Mildly interesting but not essential.",
+    "scored_at": "2026-11-29T05:28:15.633032+00:00"
   },
   "f7f22dd76b83": {
     "score": 70,
@@ -3528,11 +3528,11 @@
     "scored_at": "2026-11-20T10:25:22.363901+00:00"
   },
   "5f6d082f0f04": {
-    "score": 70,
+    "score": 72,
     "category": "comedy",
     "filler": false,
-    "reason": "Stavros Halkias in a trivia game with Ike Barinholtz; fun, though long and lighter than his deeper interviews.",
-    "scored_at": "2026-11-20T10:25:22.363901+00:00"
+    "reason": "Stavros Halkias in a fun quiz format with Ike Barinholtz. Good for a Stavvy fan.",
+    "scored_at": "2026-11-29T05:28:15.633032+00:00"
   },
   "53bbbc99d5b4": {
     "score": 84,
@@ -3570,81 +3570,81 @@
     "scored_at": "2026-11-20T10:25:22.363901+00:00"
   },
   "fe6317c52652": {
-    "score": 42,
-    "category": "other",
+    "score": 45,
+    "category": "big_ideas",
     "filler": false,
-    "reason": "Only a short third-party breakdown of a Tim Dillon take on generations; thin and not core.",
-    "scored_at": "2026-11-20T10:25:22.363901+00:00"
+    "reason": "A short commentary breakdown of Tim Dillon's generational-wealth rant. It's secondhand and thin.",
+    "scored_at": "2026-11-29T05:28:15.633032+00:00"
   },
   "068963255948": {
-    "score": 50,
+    "score": 72,
     "category": "healthcare",
     "filler": false,
-    "reason": "Cardiac surgeon Jo Chikwe on leadership is healthcare-adjacent but light on AI or strategy.",
-    "scored_at": "2026-11-20T10:25:22.363901+00:00"
+    "reason": "Cardiac surgery chair Jo Chikwe talks leadership with Eric Topol. A deep expert with a healthcare-system angle.",
+    "scored_at": "2026-11-29T05:28:15.633032+00:00"
   },
   "5ffc56e9b573": {
     "score": 66,
-    "category": "ai",
+    "category": "comedy",
     "filler": false,
-    "reason": "Tim Dillon on Jensen Huang, Chinese spies and humanoids; comedic take on AI and China.",
-    "scored_at": "2026-11-20T10:25:22.363901+00:00"
+    "reason": "Tim Dillon on the NVIDIA and Jensen Huang saga and Chinese spies. It's comedic, with AI and China themes.",
+    "scored_at": "2026-11-29T05:28:15.633032+00:00"
   },
   "ec7d6445d440": {
-    "score": 85,
+    "score": 84,
     "category": "ai",
     "filler": false,
-    "reason": "Ethan Mollick on where AI is headed, with his new book Co-Existence; strong on AI and work.",
-    "scored_at": "2026-11-20T10:25:22.363901+00:00"
+    "reason": "Ethan Mollick, Wharton's leading AI-and-work voice, on where AI stands now, with a healthcare-minded interviewer in Eric Topol.",
+    "scored_at": "2026-11-29T05:28:15.633032+00:00"
   },
   "9c355867869d": {
-    "score": 50,
+    "score": 55,
     "category": "comedy",
     "filler": false,
-    "reason": "Tim Dillon on the midterms and data centers; funny but political headlines, not your core.",
-    "scored_at": "2026-11-20T10:25:22.363901+00:00"
+    "reason": "Tim Dillon on the midterms and data centers is a comedian riffing on ideas, but heavy on politics.",
+    "scored_at": "2026-11-29T05:28:15.633032+00:00"
   },
   "56f9c4879996": {
-    "score": 48,
+    "score": 42,
     "category": "comedy",
     "filler": false,
-    "reason": "Tim Dillon's weekly rant, with some robots and Hegseth; entertaining but loosely on your topics.",
-    "scored_at": "2026-11-20T10:25:22.363901+00:00"
+    "reason": "Tim Dillon's Halloween rant touches on Hegseth and robots, but mostly a loose news riff.",
+    "scored_at": "2026-11-29T05:28:15.633032+00:00"
   },
   "fcae6afc5f5b": {
-    "score": 55,
+    "score": 58,
     "category": "healthcare",
     "filler": false,
-    "reason": "Vadim Gladyshev on the science of aging; interesting, but biology rather than health strategy or AI.",
-    "scored_at": "2026-11-20T10:25:22.363901+00:00"
+    "reason": "Vadim Gladyshev is a top aging researcher with deep expertise, though the topic is science rather than health strategy.",
+    "scored_at": "2026-11-29T05:28:15.633032+00:00"
   },
   "cc1f8520ad91": {
-    "score": 52,
+    "score": 40,
     "category": "comedy",
     "filler": false,
-    "reason": "Tim Dillon on The Fighter & The Kid; a loose comedy hang with a Fan Favorite rerun feel.",
-    "scored_at": "2026-11-20T10:25:22.363901+00:00"
+    "reason": "Tim Dillon on a bro-chat show is mostly Long Island banter and light on ideas.",
+    "scored_at": "2026-11-29T05:28:15.633032+00:00"
   },
   "a9e11198cba0": {
-    "score": 48,
+    "score": 38,
     "category": "comedy",
     "filler": false,
-    "reason": "Tim Dillon on Ukraine, France and MAGA; funny but a weekly headline riff.",
-    "scored_at": "2026-11-20T10:25:22.363901+00:00"
+    "reason": "Tim Dillon on Vivek, French riots and MAGA is a news-roundup riff with no strong hook.",
+    "scored_at": "2026-11-29T05:28:15.633032+00:00"
   },
   "aff959d8bad9": {
-    "score": 42,
+    "score": 36,
     "category": "comedy",
     "filler": false,
-    "reason": "Tim Dillon's weekly riff, mostly political gossip and Crumbl; not core.",
-    "scored_at": "2026-11-20T10:25:22.363901+00:00"
+    "reason": "Tim Dillon on Trump staffers and Crumbl cookies is a headline roundup, not your strongest fit.",
+    "scored_at": "2026-11-29T05:28:15.633032+00:00"
   },
   "53666a545f71": {
-    "score": 42,
+    "score": 35,
     "category": "comedy",
     "filler": false,
-    "reason": "Tim Dillon's weekly riff on headlines and Diddy; only loosely connected to your interests.",
-    "scored_at": "2026-11-20T10:25:22.363901+00:00"
+    "reason": "Tim Dillon on a Russian plague and Diddy is a headline riff, a loose fit for your tastes.",
+    "scored_at": "2026-11-29T05:28:15.633032+00:00"
   },
   "82dadfcb9a69": {
     "score": 78,
@@ -3654,11 +3654,11 @@
     "scored_at": "2026-11-20T10:25:22.363901+00:00"
   },
   "cf29c6fa19a9": {
-    "score": 40,
+    "score": 35,
     "category": "comedy",
     "filler": false,
-    "reason": "Tim Dillon on the Cornell 7 and an execution; weekly headline riff, off your main topics.",
-    "scored_at": "2026-11-20T10:25:22.363901+00:00"
+    "reason": "Tim Dillon on the Cornell 7 and Bari Weiss is a headline riff, a loose fit for your tastes.",
+    "scored_at": "2026-11-29T05:28:15.633032+00:00"
   },
   "f59fb0e1c891": {
     "score": 44,
@@ -3913,11 +3913,11 @@
     "scored_at": "2026-11-21T10:07:44.700155+00:00"
   },
   "6568afdbba65": {
-    "score": 74,
-    "category": "ai",
+    "score": 82,
+    "category": "geopolitics",
     "filler": false,
-    "reason": "Dylan Patel of SemiAnalysis on Jensen Huang's exit and the China chip access fight.",
-    "scored_at": "2026-11-21T10:07:44.700155+00:00"
+    "reason": "Dylan Patel of SemiAnalysis and Jordan Schneider on Nvidia, chip export laws and China: AI meets great-power strategy.",
+    "scored_at": "2026-11-29T05:28:15.633032+00:00"
   },
   "57f47073da16": {
     "score": 68,
@@ -4018,18 +4018,18 @@
     "scored_at": "2026-11-21T10:07:44.700155+00:00"
   },
   "e474dd8242c8": {
-    "score": 48,
+    "score": 38,
     "category": "business",
     "filler": false,
-    "reason": "Short, clear take on the Japan bubble and market valuations; useful but not central to your interests.",
-    "scored_at": "2026-11-22T05:22:30.870000+00:00"
+    "reason": "Short market-history explainer on Japan's lost decades. Mildly relevant, but generic investing content.",
+    "scored_at": "2026-11-29T05:28:15.633032+00:00"
   },
   "934d18d153ba": {
-    "score": 40,
+    "score": 42,
     "category": "news",
     "filler": false,
-    "reason": "Daily headline roundup, though the AI stock drop and Medicaid rules touch your areas.",
-    "scored_at": "2026-11-22T05:22:30.870000+00:00"
+    "reason": "Daily headline roundup that touches the AI bubble and Medicaid. Not a major event explained in depth.",
+    "scored_at": "2026-11-29T05:28:15.633032+00:00"
   },
   "c9fce8e3fb9f": {
     "score": 93,
@@ -4042,22 +4042,22 @@
     "score": 76,
     "category": "comedy",
     "filler": false,
-    "reason": "Fresh Kevin Ryan and H. Foley Patreon-questions episode, the Are You Garbage? format you like.",
-    "scored_at": "2026-11-22T05:22:30.870000+00:00"
+    "reason": "Kevin Ryan and H. Foley in their usual Patreon-questions format. Reliable laughs for chores.",
+    "scored_at": "2026-11-29T05:28:15.633032+00:00"
   },
   "35e1bd56c10c": {
-    "score": 66,
-    "category": "comedy",
-    "filler": false,
-    "reason": "Kevin and Foley with comic Crystal Marie Denha; a looser, guest-driven hang.",
-    "scored_at": "2026-11-22T05:22:30.870000+00:00"
-  },
-  "f18f37720db1": {
     "score": 72,
     "category": "comedy",
     "filler": false,
-    "reason": "Core Are You Garbage? family episode with Kevin and Foley answering listener questions.",
-    "scored_at": "2026-11-22T05:22:30.870000+00:00"
+    "reason": "Are You Garbage with stand-up Crystal Marie Denha. Solid comedy hang from your hosts.",
+    "scored_at": "2026-11-29T05:28:15.633032+00:00"
+  },
+  "f18f37720db1": {
+    "score": 74,
+    "category": "comedy",
+    "filler": false,
+    "reason": "Kevin Ryan and H. Foley answering listener questions. Easy, funny chore listening.",
+    "scored_at": "2026-11-29T05:28:15.633032+00:00"
   },
   "adc9a297511a": {
     "score": 60,
@@ -4067,53 +4067,53 @@
     "scored_at": "2026-11-22T05:22:30.870000+00:00"
   },
   "41ff0e12814e": {
-    "score": 69,
+    "score": 80,
     "category": "comedy",
     "filler": false,
-    "reason": "Sam Tallent, a Stavvy's World alum, with Kevin and Foley; likely a funny hang.",
-    "scored_at": "2026-11-22T05:22:30.870000+00:00"
+    "reason": "Sam Tallent, a Stavvy's World regular you liked, joins Are You Garbage for a long, funny hang.",
+    "scored_at": "2026-11-29T05:28:15.633032+00:00"
   },
   "4dab91529f0d": {
-    "score": 63,
+    "score": 70,
     "category": "comedy",
     "filler": false,
-    "reason": "Colum Tyrrell joins Kevin and Foley for a casual comedy hang.",
-    "scored_at": "2026-11-22T05:22:30.870000+00:00"
+    "reason": "Are You Garbage with comic Colum Tyrrell. Good fit with your comedy taste.",
+    "scored_at": "2026-11-29T05:28:15.633032+00:00"
   },
   "59e87aaae5b3": {
-    "score": 71,
+    "score": 72,
     "category": "comedy",
     "filler": false,
-    "reason": "Kevin and Foley answering Patreon questions, the standard Are You Garbage? episode.",
-    "scored_at": "2026-11-22T05:22:30.870000+00:00"
+    "reason": "A core Kevin Ryan and H. Foley family episode. Dependable comedy slot.",
+    "scored_at": "2026-11-29T05:28:15.633032+00:00"
   },
   "4dcaf50e0292": {
-    "score": 71,
+    "score": 68,
     "category": "comedy",
     "filler": false,
-    "reason": "Kevin and Foley answering Patreon questions, the standard Are You Garbage? episode.",
-    "scored_at": "2026-11-22T05:22:30.870000+00:00"
+    "reason": "Another Kevin Ryan and H. Foley listener-questions episode. Fun, though a few weeks old.",
+    "scored_at": "2026-11-29T05:28:15.633032+00:00"
   },
   "11f4b7bfe10f": {
-    "score": 67,
+    "score": 72,
     "category": "comedy",
     "filler": false,
-    "reason": "Tom Thakkar, another Stavvy's World regular, with Kevin and Foley.",
-    "scored_at": "2026-11-22T05:22:30.870000+00:00"
+    "reason": "Tom Thakkar, who has been on Stavvy's World, joins Are You Garbage. A good comedy hang.",
+    "scored_at": "2026-11-29T05:28:15.633032+00:00"
   },
   "eece2c38af96": {
-    "score": 70,
+    "score": 66,
     "category": "comedy",
     "filler": false,
-    "reason": "Kevin and Foley answering Patreon questions, the standard Are You Garbage? episode.",
-    "scored_at": "2026-11-22T05:22:30.870000+00:00"
+    "reason": "Kevin Ryan and H. Foley in their usual format. Fine, but a month old.",
+    "scored_at": "2026-11-29T05:28:15.633032+00:00"
   },
   "fcb6855d3b43": {
-    "score": 70,
+    "score": 65,
     "category": "comedy",
     "filler": false,
-    "reason": "Kevin and Foley answering Patreon questions, the standard Are You Garbage? episode.",
-    "scored_at": "2026-11-22T05:22:30.870000+00:00"
+    "reason": "Kevin Ryan and H. Foley riffing on Gatorade flavors. Light comedy filler for chores.",
+    "scored_at": "2026-11-29T05:28:15.633032+00:00"
   },
   "b0da135d4dd2": {
     "score": 63,
@@ -5297,5 +5297,96 @@
     "filler": false,
     "reason": "A self-help motivation episode; Alain de Botton is only a clip.",
     "scored_at": "2026-11-28T11:10:34.624160+00:00"
+  },
+  "fec8be8c0663": {
+    "score": 28,
+    "category": "business",
+    "filler": false,
+    "reason": "Personal-finance retirement advice. It's off your core topics and not especially deep.",
+    "scored_at": "2026-11-29T05:28:15.633032+00:00"
+  },
+  "960d0b4d8f93": {
+    "score": 45,
+    "category": "news",
+    "filler": false,
+    "reason": "A short brief on the Congress/NVIDIA hearing with some AI angle. It's a daily roundup, so only a modest fit.",
+    "scored_at": "2026-11-29T05:28:15.633032+00:00"
+  },
+  "ac7e3a6bc0bf": {
+    "score": 40,
+    "category": "other",
+    "filler": false,
+    "reason": "Strong Diary of a CEO guest, but cybersecurity and privacy tips fall outside your interests.",
+    "scored_at": "2026-11-29T05:28:15.633032+00:00"
+  },
+  "62ae749b0d80": {
+    "score": 48,
+    "category": "big_ideas",
+    "filler": true,
+    "reason": "A 12-minute clip on Sam Harris and Jordan Peterson. It's a clip, not a full conversation.",
+    "scored_at": "2026-11-29T05:28:15.633032+00:00"
+  },
+  "e57e8bc2a36c": {
+    "score": 22,
+    "category": "other",
+    "filler": false,
+    "reason": "Fringe pyramids-and-entities talk. It only touches consciousness in a pseudoscientific way.",
+    "scored_at": "2026-11-29T05:28:15.633032+00:00"
+  },
+  "d6f4eb88bd80": {
+    "score": 52,
+    "category": "comedy",
+    "filler": true,
+    "reason": "Thanksgiving compilation with a Stavros Halkias segment. Mostly a clips bonus, so only a light pick.",
+    "scored_at": "2026-11-29T05:28:15.633032+00:00"
+  },
+  "f4871b276c5a": {
+    "score": 42,
+    "category": "comedy",
+    "filler": false,
+    "reason": "Short comedy news bit on Stavros Halkias voicing a sports radio host in GTA VI. Mostly trivia.",
+    "scored_at": "2026-11-29T05:28:15.633032+00:00"
+  },
+  "7fabf001c793": {
+    "score": 32,
+    "category": "big_ideas",
+    "filler": false,
+    "reason": "A self-improvement take on the 48 Laws of Power. It's pop psychology and light on depth.",
+    "scored_at": "2026-11-29T05:28:15.633032+00:00"
+  },
+  "ed50b1a6ec17": {
+    "score": 15,
+    "category": "other",
+    "filler": false,
+    "reason": "Manifestation and vibrational-frequency content. It doesn't match your interests.",
+    "scored_at": "2026-11-29T05:28:15.633032+00:00"
+  },
+  "72199112e075": {
+    "score": 45,
+    "category": "big_ideas",
+    "filler": false,
+    "reason": "A short Cal Newport episode with Brad Stulberg on a deep life. Decent, but it's about a pop star.",
+    "scored_at": "2026-11-29T05:28:15.633032+00:00"
+  },
+  "9227189373ef": {
+    "score": 38,
+    "category": "sports",
+    "filler": true,
+    "reason": "Friendsgiving clip compilation of sports talk. Stavros and Pablo Torre appear only in snippets.",
+    "scored_at": "2026-11-29T05:28:15.633032+00:00"
+  },
+  "3f1b11203651": {
+    "score": 68,
+    "category": "big_ideas",
+    "filler": false,
+    "reason": "Sam Harris on TRIGGERnometry, discussing politics after the midterms. A long conversation, but one you'd likely enjoy.",
+    "scored_at": "2026-11-29T05:28:15.633032+00:00"
+  },
+  "b98fe82f066c": {
+    "score": 68,
+    "category": "comedy",
+    "filler": false,
+    "reason": "Tim Dillon on boomers, AI worries and Jensen Huang's return. It's comedy with an ideas bent, close to Nick Mullen's circle.",
+    "scored_at": "2026-11-29T05:28:15.633032+00:00"
   }
 }

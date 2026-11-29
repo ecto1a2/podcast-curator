@@ -61,7 +61,7 @@
         "tier": 2,
         "reason": "SemiAnalysis founder; AI chips and China, fits Dwarkesh and ChinaTalk",
         "added": "2026-11-25T12:53:11.438116+00:00",
-        "hits": 0,
+        "hits": 1,
         "kept": false
       },
       {
@@ -893,6 +893,13 @@
       "sent": 0,
       "failed_feeds": [],
       "problem": null
+    },
+    {
+      "date": "2026-11-29T05:28:15.633032+00:00",
+      "claude_ok": true,
+      "sent": 1,
+      "failed_feeds": [],
+      "problem": null
     }
   ],
   "feedback": [
@@ -920,11 +927,13 @@
     ]
   },
   "last_run": {
-    "at": "2026-11-28T11:10:34.624160+00:00",
+    "at": "2026-11-29T05:28:15.633032+00:00",
     "dry_run": false,
-    "candidates": 412,
-    "scored": 27,
-    "changes": [],
+    "candidates": 439,
+    "scored": 40,
+    "changes": [
+      "sent (exploring Dylan Patel, score 84): TBPN / \"Jensen Huang's Exit Could Change the AI Industry Forever\" - Dylan Patel"
+    ],
     "errors": []
   },
   "checkin_meta": {
@@ -963,6 +972,30 @@
         "C": "Acquired: long company deep dives on strategy, moats, and operators."
       },
       "terms": []
+    },
+    "4": {
+      "picks": [
+        "Ground Truths: Michael Lewis: The NIH “Murder Mystery,” DOGE, and Our Government Immune System",
+        "ChinaTalk: Emergency Pod: Jensen Back",
+        "Conversations with Tyler: Moxie Marlinspike on Cryptography, Privacy, and Mass Surveillance",
+        "The Diary Of A CEO with Steven Bartlett: 90 Million People: Why Iran Is The Most Incompetent War In Human History",
+        "The Journal.: Why Anthropic’s IPO Didn’t Stop the Tech Selloff",
+        "Whiskey Ginger with Andrew Santino: Kevin Ryan & H. Foley Are American Garbage | Whiskey Ginger",
+        "TBPN: \"Jensen Huang's Exit Could Change the AI Industry Forever\" - Dylan Patel"
+      ],
+      "poll": {
+        "A": "Acquired: deep-dive histories of great companies, their strategy, and their operators.",
+        "B": "Odd Lots: Bloomberg's specialist guests explain markets, supply chains, and how the economy works.",
+        "C": "The Readout Loud: STAT's weekly take on health policy, biotech, and health system strategy."
+      },
+      "terms": [
+        "Dylan Patel",
+        "Ben Thompson Stratechery",
+        "Robert Wachter",
+        "Daniel Kokotajlo",
+        "Nonzero with Robert Wright"
+      ]
     }
-  }
+  },
+  "last_checkin_at": "2026-11-29T05:28:15.633032+00:00"
 }

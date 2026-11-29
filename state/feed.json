@@ -390,6 +390,29 @@
       "explore_reason": null,
       "added_at": "2026-11-28T05:24:53.492757+00:00",
       "kind": "discovery"
+    },
+    {
+      "id": "7abe6302c43e",
+      "show": "TBPN",
+      "title": "\"Jensen Huang's Exit Could Change the AI Industry Forever\" - Dylan Patel",
+      "audio_url": "https://media.transistor.fm/47eb0612/fb276dfe.mp3",
+      "audio_type": "audio/mpeg",
+      "published": "2026-11-12T21:18:28Z",
+      "minutes": 31,
+      "description": "This is our full interview with Dylan Patel. We discuss how Jensen Huang's resignation could reshape NVIDIA's role as the central bank of AI, who could replace Jensen as CEO, how Chinese AI labs are reacting, the future of US chip export restrictions, and what Jensen's departure means for venture capital and AI startups. TBPN is made possible by:Ramp - https://ramp.comPublic - https://public.comCisco - https://www.cisco.comConsole - https://www.console.comCrowdStrike - https://www.crowdstrike.comFigma - https://www.figma.comMongoDB - https://www.mongodb.comNYSE - https://www.nyse.comRailway - ",
+      "link": "https://podcasts.apple.com/us/podcast/jensen-huangs-exit-could-change-the-ai-industry/id1772360235?i=1000801585139&uo=4",
+      "guid": "131759f5-978d-4cff-808f-657edc421a97",
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/99/84/a7/9984a7e8-dac6-2443-6d95-318ae77caafc/mza_9854503328533128043.jpg/600x600bb.jpg",
+      "source": "explore",
+      "score": 84,
+      "category": "ai",
+      "reason": "Dylan Patel of SemiAnalysis on Jensen's exit, chip export controls, and Chinese labs; focused and 31 minutes.",
+      "buzz": null,
+      "buzz_note": null,
+      "explore_term": "Dylan Patel",
+      "explore_reason": "SemiAnalysis founder; AI chips and China, fits Dwarkesh and ChinaTalk",
+      "added_at": "2026-11-29T05:28:15.633032+00:00",
+      "kind": "discovery"
     }
   ],
   "history": [
@@ -620,6 +643,19 @@
       "added_at": "2026-11-28T05:24:53.492757+00:00",
       "removed_at": null,
       "explore_term": null
+    },
+    {
+      "id": "7abe6302c43e",
+      "show": "TBPN",
+      "title": "\"Jensen Huang's Exit Could Change the AI Industry Forever\" - Dylan Patel",
+      "source": "explore",
+      "category": "ai",
+      "score": 84,
+      "minutes": 31,
+      "kind": "discovery",
+      "added_at": "2026-11-29T05:28:15.633032+00:00",
+      "removed_at": null,
+      "explore_term": "Dylan Patel"
     }
   ]
 }
