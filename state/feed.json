@@ -436,6 +436,52 @@
       "explore_reason": null,
       "added_at": "2026-11-30T05:42:46.889495+00:00",
       "kind": "discovery"
+    },
+    {
+      "id": "4830c9ba0557",
+      "show": "Pardon My Take",
+      "title": "NFL Week 12, Fastest 2 Minutes, Every Game From Thanksgiving Through Sunday, Aaron Rodgers Burned It All Down Plus Who's Back Of The Week",
+      "audio_url": "https://dts.podtrac.com/redirect.mp3/landmark-dynamic.barstoolsports.com/stream/v2/VEIFrYem4aclKUrTQ4T3qU1k/audio.mp3?v=2&etag=eccbc87e",
+      "audio_type": "audio/mpeg",
+      "published": "2026-11-30T06:55:36+00:00",
+      "minutes": 187,
+      "description": "NFL Week 12, we start with fastest 2 minutes then talk every game going back to Wednesday night (00:00:00-00:12:24) Rams 26, Packers 13 (00:14:19-00:26:21) Bears 39, Lions 35 (00:26:21-00:36:10) Eagles 39, Cowboys 38 (00:36:10-00:53:07) Bills 13, Chiefs 10 (00:53:07-01:04:30) Steelers 27, Broncos 5 (01:04:30-01:28:21) Texans 26, Ravens 23 (01:28:21-01:35:39) Vikings 28, Falcons 14 (01:35:39-01:40:59) Giants 34, Colts 30 (01:40:59-01:47:27) Jaguars 37, Titans 20 (01:47:27-01:52:44) Bengals 19, Saints 9 (01:52:44-02:00:00) Jets 23, Dolphins 12 (02:00:00-02:08:32) Patriots 35, Chargers 10 (02:08:",
+      "link": "https://www.barstoolsports.com/shows/pardon-my-take",
+      "guid": "bb990cad-d60f-4452-960b-f5c2d64eedb4",
+      "image": "https://chumley.barstoolsports.com/union/2026/11/30/Thanksgiving-PMT-DK.835f947e.jpg?crop=3000%3A3000%2Csmart&format=jpeg",
+      "source": "core",
+      "score": 88,
+      "category": "sports",
+      "reason": "Your Monday Pardon My Take, covering every Thanksgiving-weekend game plus Aaron Rodgers fallout.",
+      "buzz": null,
+      "buzz_note": null,
+      "explore_term": null,
+      "explore_reason": null,
+      "added_at": "2026-11-30T11:29:10.817696+00:00",
+      "kind": "regular"
+    },
+    {
+      "id": "2e93d7829c9d",
+      "show": "Stavvy's World",
+      "title": "#209 - Bobby Lee",
+      "audio_url": "https://dts.podtrac.com/redirect.mp3/stitcher.simplecastaudio.com/277e9722-3dd2-44dc-b189-37dfd9736e71/episodes/e84ea93e-ca45-470b-9c9b-a8fc97fac22b/audio/128/default.mp3?aid=rss_feed&awCollectionId=277e9722-3dd2-44dc-b189-37dfd9736e71&awEpisodeId=e84ea93e-ca45-470b-9c9b-a8fc97fac22b&feed=Fa0PP4fl",
+      "audio_type": "audio/mpeg",
+      "published": "2026-11-30T11:00:00+00:00",
+      "minutes": 113,
+      "description": "Bobby Lee joins the pod to discuss his debut special \"Finally\" (out now on Hulu), the FAA shutdown, getting dubbed when he tried to do a spot at a club, getting offered to take over Ms. Swan when he joined Mad TV, being accepted by the youth, coping with insecurity, and much more. Bobby and Stav help callers including a guy who regrets opening up his marriage with his beautiful wife, and a man whose homeless brother completely trashed his home while housesitting. Watch Bobby Lee: Finally on Hulu: https://www.hulu.com/movie/bobby-lee-finally-60fd7130-dca6-4d2f-99a2-bdfa0accbf81 Follow Bobby Lee",
+      "link": "https://siriusxm.com",
+      "guid": "fbbadf4e-bd80-498a-b50c-0df241c9c6e6",
+      "image": "https://image.simplecastcdn.com/images/4c14138e-3e80-4101-a475-f4f13d910023/b9f921c4-057f-41fc-98cb-638e760ad6cf/3000x3000/sxm-cover-stavvys-world-3000x3000-final.jpg?aid=rss_feed",
+      "source": "core",
+      "score": 93,
+      "category": "comedy",
+      "reason": "Core Stavvy's World with Bobby Lee, plus callers; auto-send show with a comedian you've enjoyed elsewhere.",
+      "buzz": null,
+      "buzz_note": null,
+      "explore_term": null,
+      "explore_reason": null,
+      "added_at": "2026-11-30T11:29:10.817696+00:00",
+      "kind": "regular"
     }
   ],
   "history": [
@@ -692,6 +738,34 @@
       "added_at": "2026-11-30T05:42:46.889495+00:00",
       "removed_at": null,
       "explore_term": null
+    },
+    {
+      "id": "4830c9ba0557",
+      "show": "Pardon My Take",
+      "title": "NFL Week 12, Fastest 2 Minutes, Every Game From Thanksgiving Through Sunday, Aaron Rodgers Burned It All Down Plus Who's Back Of The Week",
+      "source": "core",
+      "category": "sports",
+      "score": 88,
+      "minutes": 187,
+      "kind": "regular",
+      "added_at": "2026-11-30T11:29:10.817696+00:00",
+      "removed_at": null,
+      "explore_term": null,
+      "rule_key": "Pardon My Take|2026-11-30"
+    },
+    {
+      "id": "2e93d7829c9d",
+      "show": "Stavvy's World",
+      "title": "#209 - Bobby Lee",
+      "source": "core",
+      "category": "comedy",
+      "score": 93,
+      "minutes": 113,
+      "kind": "regular",
+      "added_at": "2026-11-30T11:29:10.817696+00:00",
+      "removed_at": null,
+      "explore_term": null,
+      "rule_key": "Stavvy's World|2e93d7829c9d"
     }
   ]
 }

@@ -4403,81 +4403,81 @@
     "scored_at": "2026-11-23T11:22:05.930736+00:00"
   },
   "d53976427de8": {
-    "score": 45,
+    "score": 40,
     "category": "news",
     "filler": false,
-    "reason": "A quick news roundup. The AI economy segment is relevant, but it's a daily headline show.",
-    "scored_at": "2026-11-23T11:22:05.930736+00:00"
+    "reason": "Daily news roundup, a week old; the AI-economy segment is the only relevant piece.",
+    "scored_at": "2026-11-30T11:29:10.817696+00:00"
   },
   "2c2237dffa91": {
     "score": 72,
     "category": "systems",
     "filler": false,
-    "reason": "Darryl Campbell, author of Fatal Abstraction, explains how a single router failure grounded US flights. It's a strong systems-failure story.",
-    "scored_at": "2026-11-23T11:22:05.930736+00:00"
+    "reason": "Darryl Campbell, author of Fatal Abstraction, explains how a single router failure caused the ground stop; strong systems-failure lens.",
+    "scored_at": "2026-11-30T11:29:10.817696+00:00"
   },
   "9cbabeb65240": {
-    "score": 62,
+    "score": 55,
     "category": "business",
     "filler": false,
-    "reason": "Covers the AI bubble and Anthropic's IPO. You wanted less Prof G, so it's only a moderate pick.",
-    "scored_at": "2026-11-23T11:22:05.930736+00:00"
+    "reason": "Galloway on the AI selloff and the Anthropic IPO; relevant, but you're saturated on markets.",
+    "scored_at": "2026-11-30T11:29:10.817696+00:00"
   },
   "de20ab8cef01": {
-    "score": 35,
+    "score": 22,
     "category": "other",
     "filler": false,
-    "reason": "A resilience conversation with a shark attack survivor. It's well made but off your core topics.",
-    "scored_at": "2026-11-23T11:22:05.930736+00:00"
+    "reason": "Shark-attack resilience story; not a topic you prioritize.",
+    "scored_at": "2026-11-30T11:29:10.817696+00:00"
   },
   "08d8d8d71d3a": {
-    "score": 74,
+    "score": 68,
     "category": "healthcare",
     "filler": false,
-    "reason": "Hone Health CEO Saad Alam on a $228M raise and a digital health push into drug development.",
-    "scored_at": "2026-11-23T11:22:05.930736+00:00"
+    "reason": "Hone Health CEO Saad Alam on a $228M raise and a longevity platform; digital health strategy.",
+    "scored_at": "2026-11-30T11:29:10.817696+00:00"
   },
   "e81544e2a97d": {
+    "score": 74,
+    "category": "ai",
+    "filler": false,
+    "reason": "Economist on AI apparently solving the Riemann hypothesis; short, and AI-focused.",
+    "scored_at": "2026-11-30T11:29:10.817696+00:00"
+  },
+  "29d62b1b0490": {
     "score": 66,
     "category": "ai",
     "filler": false,
-    "reason": "AI reportedly proves the Riemann hypothesis. It's a short, well-explained AI story from The Economist.",
-    "scored_at": "2026-11-23T11:22:05.930736+00:00"
-  },
-  "29d62b1b0490": {
-    "score": 58,
-    "category": "ai",
-    "filler": false,
-    "reason": "Scott Galloway on whether AI creates more jobs than it destroys. It's relevant and short, but Prof G is heavy for you already.",
-    "scored_at": "2026-11-23T11:22:05.930736+00:00"
+    "reason": "Short Galloway episode on whether AI creates more jobs than it destroys; AI and work.",
+    "scored_at": "2026-11-30T11:29:10.817696+00:00"
   },
   "e8a1f8e317c6": {
-    "score": 38,
+    "score": 45,
     "category": "comedy",
     "filler": false,
-    "reason": "A Bad Friends Friendsgiving episode. It's comedy, but not one of your named comedians.",
-    "scored_at": "2026-11-23T11:22:05.930736+00:00"
+    "reason": "Bad Friends Friendsgiving; a comedy podcast, but not among your favorite comedians.",
+    "scored_at": "2026-11-30T11:29:10.817696+00:00"
   },
   "447ef6b71442": {
-    "score": 80,
+    "score": 86,
     "category": "geopolitics",
     "filler": false,
-    "reason": "Afra Wang on China's vibecoding boom and its AI optimism. It joins AI, China and economics.",
-    "scored_at": "2026-11-23T11:22:05.930736+00:00"
+    "reason": "Odd Lots with Afra Wang on China's AI enthusiasm; combines AI, China, and economics, all topics you asked for.",
+    "scored_at": "2026-11-30T11:29:10.817696+00:00"
   },
   "0fbd3206fb1f": {
-    "score": 55,
+    "score": 60,
     "category": "comedy",
     "filler": false,
-    "reason": "Bill Maher with Ann Wilson of Heart. Club Random is a favorite, but this is a music-heavy episode.",
-    "scored_at": "2026-11-23T11:22:05.930736+00:00"
+    "reason": "Club Random with Ann Wilson; Bill Maher's format, but the music focus is less your lane.",
+    "scored_at": "2026-11-30T11:29:10.817696+00:00"
   },
   "6d8a51be2c86": {
-    "score": 78,
+    "score": 80,
     "category": "business",
     "filler": false,
-    "reason": "Steve Eisman, who called the 2008 crash, on the AI bubble and markets. A strong guest on a Diary of a CEO episode.",
-    "scored_at": "2026-11-23T11:22:05.930736+00:00"
+    "reason": "Steve Eisman, the investor from The Big Short, on AI-driven bubble risk; strong guest on a topic you care about.",
+    "scored_at": "2026-11-30T11:29:10.817696+00:00"
   },
   "748017364967": {
     "score": 68,
@@ -5465,5 +5465,110 @@
     "filler": false,
     "reason": "Connie Lehman on Clairity's AI that reads breast cancer risk from a mammogram.",
     "scored_at": "2026-11-30T05:42:46.889495+00:00"
+  },
+  "2e93d7829c9d": {
+    "score": 93,
+    "category": "comedy",
+    "filler": false,
+    "reason": "Core Stavvy's World with Bobby Lee, plus callers; auto-send show with a comedian you've enjoyed elsewhere.",
+    "scored_at": "2026-11-30T11:29:10.817696+00:00"
+  },
+  "4830c9ba0557": {
+    "score": 88,
+    "category": "sports",
+    "filler": false,
+    "reason": "Your Monday Pardon My Take, covering every Thanksgiving-weekend game plus Aaron Rodgers fallout.",
+    "scored_at": "2026-11-30T11:29:10.817696+00:00"
+  },
+  "f5ead0d7d9c7": {
+    "score": 55,
+    "category": "healthcare",
+    "filler": false,
+    "reason": "Quick 11-minute look at influencers and hospital trust; relevant to health system strategy, though lightweight.",
+    "scored_at": "2026-11-30T11:29:10.817696+00:00"
+  },
+  "dbbf44b14673": {
+    "score": 42,
+    "category": "news",
+    "filler": false,
+    "reason": "Daily headline roundup; mentions Jensen Huang questioning, but not a major event explained in depth.",
+    "scored_at": "2026-11-30T11:29:10.817696+00:00"
+  },
+  "f7005fefeb4e": {
+    "score": 66,
+    "category": "business",
+    "filler": false,
+    "reason": "Nilay Patel interviews Grindr's CEO, including its move into HIV-prevention telehealth and AI questions.",
+    "scored_at": "2026-11-30T11:29:10.817696+00:00"
+  },
+  "9a42285c53ac": {
+    "score": 58,
+    "category": "business",
+    "filler": false,
+    "reason": "Galloway on Nvidia's board and governance; useful for strategy, though you want less Prof G markets.",
+    "scored_at": "2026-11-30T11:29:10.817696+00:00"
+  },
+  "80515af27d49": {
+    "score": 25,
+    "category": "other",
+    "filler": false,
+    "reason": "Happiness science on giving; not a topic you prioritize.",
+    "scored_at": "2026-11-30T11:29:10.817696+00:00"
+  },
+  "50cf2f5805ac": {
+    "score": 78,
+    "category": "healthcare",
+    "filler": false,
+    "reason": "Machinify CEO David Pierre on AI fueling payer-provider billing fights; squarely health system strategy plus AI.",
+    "scored_at": "2026-11-30T11:29:10.817696+00:00"
+  },
+  "566c2cfc883c": {
+    "score": 84,
+    "category": "ai",
+    "filler": false,
+    "reason": "Simon Willison, a top practitioner voice, on how AI has transformed engineering work and his 2027 predictions.",
+    "scored_at": "2026-11-30T11:29:10.817696+00:00"
+  },
+  "131f183ff79a": {
+    "score": 76,
+    "category": "ai",
+    "filler": false,
+    "reason": "Tanay Jaipuria on what to know before Anthropic's IPO; AI company business analysis.",
+    "scored_at": "2026-11-30T11:29:10.817696+00:00"
+  },
+  "101fcff83884": {
+    "score": 50,
+    "category": "news",
+    "filler": false,
+    "reason": "Economist's explainer on Spain's election; well done, but only moderately on your topics.",
+    "scored_at": "2026-11-30T11:29:10.817696+00:00"
+  },
+  "19171a031c2c": {
+    "score": 55,
+    "category": "comedy",
+    "filler": false,
+    "reason": "Bad Friends with Bobby Lee on GTA VI; comedy, but outside your listed comedians.",
+    "scored_at": "2026-11-30T11:29:10.817696+00:00"
+  },
+  "a5b935adee90": {
+    "score": 85,
+    "category": "geopolitics",
+    "filler": false,
+    "reason": "Odd Lots with Louis-Vincent Gave on US-China relations after Jensen Huang's reinstatement; great-power strategy plus Nvidia.",
+    "scored_at": "2026-11-30T11:29:10.817696+00:00"
+  },
+  "37fb25e40930": {
+    "score": 82,
+    "category": "comedy",
+    "filler": false,
+    "reason": "Club Random with Jim Norton; a comedian talking ideas with Bill Maher, a format you've starred.",
+    "scored_at": "2026-11-30T11:29:10.817696+00:00"
+  },
+  "25f6e7a9fb06": {
+    "score": 85,
+    "category": "ai",
+    "filler": false,
+    "reason": "Nate Soares on AI extinction risk; strong fit with your AI-risk interest and Diary of a CEO favorites.",
+    "scored_at": "2026-11-30T11:29:10.817696+00:00"
   }
 }

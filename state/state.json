@@ -916,6 +916,15 @@
         "Nonzero with Robert Wright"
       ],
       "problem": null
+    },
+    {
+      "date": "2026-11-30T11:29:10.817696+00:00",
+      "claude_ok": true,
+      "sent": 2,
+      "failed_feeds": [
+        "Nonzero with Robert Wright"
+      ],
+      "problem": null
     }
   ],
   "feedback": [
@@ -957,12 +966,13 @@
     ]
   },
   "last_run": {
-    "at": "2026-11-30T05:42:46.889495+00:00",
+    "at": "2026-11-30T11:29:10.817696+00:00",
     "dry_run": false,
-    "candidates": 416,
-    "scored": 34,
+    "candidates": 415,
+    "scored": 26,
     "changes": [
-      "sent (best available, score 86): Dwarkesh Podcast / What Robert Caro learned about power after studying it for 50 years"
+      "sent (regular, score 88): Pardon My Take / NFL Week 12, Fastest 2 Minutes, Every Game From Thanksgiving Through Sunday, Aaron Rodgers Burned It All Down Plus Who's Back Of The Week",
+      "sent (regular, score 93): Stavvy's World / #209 - Bobby Lee"
     ],
     "errors": [
       "feed failed for Nonzero with Robert Wright: HTTP Error 403: Forbidden"
