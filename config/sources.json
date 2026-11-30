@@ -1,22 +1,10 @@
 {
-  "_help": "Where the curator looks. 'subscribed' are your Pocket Casts shows (from your export). 'discovery_shows' are looked up by name each week. 'people' and 'topics' are searched across all podcasts. Add or remove lines freely.",
-  "core_shows": [
-    "Stavvy's World",
-    "Pardon My Take",
-    "Making Sense with Sam Harris"
-  ],
+  "_help": "Where the curator looks. 'subscribed' are your Pocket Casts shows (from your export). 'discovery_shows' are looked up by name each week. 'people' and 'topics' are searched across all podcasts. Add or remove lines freely. 'excluded_shows' come straight from their own feeds into your queue, so the curator never picks them.",
+  "core_shows": [],
   "subscribed": [
-    {
-      "name": "Pardon My Take",
-      "url": "https://mcsorleys.barstoolsports.com/feed/pardon-my-take"
-    },
     {
       "name": "Planet Money",
       "url": "https://feeds.npr.org/510289/podcast.xml"
-    },
-    {
-      "name": "Making Sense with Sam Harris",
-      "url": "https://rss.libsyn.com/shows/94577/destinations/480596.xml"
     },
     {
       "name": "The Partially Examined Life",
@@ -61,10 +49,6 @@
     {
       "name": "The Big Think Interview",
       "url": "https://anchor.fm/s/1101e2880/podcast/rss"
-    },
-    {
-      "name": "Stavvy's World",
-      "url": "https://feeds.simplecast.com/Fa0PP4fl"
     },
     {
       "name": "The Journal",
@@ -174,5 +158,10 @@
     "systems thinking",
     "geopolitics China",
     "consciousness"
+  ],
+  "excluded_shows": [
+    "Pardon My Take",
+    "Stavvy's World",
+    "Making Sense with Sam Harris"
   ]
 }

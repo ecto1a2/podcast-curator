@@ -464,7 +464,7 @@ def expand_interests(state, feed_state, sources, dry):
         return
     if days_ago(exp.get("last_run")) < 6.5 and not os.environ.get("FORCE_EXPAND"):
         return
-    subscribed = [x["name"] for x in sources.get("subscribed", [])]
+    subscribed = [x["name"] for x in sources.get("subscribed", [])] + sources.get("excluded_shows", [])
     sent = feed_state.get("history", [])[-40:]
     current = [f"{t['term']} (tier {t.get('tier')}, {int(days_ago(t['added']))} days old, "
                f"{t.get('hits', 0)} picks sent{', permanent' if t.get('kept') else ''})" for t in exp["terms"]]
@@ -994,7 +994,7 @@ def health_summary(state, sent_this_week):
     ok = sum(1 for h in recent if h["claude_ok"])
     feeds = sorted({f for h in recent for f in h.get("failed_feeds", [])})
     line = (f"{sent_this_week} {'episode' if sent_this_week == 1 else 'episodes'} sent this week "
-            f"(target about {SETTINGS['max_discovery_per_week'] + 3}). Claude scoring worked {ok} of {len(recent)} "
+            f"(target about {SETTINGS['max_discovery_per_week']}). Claude scoring worked {ok} of {len(recent)} "
             f"{'day' if len(recent) == 1 else 'days'}.")
     if sent_this_week < 4:
         line += " Fewer picks than usual. Check the bar or add sources if this keeps happening."
@@ -1221,7 +1221,9 @@ def main():
     log(f"{len(cands)} unique candidates")
 
     seen = {h["id"] for h in feed_state.get("history", [])}
-    cands = [c for c in cands if c["id"] not in seen]
+    excluded = sources.get("excluded_shows", [])
+    cands = [c for c in cands if c["id"] not in seen
+             and not any(overlap(x, c["show"]) >= 0.8 for x in excluded)]
     need = [c for c in cands
             if c["id"] not in scores or days_ago(scores[c["id"]].get("scored_at")) >= SETTINGS["rescore_after_days"]]
     need.sort(key=lambda c: (SOURCE_PRIORITY.index(c["source"]), days_ago(c.get("published"))))

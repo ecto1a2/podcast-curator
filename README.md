@@ -1,6 +1,6 @@
 # Podcast Curator
 
-A personal podcast feed that fills itself. Every morning, Claude scans your shows, a list of discovery shows, appearances by people you like, and episodes people are talking about. It scores each one against your taste profile and sends about 10 episodes a week into one feed. You subscribe to that feed once in Pocket Casts, and it becomes your whole Up Next queue. Every episode is sent once and never again.
+A personal podcast feed that fills itself. Every morning, Claude scans your shows, a list of discovery shows, appearances by people you like, and episodes people are talking about. It scores each one against your taste profile and sends up to 7 discovery episodes a week into one feed. You subscribe to that feed once in Pocket Casts, and it becomes your whole Up Next queue. Every episode is sent once and never again.
 
 Your feed address, once set up:
 
@@ -15,8 +15,8 @@ Twice a day, around 11:30 PM and 5:30 AM Cleveland time:
 1. **Widen the net (weekly).** Claude proposes up to 8 new people, shows, and topics close to what you like (second order, like comedians in Normand's circle) or one step further (third order, like sanctions and shadow fleets next to the drug trade). Each must connect to a listed interest. New names expire after 6 weeks unless they prove themselves.
 2. **Gather.** New episodes from your 27 subscriptions, 26 discovery shows, and searches for 19 people and 8 topics. Twice a week, Claude also searches the web for episodes getting buzz.
 3. **Score.** Claude rates each new episode 0 to 100 using `config/profile.md`, your notes, and your check-in replies. Topic fit comes first. Among on-topic episodes, guest and host quality decides the ranking.
-4. **Send.** About 10 a week:
-   - **Regulars, about 3 to 4 a week.** Pardon My Take's Monday and Friday shows (posted Sunday and Thursday nights) and every Stavvy's World episode always go in.
+4. **Send.** Up to 7 a week:
+   - **Your regular shows are not included.** Pardon My Take, Stavvy's World, and Making Sense auto-add to your queue from their own feeds, so the curator never picks them.
    - **Exploration, 3 of those 7.** Three discovery slots a week are held for episodes found through the new names. They show up as "Exploring:" in Pocket Casts.
    - **Discovery, up to 7 a week, at most 1 a day.** Only episodes scoring 70 or higher. On a slow day, the slot stays empty rather than sending filler.
    - Anything sent is remembered forever and never sent again.

@@ -6,7 +6,7 @@
   "feed_base_url": "",
   "cover_file": "cover-brza.png",
 
-  "_budget": "About 10 a week: roughly 3 regulars plus up to 7 discovery picks.",
+  "_budget": "Up to 7 discovery picks a week. Your three regular shows arrive separately.",
   "max_discovery_per_week": 7,
   "max_discovery_per_day": 1,
   "max_seeds_per_week": 2,
@@ -18,11 +18,8 @@
   "expansion_ttl_days": 42,
   "feed_window_days": 14,
 
-  "_regulars": "Episodes that always get sent. Pardon My Take: the Monday and Friday shows, which post the night before (after 5 PM Eastern counts as the next day). Stavvy's World: every episode, bonuses included. Weekdays: 0 Monday ... 4 Friday.",
-  "always_include": [
-    {"show": "Pardon My Take", "weekdays": [0, 4], "night_before_hour": 17, "others_min_score": 92},
-    {"show": "Stavvy's World", "every_episode": true}
-  ],
+  "_regulars": "None. Pardon My Take, Stavvy's World and Making Sense auto-add from their own feeds.",
+  "always_include": [],
   "always_include_max_age_days": 3,
 
   "min_score": 70,
