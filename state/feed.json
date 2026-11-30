@@ -413,6 +413,29 @@
       "explore_reason": "SemiAnalysis founder; AI chips and China, fits Dwarkesh and ChinaTalk",
       "added_at": "2026-11-29T05:28:15.633032+00:00",
       "kind": "discovery"
+    },
+    {
+      "id": "272386f67322",
+      "show": "Dwarkesh Podcast",
+      "title": "What Robert Caro learned about power after studying it for 50 years",
+      "audio_url": "https://api.substack.com/feed/podcast/222791845/56a1d43c065b8f432a85b78b449d6b1f.mp3",
+      "audio_type": "audio/mpeg",
+      "published": "2026-10-30T16:56:02Z",
+      "minutes": 61,
+      "description": "The Robert Caro interview. Watch on YouTube; read the transcript. Sponsors * Antithesis lets you run thorough simulation tests on every PR your coding agents ship. That’s because Antithesis is FAST. On a recent project, it packed fifteen hours of simulation into each fifteen-minute run: every change could be tested in thousands of hostile worlds before being merged. Every minute your software spends in Antithesis is one of the unluckiest hours it will ever experience. Learn more at antithesis.com/dwarkesh * WorkOS’s Airlock is a judgment layer that sits between your agents and your most import",
+      "link": "https://podcasts.apple.com/us/podcast/what-robert-caro-learned-about-power-after-studying/id1516093381?i=1000798931746&uo=4",
+      "guid": "substack:post:222791845",
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/19/84/37/1984374b-aaa3-b39d-aed5-e5be2b4e9496/mza_17517413369674090626.jpg/600x600bb.jpg",
+      "source": "buzz",
+      "score": 86,
+      "category": "big_ideas",
+      "reason": "Dwarkesh interviews Robert Caro on power, a deep-expert conversation in the Tyler Cowen mold.",
+      "buzz": true,
+      "buzz_note": "Early-to-mid November (exact date not confirmed). A deep-expert interview on how power works, from one of the great narrative historians. It fits both the narrative-history slot and the Conversations with Tyler style.",
+      "explore_term": null,
+      "explore_reason": null,
+      "added_at": "2026-11-30T05:42:46.889495+00:00",
+      "kind": "discovery"
     }
   ],
   "history": [
@@ -656,6 +679,19 @@
       "added_at": "2026-11-29T05:28:15.633032+00:00",
       "removed_at": null,
       "explore_term": "Dylan Patel"
+    },
+    {
+      "id": "272386f67322",
+      "show": "Dwarkesh Podcast",
+      "title": "What Robert Caro learned about power after studying it for 50 years",
+      "source": "buzz",
+      "category": "big_ideas",
+      "score": 86,
+      "minutes": 61,
+      "kind": "discovery",
+      "added_at": "2026-11-30T05:42:46.889495+00:00",
+      "removed_at": null,
+      "explore_term": null
     }
   ]
 }

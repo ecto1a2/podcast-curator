@@ -3045,11 +3045,11 @@
     "scored_at": "2026-11-26T11:18:57.920890+00:00"
   },
   "c78a435c8692": {
-    "score": 50,
+    "score": 60,
     "category": "comedy",
     "filler": false,
-    "reason": "An 8-minute Michael Che stand-up clip, a quick chore-time laugh but light on substance.",
-    "scored_at": "2026-11-19T10:25:12.507568+00:00"
+    "reason": "A short Michael Che clip on Trump and late nights, handy for chores.",
+    "scored_at": "2026-11-30T05:42:46.889495+00:00"
   },
   "c7fb345915d5": {
     "score": 8,
@@ -3790,8 +3790,8 @@
     "score": 42,
     "category": "news",
     "filler": false,
-    "reason": "Bernie Sanders on money in politics; a big guest, but domestic politics isn't your topic.",
-    "scored_at": "2026-11-21T10:07:44.700155+00:00"
+    "reason": "Bernie Sanders on money in politics is a big name but off your core topics.",
+    "scored_at": "2026-11-30T05:42:46.889495+00:00"
   },
   "092c43485c39": {
     "score": 52,
@@ -3843,11 +3843,11 @@
     "scored_at": "2026-11-21T10:07:44.700155+00:00"
   },
   "098f69f71b7c": {
-    "score": 55,
+    "score": 62,
     "category": "comedy",
     "filler": false,
-    "reason": "Short Mark Normand episode that is mostly a Patreon teaser; a quick chore listen.",
-    "scored_at": "2026-11-21T10:07:44.700155+00:00"
+    "reason": "A short Mark Normand road episode, with the full version on Patreon.",
+    "scored_at": "2026-11-30T05:42:46.889495+00:00"
   },
   "feed0483bf1f": {
     "score": 52,
@@ -3860,8 +3860,8 @@
     "score": 78,
     "category": "comedy",
     "filler": false,
-    "reason": "Mark Normand and Keith Robinson with Bert in the kitchen, talking NYC comedy and Patrice O'Neal; a good one for you.",
-    "scored_at": "2026-11-21T10:07:44.700155+00:00"
+    "reason": "Mark Normand and Keith Robinson on New York comedy in Bert Kreischer's kitchen.",
+    "scored_at": "2026-11-30T05:42:46.889495+00:00"
   },
   "12192696ee32": {
     "score": 50,
@@ -3899,18 +3899,18 @@
     "scored_at": "2026-11-21T10:07:44.700155+00:00"
   },
   "7958916a0d4e": {
-    "score": 68,
+    "score": 83,
     "category": "ai",
     "filler": false,
-    "reason": "Estonia's former government CIO Luukas Ilves on how AI agents could force governments to rebuild themselves.",
-    "scored_at": "2026-11-21T10:07:44.700155+00:00"
+    "reason": "Jordan Schneider with Estonia's ex-government CIO Luukas Ilves on AI agents reshaping government, and it's getting buzz.",
+    "scored_at": "2026-11-30T05:42:46.889495+00:00"
   },
   "8f95cb7ad473": {
-    "score": 70,
+    "score": 80,
     "category": "geopolitics",
     "filler": false,
-    "reason": "A short, timely breakdown of the new chip export rule and China's AI compute access.",
-    "scored_at": "2026-11-21T10:07:44.700155+00:00"
+    "reason": "A fast 39-minute breakdown of the new BIS export rule and China's AI compute loophole.",
+    "scored_at": "2026-11-30T05:42:46.889495+00:00"
   },
   "6568afdbba65": {
     "score": 82,
@@ -3920,81 +3920,81 @@
     "scored_at": "2026-11-29T05:28:15.633032+00:00"
   },
   "57f47073da16": {
-    "score": 68,
+    "score": 81,
     "category": "geopolitics",
     "filler": false,
-    "reason": "Chris McGuire on the Megaspeed chip scandal and how $80B in AI chips slipped through.",
-    "scored_at": "2026-11-21T10:07:44.700155+00:00"
+    "reason": "Chris McGuire on the Nvidia and Megaspeed chip scandal, where AI meets US-China strategy.",
+    "scored_at": "2026-11-30T05:42:46.889495+00:00"
   },
   "0172956dca41": {
-    "score": 52,
+    "score": 62,
     "category": "news",
     "filler": false,
-    "reason": "Policy-heavy roundtable on Democrats' next steps, with the Nvidia story only a side thread.",
-    "scored_at": "2026-11-21T10:07:44.700155+00:00"
+    "reason": "A roundtable on Democratic strategy plus the Jensen Huang story, more US politics than China.",
+    "scored_at": "2026-11-30T05:42:46.889495+00:00"
   },
   "85b2d66bb86e": {
-    "score": 55,
-    "category": "geopolitics",
-    "filler": false,
-    "reason": "Smart defense panel on the Iran war, though the focus is narrower and more military than you usually pick.",
-    "scored_at": "2026-11-21T10:07:44.700155+00:00"
-  },
-  "1d54f3ff3379": {
-    "score": 35,
-    "category": "ai",
-    "filler": false,
-    "reason": "The interview is in Chinese, and the English version only exists as a written translation.",
-    "scored_at": "2026-11-21T10:07:44.700155+00:00"
-  },
-  "b667433e8e20": {
-    "score": 56,
-    "category": "geopolitics",
-    "filler": false,
-    "reason": "Iran blockade and war-powers discussion, solid but more military-focused than your usual picks.",
-    "scored_at": "2026-11-21T10:07:44.700155+00:00"
-  },
-  "f5708e5fc80c": {
-    "score": 60,
-    "category": "ai",
-    "filler": false,
-    "reason": "Superintelligence as geopolitical power, though a consulting executive guest is less compelling.",
-    "scored_at": "2026-11-21T10:07:44.700155+00:00"
-  },
-  "5d42f685862f": {
-    "score": 82,
-    "category": "geopolitics",
-    "filler": false,
-    "reason": "Harvard's Meg Rithmire on what's broken in China's economy, close to your Dan Wang favorites.",
-    "scored_at": "2026-11-21T10:07:44.700155+00:00"
-  },
-  "51f9f6e5015d": {
     "score": 66,
     "category": "geopolitics",
     "filler": false,
-    "reason": "Michael Kofman on Ukraine, Starlink and what the US military should learn from the war.",
-    "scored_at": "2026-11-21T10:07:44.700155+00:00"
+    "reason": "Defense experts on the Iran blockade and war funding, solid great-power analysis.",
+    "scored_at": "2026-11-30T05:42:46.889495+00:00"
   },
-  "f6c716fec1b5": {
+  "1d54f3ff3379": {
+    "score": 35,
+    "category": "geopolitics",
+    "filler": false,
+    "reason": "Satire of China's AI industry, but the conversation is in Chinese.",
+    "scored_at": "2026-11-30T05:42:46.889495+00:00"
+  },
+  "b667433e8e20": {
     "score": 64,
     "category": "geopolitics",
     "filler": false,
-    "reason": "Deep, wonky dive on chip equipment export controls and China, but a narrow topic.",
-    "scored_at": "2026-11-21T10:07:44.700155+00:00"
+    "reason": "WarTalk on the Iran blockade and who gets pitched on the next war.",
+    "scored_at": "2026-11-30T05:42:46.889495+00:00"
   },
-  "e7e1892a2cbc": {
-    "score": 52,
-    "category": "geopolitics",
-    "filler": false,
-    "reason": "A defense procurement conversation that is too niche for your usual interests.",
-    "scored_at": "2026-11-21T10:07:44.700155+00:00"
-  },
-  "cd8bd2a1a2f8": {
-    "score": 76,
+  "f5708e5fc80c": {
+    "score": 70,
     "category": "ai",
     "filler": false,
-    "reason": "Rare inside view from an Ant AI lab product lead on why he thinks AGI is inevitable.",
-    "scored_at": "2026-11-21T10:07:44.700155+00:00"
+    "reason": "Barnett Koven on superintelligence as geopolitical power and a Manhattan Project for AI.",
+    "scored_at": "2026-11-30T05:42:46.889495+00:00"
+  },
+  "5d42f685862f": {
+    "score": 85,
+    "category": "geopolitics",
+    "filler": false,
+    "reason": "Harvard's Meg Rithmire on what's broken in China's economy, in the Dan Wang vein you like.",
+    "scored_at": "2026-11-30T05:42:46.889495+00:00"
+  },
+  "51f9f6e5015d": {
+    "score": 72,
+    "category": "geopolitics",
+    "filler": false,
+    "reason": "Michael Kofman is a top Ukraine war analyst; strong great-power strategy on drones and US military lessons.",
+    "scored_at": "2026-11-30T05:42:46.889495+00:00"
+  },
+  "f6c716fec1b5": {
+    "score": 76,
+    "category": "geopolitics",
+    "filler": false,
+    "reason": "Nick Brown's deep dive on chip export controls and China's DUV imports fits your Dan Wang-style tech geopolitics interest.",
+    "scored_at": "2026-11-30T05:42:46.889495+00:00"
+  },
+  "e7e1892a2cbc": {
+    "score": 66,
+    "category": "geopolitics",
+    "filler": false,
+    "reason": "Travis Metz on Pentagon drone procurement is a specialist conversation, though more defense-focused than China analysis.",
+    "scored_at": "2026-11-30T05:42:46.889495+00:00"
+  },
+  "cd8bd2a1a2f8": {
+    "score": 82,
+    "category": "ai",
+    "filler": false,
+    "reason": "Richard Bian of Ant Ling offers a rare inside view of Chinese AI labs and AGI, linking AI and China.",
+    "scored_at": "2026-11-30T05:42:46.889495+00:00"
   },
   "a2afb7938fe1": {
     "score": 66,
@@ -4242,46 +4242,46 @@
     "scored_at": "2026-11-22T11:05:29.841351+00:00"
   },
   "b2a44ad4e7be": {
-    "score": 75,
+    "score": 74,
     "category": "ai",
     "filler": false,
-    "reason": "Philosophers wrestle with AI, jobs and meaning without work, which lines up with your AI-and-work and meaning interests.",
-    "scored_at": "2026-11-23T05:39:21.957298+00:00"
+    "reason": "Philosophers on AI and the job system, tying AI and work to meaning.",
+    "scored_at": "2026-11-30T05:42:46.889495+00:00"
   },
   "72702b08ab52": {
-    "score": 83,
+    "score": 86,
     "category": "comedy",
     "filler": false,
-    "reason": "Mark Normand and Sam Morril hosting Sam Tallent and Adam Ray is a loose, funny two-hour hang.",
-    "scored_at": "2026-11-23T05:39:21.957298+00:00"
+    "reason": "Sam Tallent and Adam Ray with Mark Normand and Sam Morril, loose comedy from your favorites.",
+    "scored_at": "2026-11-30T05:42:46.889495+00:00"
   },
   "545a87f2d91f": {
     "score": 48,
     "category": "history",
     "filler": false,
-    "reason": "Concluding Watergate and CIA installment from two sharp hosts, but it's part four of a series and only loosely on your topics.",
-    "scored_at": "2026-11-23T05:39:21.957298+00:00"
+    "reason": "Concluding Watergate and CIA series, interesting but narrative history rather than a core topic.",
+    "scored_at": "2026-11-30T05:42:46.889495+00:00"
   },
   "bef02ce1d247": {
-    "score": 48,
+    "score": 46,
     "category": "history",
     "filler": false,
-    "reason": "Well-told narrative history on Captain Cook, a good occasional pick, though it's off your core themes.",
-    "scored_at": "2026-11-23T05:39:21.957298+00:00"
+    "reason": "Captain Cook narrative history, well told but only an occasional-interest topic.",
+    "scored_at": "2026-11-30T05:42:46.889495+00:00"
   },
   "09fec6445d5c": {
-    "score": 62,
+    "score": 66,
     "category": "big_ideas",
     "filler": false,
-    "reason": "Mary the Color Scientist and philosophical zombies, close to your consciousness interests, though it's an academic text read.",
-    "scored_at": "2026-11-23T05:39:21.957298+00:00"
+    "reason": "Close read of Mary the Color Scientist and qualia, directly in your consciousness wheelhouse.",
+    "scored_at": "2026-11-30T05:42:46.889495+00:00"
   },
   "a46072a40c00": {
-    "score": 58,
+    "score": 55,
     "category": "healthcare",
     "filler": false,
-    "reason": "Compass Pathways CEO Kabir Nath on psilocybin phase three data and the coming FDA ruling, a short healthcare-meets-business listen.",
-    "scored_at": "2026-11-23T05:39:21.957298+00:00"
+    "reason": "Compass Pathways CEO on psilocybin phase three data, a healthcare-meets-investing angle.",
+    "scored_at": "2026-11-30T05:42:46.889495+00:00"
   },
   "7231ba550983": {
     "score": 86,
@@ -4326,11 +4326,11 @@
     "scored_at": "2026-11-23T05:39:21.957298+00:00"
   },
   "4a9785de59e0": {
-    "score": 84,
+    "score": 82,
     "category": "comedy",
     "filler": false,
-    "reason": "Are You Garbage? with Jay Larson, a Stavvy's World regular, is a good fit for your core comedy taste.",
-    "scored_at": "2026-11-23T05:39:21.957298+00:00"
+    "reason": "Jay Larson, a Stavvy's World regular, joins Kevin Ryan and H. Foley.",
+    "scored_at": "2026-11-30T05:42:46.889495+00:00"
   },
   "87803e9a3aec": {
     "score": 30,
@@ -5395,5 +5395,75 @@
     "filler": false,
     "reason": "Well-reported NPR feature, but it's a cultural-politics story outside your core interests, so only a modest fit.",
     "scored_at": "2026-11-29T11:11:49.389624+00:00"
+  },
+  "c92ef27de914": {
+    "score": 90,
+    "category": "comedy",
+    "filler": false,
+    "reason": "Marc Maron with Mark Normand and Sam Morril, trading comedy-world stories and old Comedy Cellar grudges.",
+    "scored_at": "2026-11-30T05:42:46.889495+00:00"
+  },
+  "28900dbc0182": {
+    "score": 55,
+    "category": "history",
+    "filler": false,
+    "reason": "Fun narrative history on mammoths and human-driven extinction, though it's only an occasional topic for you.",
+    "scored_at": "2026-11-30T05:42:46.889495+00:00"
+  },
+  "e0ec889b09bc": {
+    "score": 48,
+    "category": "history",
+    "filler": false,
+    "reason": "Carlos the Jackal is Cold War terrorism history, which edges toward geopolitics but not core to your interests.",
+    "scored_at": "2026-11-30T05:42:46.889495+00:00"
+  },
+  "2f3031c408e1": {
+    "score": 12,
+    "category": "other",
+    "filler": false,
+    "reason": "A music-focused episode about a singer's albums, off your topics.",
+    "scored_at": "2026-11-30T05:42:46.889495+00:00"
+  },
+  "a05c41e31fab": {
+    "score": 72,
+    "category": "business",
+    "filler": false,
+    "reason": "Nubank founder David Velez on building Latin America's largest digital bank, a sharp operator story in 34 minutes.",
+    "scored_at": "2026-11-30T05:42:46.889495+00:00"
+  },
+  "9f79749c446a": {
+    "score": 84,
+    "category": "comedy",
+    "filler": false,
+    "reason": "Kevin Ryan and H. Foley answering Patreon garbage questions in a family episode of Are You Garbage.",
+    "scored_at": "2026-11-30T05:42:46.889495+00:00"
+  },
+  "f31e54ac5f60": {
+    "score": 75,
+    "category": "ai",
+    "filler": false,
+    "reason": "Bill Hersh, a leading informatics educator, on how AI changes what we teach and test.",
+    "scored_at": "2026-11-30T05:42:46.889495+00:00"
+  },
+  "f0fcca689f7d": {
+    "score": 30,
+    "category": "ai",
+    "filler": false,
+    "reason": "Clickbait-titled Dario Amodei rant with no substantive description, so probably thin.",
+    "scored_at": "2026-11-30T05:42:46.889495+00:00"
+  },
+  "fb3fdfedd639": {
+    "score": 78,
+    "category": "ai",
+    "filler": false,
+    "reason": "An OpenEvidence clinical strategy VP explains how the tool grades evidence, directly relevant to AI in health systems.",
+    "scored_at": "2026-11-30T05:42:46.889495+00:00"
+  },
+  "ceb62120b501": {
+    "score": 70,
+    "category": "healthcare",
+    "filler": false,
+    "reason": "Connie Lehman on Clairity's AI that reads breast cancer risk from a mammogram.",
+    "scored_at": "2026-11-30T05:42:46.889495+00:00"
   }
 }

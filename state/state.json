@@ -907,6 +907,15 @@
       "sent": 0,
       "failed_feeds": [],
       "problem": null
+    },
+    {
+      "date": "2026-11-30T05:42:46.889495+00:00",
+      "claude_ok": true,
+      "sent": 1,
+      "failed_feeds": [
+        "Nonzero with Robert Wright"
+      ],
+      "problem": null
     }
   ],
   "feedback": [
@@ -924,6 +933,20 @@
         "Pardon My Take: Kyle Long In Studio, Week 11 Picks & Preview, RIP Fiona The Hippo + Fyre Fest Of The Week"
       ],
       "comment": "Very interested in: Pardon My Take: NFL Week 10, Fastest 2 Minutes, Niners And Bengals Roll, Vikings Are Back With Kirk, Hank's Sad Pancakes + Who's Back Of The Week; Stavvy's World: #207 - Nathan Lund and Sam Tallent; The Diary Of A CEO with Steven Bartlett: Dr. Sarah Paine: Why The World Is Turning Away From America; Making Sense with Sam Harris: #499 — The Birth of AGI; Dwarkesh Podcast: Paul Christiano – We could be 12 months away from AIs that can overthrow the government; Stavvy's World: Bonus #207 - Django Gold and JP McDade [PATREON PREVIEW]; Pardon My Take: Kyle Long In Studio, Week 11 Picks & Preview, RIP Fiona The Hippo + Fyre Fest Of The Week. Not interested in: Blocks: I Wish I Knew w/ Neal Brennan: Bobby Lee: I Wish I Knew. Wants this new topic: Dwarkesh Podcast: sharp, deep interviews with AI researchers and domain experts.; ChinaTalk: Jordan Schneider on China, tech policy, and great-power strategy.. Weekly volume: too few, wants more."
+    },
+    {
+      "comment_id": "body-4",
+      "date": "2026-11-30T05:42:46.889495+00:00",
+      "picks": [
+        "Ground Truths: Michael Lewis: The NIH “Murder Mystery,” DOGE, and Our Government Immune System",
+        "ChinaTalk: Emergency Pod: Jensen Back",
+        "Conversations with Tyler: Moxie Marlinspike on Cryptography, Privacy, and Mass Surveillance",
+        "The Diary Of A CEO with Steven Bartlett: 90 Million People: Why Iran Is The Most Incompetent War In Human History",
+        "The Journal.: Why Anthropic’s IPO Didn’t Stop the Tech Selloff",
+        "Whiskey Ginger with Andrew Santino: Kevin Ryan & H. Foley Are American Garbage | Whiskey Ginger",
+        "TBPN: \"Jensen Huang's Exit Could Change the AI Industry Forever\" - Dylan Patel"
+      ],
+      "comment": "Very interested in: ChinaTalk: Emergency Pod: Jensen Back; Conversations with Tyler: Moxie Marlinspike on Cryptography, Privacy, and Mass Surveillance; Whiskey Ginger with Andrew Santino: Kevin Ryan & H. Foley Are American Garbage | Whiskey Ginger. Wants this new topic: Odd Lots: Bloomberg's specialist guests explain markets, supply chains, and how the economy works.; The Readout Loud: STAT's weekly take on health policy, biotech, and health system strategy.. Weekly volume: too few, wants more."
     }
   ],
   "checkin_picks": {
@@ -934,12 +957,16 @@
     ]
   },
   "last_run": {
-    "at": "2026-11-29T11:11:49.389624+00:00",
+    "at": "2026-11-30T05:42:46.889495+00:00",
     "dry_run": false,
-    "candidates": 433,
-    "scored": 3,
-    "changes": [],
-    "errors": []
+    "candidates": 416,
+    "scored": 34,
+    "changes": [
+      "sent (best available, score 86): Dwarkesh Podcast / What Robert Caro learned about power after studying it for 50 years"
+    ],
+    "errors": [
+      "feed failed for Nonzero with Robert Wright: HTTP Error 403: Forbidden"
+    ]
   },
   "checkin_meta": {
     "2": {
