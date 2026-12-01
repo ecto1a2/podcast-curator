@@ -2275,11 +2275,11 @@
     "scored_at": "2026-11-26T11:18:57.920890+00:00"
   },
   "126356fc0302": {
-    "score": 87,
+    "score": 72,
     "category": "comedy",
     "filler": false,
-    "reason": "Sam Morril back on TigerBelly with Bobby Lee and Khalyla, a core comedian in his element.",
-    "scored_at": "2026-11-19T10:25:12.507568+00:00"
+    "reason": "Sam Morril, one of your favorite comics, in a loose, funny TigerBelly hangout.",
+    "scored_at": "2026-12-01T06:43:16.856747+00:00"
   },
   "d2ef8647ceec": {
     "score": 50,
@@ -4133,8 +4133,8 @@
     "score": 80,
     "category": "big_ideas",
     "filler": false,
-    "reason": "Alain de Botton on love, meaning, and emotional life; he's a guest you starred on Blocks.",
-    "scored_at": "2026-11-22T05:22:30.870000+00:00"
+    "reason": "Alain de Botton, a guest you starred on Blocks, in a long Rick Rubin conversation on meaning and love.",
+    "scored_at": "2026-12-01T06:43:16.856747+00:00"
   },
   "91721e4f5cac": {
     "score": 42,
@@ -4144,11 +4144,11 @@
     "scored_at": "2026-11-22T05:22:30.870000+00:00"
   },
   "582347526816": {
-    "score": 70,
+    "score": 77,
     "category": "comedy",
     "filler": false,
-    "reason": "Kevin and Foley on Rick Glassman's show, talking about their new special.",
-    "scored_at": "2026-11-22T05:22:30.870000+00:00"
+    "reason": "Foley and Ryan from Are You Garbage with Rick Glassman; long but squarely in your comedy lane.",
+    "scored_at": "2026-12-01T06:43:16.856747+00:00"
   },
   "db6b05cd2b6b": {
     "score": 68,
@@ -4186,18 +4186,18 @@
     "scored_at": "2026-11-22T05:22:30.870000+00:00"
   },
   "f69d585061e4": {
-    "score": 81,
+    "score": 82,
     "category": "ai",
     "filler": false,
-    "reason": "Ethan Mollick in a long interview on AI and your own work, drawing on his new book.",
-    "scored_at": "2026-11-22T05:22:30.870000+00:00"
+    "reason": "Ethan Mollick on AI and work and his new book; a strong fit with your top AI theme.",
+    "scored_at": "2026-12-01T06:43:16.856747+00:00"
   },
   "f7379c47a390": {
-    "score": 72,
+    "score": 78,
     "category": "ai",
     "filler": false,
-    "reason": "Mollick on AI gatekeeping and practical steps for leaders; a solid on-topic conversation.",
-    "scored_at": "2026-11-22T05:22:30.870000+00:00"
+    "reason": "Mollick on AI gatekeeping and what leaders should do; practical AI-and-work strategy from a leading expert.",
+    "scored_at": "2026-12-01T06:43:16.856747+00:00"
   },
   "c64e83bcf271": {
     "score": 50,
@@ -4207,11 +4207,11 @@
     "scored_at": "2026-11-22T05:22:30.870000+00:00"
   },
   "a8701c174517": {
-    "score": 60,
+    "score": 66,
     "category": "ai",
     "filler": false,
-    "reason": "Two hosts debate Mollick's book; good AI perspective but a secondary take.",
-    "scored_at": "2026-11-22T05:22:30.870000+00:00"
+    "reason": "Two hosts debate Mollick's book; on topic, but secondhand compared with hearing Mollick himself.",
+    "scored_at": "2026-12-01T06:43:16.856747+00:00"
   },
   "54cbe1a400e2": {
     "score": 50,
@@ -4487,53 +4487,53 @@
     "scored_at": "2026-11-23T11:22:05.930736+00:00"
   },
   "22335a0f90d2": {
-    "score": 80,
+    "score": 72,
     "category": "business",
     "filler": false,
-    "reason": "The Journal's tight explainer on Jensen Huang's reinstatement at Nvidia, a major AI company story, with WSJ reporting.",
-    "scored_at": "2026-11-24T02:55:50.323005+00:00"
+    "reason": "Short, tight WSJ report on Jensen Huang's reinstatement and the pressure campaign; ties to your ChinaTalk interest.",
+    "scored_at": "2026-12-01T06:43:16.856747+00:00"
   },
   "8e8b820f78fe": {
-    "score": 55,
+    "score": 50,
     "category": "business",
     "filler": false,
-    "reason": "Covers the Nvidia news from an investor angle, but it is more stock chatter than analysis.",
-    "scored_at": "2026-11-24T02:55:50.323005+00:00"
+    "reason": "Stock-oriented take on Huang's return; you have better coverage of the same story elsewhere.",
+    "scored_at": "2026-12-01T06:43:16.856747+00:00"
   },
   "5f1d625b87cc": {
-    "score": 38,
+    "score": 30,
     "category": "comedy",
     "filler": false,
-    "reason": "Funny banter, but Segura and Kreischer aren't on your comedian list, so it's a lower fit.",
-    "scored_at": "2026-11-24T02:55:50.323005+00:00"
+    "reason": "Tom Segura and Bert Kreischer banter; not among the comedians you follow, and light on ideas.",
+    "scored_at": "2026-12-01T06:43:16.856747+00:00"
   },
   "79da4a51929c": {
-    "score": 36,
+    "score": 22,
     "category": "comedy",
     "filler": false,
-    "reason": "Comedy roast and banter, but not from comedians on your list.",
-    "scored_at": "2026-11-24T02:55:50.323005+00:00"
+    "reason": "Raucous comedy podcast with no tie to your favorite comedians or idea-driven conversation.",
+    "scored_at": "2026-12-01T06:43:16.856747+00:00"
   },
   "beb8d9e227a1": {
-    "score": 82,
+    "score": 80,
     "category": "ai",
     "filler": false,
-    "reason": "Stephen Witt, Huang's biographer, plus NYT's Jonathan Swan, unpack how Trump got Jensen Huang back at Nvidia.",
-    "scored_at": "2026-11-24T02:55:50.323005+00:00"
+    "reason": "Stephen Witt and Jonathan Swan unpack Trump's role in Huang's return; sharp and short, on your AI-company beat.",
+    "scored_at": "2026-12-01T06:43:16.856747+00:00"
   },
   "ba17ab15dfb7": {
-    "score": 68,
+    "score": 58,
     "category": "business",
     "filler": false,
-    "reason": "Adam Grant and Scott Galloway on Nvidia's accountability question, though it's only a short preview.",
-    "scored_at": "2026-11-24T02:55:50.323005+00:00"
+    "reason": "Adam Grant on Nvidia accountability; a short preview with a good guest, but on a thin topic.",
+    "scored_at": "2026-12-01T06:43:16.856747+00:00"
   },
   "abdec3fbe54b": {
-    "score": 72,
-    "category": "systems",
+    "score": 78,
+    "category": "ai",
     "filler": false,
-    "reason": "Evan Lunt on building an AI center of excellence at JBT Marel, in your KPI Fireside lane.",
-    "scored_at": "2026-11-24T02:55:50.323005+00:00"
+    "reason": "Evan Lunt on building an AI center of excellence in a global manufacturer; practical AI strategy through a systems lens.",
+    "scored_at": "2026-12-01T06:43:16.856747+00:00"
   },
   "8d7f18f80f78": {
     "score": 78,
@@ -4557,11 +4557,11 @@
     "scored_at": "2026-11-24T02:55:50.323005+00:00"
   },
   "aaf5d00b6cbf": {
-    "score": 45,
+    "score": 60,
     "category": "geopolitics",
     "filler": false,
-    "reason": "Hoover mailbag with loose topics; some geopolitics and leadership, but less depth than a guest-led interview.",
-    "scored_at": "2026-11-24T05:28:50.437045+00:00"
+    "reason": "Hoover trio on Huang, wartime resilience and leadership; broad mailbag format dilutes depth.",
+    "scored_at": "2026-12-01T06:43:16.856747+00:00"
   },
   "808440d33aa6": {
     "score": 72,
@@ -5570,5 +5570,61 @@
     "filler": false,
     "reason": "Nate Soares on AI extinction risk; strong fit with your AI-risk interest and Diary of a CEO favorites.",
     "scored_at": "2026-11-30T11:29:10.817696+00:00"
+  },
+  "4692d87c39e1": {
+    "score": 88,
+    "category": "ai",
+    "filler": false,
+    "reason": "Follow-up to the Anthropic IPO coverage you starred; WSJ's Kate Clark on what the windfall means for tech.",
+    "scored_at": "2026-12-01T06:43:16.856747+00:00"
+  },
+  "386d3c6e7c57": {
+    "score": 62,
+    "category": "ai",
+    "filler": false,
+    "reason": "Recursive self-improvement and Aschenbrenner's AI bets from an investor angle; on-topic but a lighter show.",
+    "scored_at": "2026-12-01T06:43:16.856747+00:00"
+  },
+  "121a8b38634e": {
+    "score": 66,
+    "category": "ai",
+    "filler": false,
+    "reason": "Philosophical take on AI and work, with John Danaher's papers; part two of a series, so it may need Part One.",
+    "scored_at": "2026-12-01T06:43:16.856747+00:00"
+  },
+  "1f764953da61": {
+    "score": 35,
+    "category": "comedy",
+    "filler": false,
+    "reason": "Comedy hangout with Ali Siddiq, but none of your core comedians and mostly celebrity beefs.",
+    "scored_at": "2026-12-01T06:43:16.856747+00:00"
+  },
+  "f38eb3f9aa6a": {
+    "score": 40,
+    "category": "comedy",
+    "filler": false,
+    "reason": "Live show with Sal Vulcano and Jim Norton, but the audio is flawed and none are your core comics.",
+    "scored_at": "2026-12-01T06:43:16.856747+00:00"
+  },
+  "9f4820123633": {
+    "score": 84,
+    "category": "systems",
+    "filler": false,
+    "reason": "Séamus Maguire on finding facts before root cause; same lean thinking as your starred KPI Fireside and asking-better-questions picks.",
+    "scored_at": "2026-12-01T06:43:16.856747+00:00"
+  },
+  "27f37b23dde0": {
+    "score": 55,
+    "category": "business",
+    "filler": false,
+    "reason": "Big Tech and GLP-1 economics Q&A; you asked for less Prof G, but it's short and relevant.",
+    "scored_at": "2026-12-01T06:43:16.856747+00:00"
+  },
+  "2d805545ecf4": {
+    "score": 30,
+    "category": "other",
+    "filler": false,
+    "reason": "Leadership isolation talk with Daniel Hallak; not about AI or digital health despite the explore tag.",
+    "scored_at": "2026-12-01T06:43:16.856747+00:00"
   }
 }

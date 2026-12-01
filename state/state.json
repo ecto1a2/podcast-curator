@@ -925,6 +925,13 @@
         "Nonzero with Robert Wright"
       ],
       "problem": null
+    },
+    {
+      "date": "2026-12-01T06:43:16.856747+00:00",
+      "claude_ok": true,
+      "sent": 1,
+      "failed_feeds": [],
+      "problem": null
     }
   ],
   "feedback": [
@@ -966,17 +973,14 @@
     ]
   },
   "last_run": {
-    "at": "2026-11-30T11:29:10.817696+00:00",
+    "at": "2026-12-01T06:43:16.856747+00:00",
     "dry_run": false,
-    "candidates": 415,
-    "scored": 26,
+    "candidates": 388,
+    "scored": 22,
     "changes": [
-      "sent (regular, score 88): Pardon My Take / NFL Week 12, Fastest 2 Minutes, Every Game From Thanksgiving Through Sunday, Aaron Rodgers Burned It All Down Plus Who's Back Of The Week",
-      "sent (regular, score 93): Stavvy's World / #209 - Bobby Lee"
+      "sent (best available, score 90): We Might Be Drunk / Marc Maron w/ Mark Normand & Sam Morril - We Might Be Drunk Podcast"
     ],
-    "errors": [
-      "feed failed for Nonzero with Robert Wright: HTTP Error 403: Forbidden"
-    ]
+    "errors": []
   },
   "checkin_meta": {
     "2": {

@@ -482,6 +482,29 @@
       "explore_reason": null,
       "added_at": "2026-11-30T11:29:10.817696+00:00",
       "kind": "regular"
+    },
+    {
+      "id": "c92ef27de914",
+      "show": "We Might Be Drunk",
+      "title": "Marc Maron w/ Mark Normand & Sam Morril - We Might Be Drunk Podcast",
+      "audio_url": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/pfx.vpixl.com/u8u9X/mgln.ai/e/1118/clrtpod.com/m/arttrk.com/p/YMH00/traffic.megaphone.fm/YMH2332722151.mp3",
+      "audio_type": "audio/mpeg",
+      "published": "2026-11-30T02:00:00+00:00",
+      "minutes": 95,
+      "description": "Marc Maron joins Mark Normand and Sam Morril for halva, herring, and a few old comedy grudges. Maron talks about getting a real laugh out of Eddie Murphy, why he went with HBO for his stand-up specials, and what happened when he came in a little too hot opposite Robert De Niro on the set of Joker. Plus, stories from the Comedy Cellar and how airing old beefs helped turn WTF into the podcast every comic was listening to. Sponsored by: Willie’s Remedy+Get 20% off your first order with code WMBD, plus free shipping on orders over $95.https://drinkwillies.com/ HimsExplore personalized treatment op",
+      "link": "",
+      "guid": "c4b17dec-ec2b-11f1-b1ea-1f8ce2a50f95",
+      "image": "https://megaphone-images.spotifycdn.com/podcasts/594c7c94-98d7-11f0-a551-63ec77ca5cfb/image/207c13a897c640dcd7722654d69bd50b.png?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
+      "source": "subscribed",
+      "score": 90,
+      "category": "comedy",
+      "reason": "Marc Maron with Mark Normand and Sam Morril, trading comedy-world stories and old Comedy Cellar grudges.",
+      "buzz": null,
+      "buzz_note": null,
+      "explore_term": null,
+      "explore_reason": null,
+      "added_at": "2026-12-01T06:43:16.856747+00:00",
+      "kind": "discovery"
     }
   ],
   "history": [
@@ -766,6 +789,19 @@
       "removed_at": null,
       "explore_term": null,
       "rule_key": "Stavvy's World|2e93d7829c9d"
+    },
+    {
+      "id": "c92ef27de914",
+      "show": "We Might Be Drunk",
+      "title": "Marc Maron w/ Mark Normand & Sam Morril - We Might Be Drunk Podcast",
+      "source": "subscribed",
+      "category": "comedy",
+      "score": 90,
+      "minutes": 95,
+      "kind": "discovery",
+      "added_at": "2026-12-01T06:43:16.856747+00:00",
+      "removed_at": null,
+      "explore_term": null
     }
   ]
 }
