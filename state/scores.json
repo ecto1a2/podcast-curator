@@ -4571,88 +4571,88 @@
     "scored_at": "2026-11-24T05:28:50.437045+00:00"
   },
   "c73fe8b9aab0": {
-    "score": 55,
+    "score": 36,
     "category": "news",
-    "filler": false,
-    "reason": "Short, big-event briefing on Nvidia and Huang's return, but it is a daily headline roundup.",
-    "scored_at": "2026-11-24T11:14:38.642569+00:00"
+    "filler": true,
+    "reason": "A week-old headline roundup on topics already covered elsewhere.",
+    "scored_at": "2026-12-01T12:35:18.526676+00:00"
   },
   "69f896605bab": {
-    "score": 58,
+    "score": 42,
     "category": "sports",
     "filler": false,
-    "reason": "Pablo Torre with David Chang and Mina Kimes is fun, but it is a food-and-football novelty story.",
-    "scored_at": "2026-11-24T11:14:38.642569+00:00"
+    "reason": "Fun Pablo Torre food-and-football story with David Chang, but light and dated, more culture than business.",
+    "scored_at": "2026-12-01T12:35:18.526676+00:00"
   },
   "d47ebf5b3015": {
-    "score": 80,
+    "score": 82,
     "category": "ai",
     "filler": false,
-    "reason": "Ezra Klein on AI-driven cybersecurity chaos: a big systemic AI risk story, explained in depth.",
-    "scored_at": "2026-11-24T11:14:38.642569+00:00"
+    "reason": "Ezra Klein on AI-driven cybersecurity crisis; pairs well with your Moxie Marlinspike interest and AI risk focus.",
+    "scored_at": "2026-12-01T12:35:18.526676+00:00"
   },
   "14294c800e29": {
-    "score": 66,
+    "score": 52,
     "category": "business",
     "filler": false,
-    "reason": "Galloway and Elson on Huang's reinstatement and AI-market risk, though you wanted less Prof G.",
-    "scored_at": "2026-11-24T11:14:38.642569+00:00"
+    "reason": "Galloway on Jensen Huang's reinstatement; relevant AI-company angle but a repeat of the news and heavy Prof G.",
+    "scored_at": "2026-12-01T12:35:18.526676+00:00"
   },
   "ea1b0e971aba": {
-    "score": 68,
-    "category": "business",
+    "score": 58,
+    "category": "news",
     "filler": false,
-    "reason": "Economist's tight take on Huang's return and what it means for Nvidia, plus a measles segment.",
-    "scored_at": "2026-11-24T11:14:38.642569+00:00"
+    "reason": "Economist's daily briefing on Huang's return, now older news; the measles item adds a health angle.",
+    "scored_at": "2026-12-01T12:35:18.526676+00:00"
   },
   "52596c256731": {
     "score": 78,
     "category": "business",
     "filler": false,
-    "reason": "Bing Gordon on Bezos, Jobs and Amazon board lessons: operator depth in Knowledge Project style.",
-    "scored_at": "2026-11-24T11:14:38.642569+00:00"
+    "reason": "Bing Gordon on Amazon's board and Bezos, Jobs and Spielberg; deep operator insight on strategy.",
+    "scored_at": "2026-12-01T12:35:18.526676+00:00"
   },
   "0528a456c4db": {
-    "score": 22,
+    "score": 20,
     "category": "other",
     "filler": false,
-    "reason": "Movie-making nostalgia about Elf with Andy Richter, off your topics.",
-    "scored_at": "2026-11-24T11:14:38.642569+00:00"
+    "reason": "Christmas movie nostalgia with Andy Richter; off your topics.",
+    "scored_at": "2026-12-01T12:35:18.526676+00:00"
   },
   "2baa1ee07ee3": {
-    "score": 42,
+    "score": 30,
     "category": "news",
     "filler": false,
-    "reason": "Partisan political reaction at 100 minutes; the Nvidia angle is covered better elsewhere.",
-    "scored_at": "2026-11-24T11:14:38.642569+00:00"
+    "reason": "Long partisan political podcast, with Nvidia only one of several segments.",
+    "scored_at": "2026-12-01T12:35:18.526676+00:00"
   },
   "5dab9aeeb8d7": {
-    "score": 55,
+    "score": 44,
     "category": "big_ideas",
     "filler": false,
-    "reason": "Daniel Cox on young men, dating and the gender divide has some relevance to your raising-boys interests.",
-    "scored_at": "2026-11-24T11:14:38.642569+00:00"
+    "reason": "Daniel Cox on young men and the dating divide; a relationships angle, but only loosely on-topic.",
+    "scored_at": "2026-12-01T12:35:18.526676+00:00"
   },
   "c983acb8f931": {
-    "score": 83,
+    "score": 84,
     "category": "business",
     "filler": false,
-    "reason": "Odd Lots on Huang's return and the AI trade: sharp market analysis on your top theme.",
-    "scored_at": "2026-11-24T11:14:38.642569+00:00"
+    "reason": "Odd Lots on Huang's return and the AI trade; a new topic you asked for, with specialist guests.",
+    "scored_at": "2026-12-01T12:35:18.526676+00:00"
   },
   "a0bb620d13c4": {
-    "score": 50,
+    "score": 35,
     "category": "parenting",
     "filler": false,
-    "reason": "Dr. Becky is a favorite, but this holiday Q&A is a lighter, generic episode.",
-    "scored_at": "2026-11-24T11:14:38.642569+00:00"
+    "reason": "Short holiday Q&A from Dr. Becky; light, and parenting is occasional.",
+    "scored_at": "2026-12-01T12:35:18.526676+00:00"
   },
   "94701a0e8a3e": {
-    "score": 82,
-    "category": "ai",
+    "score": 88,
+    "category": "business",
     "filler": false,
-    "reason": "Steve Eisman, of The Big Short, on whether AI is a bubble: strong guest on your core theme.",
-    "scored_at": "2026-11-24T11:14:38.642569+00:00"
+    "reason": "Steve Eisman, of The Big Short, on an AI bubble and the next crisis; strong AI-markets fit.",
+    "scored_at": "2026-12-01T12:35:18.526676+00:00"
   },
   "335ed2b8aaf5": {
     "score": 80,
@@ -5626,5 +5626,89 @@
     "filler": false,
     "reason": "Leadership isolation talk with Daniel Hallak; not about AI or digital health despite the explore tag.",
     "scored_at": "2026-12-01T06:43:16.856747+00:00"
+  },
+  "299e9a2b07da": {
+    "score": 50,
+    "category": "news",
+    "filler": false,
+    "reason": "Short NPR rundown touching Nvidia hearings, but it's a daily headline roundup, so only a modest fit.",
+    "scored_at": "2026-12-01T12:35:18.526676+00:00"
+  },
+  "d3b8fd0cb2c5": {
+    "score": 38,
+    "category": "other",
+    "filler": true,
+    "reason": "A rerun vault episode about a voice actor, off your topics and not new content.",
+    "scored_at": "2026-12-01T12:35:18.526676+00:00"
+  },
+  "6559d20863b0": {
+    "score": 66,
+    "category": "big_ideas",
+    "filler": false,
+    "reason": "Ezra Klein with Kazuo Ishiguro on AI and what it means to be human; strong but literary.",
+    "scored_at": "2026-12-01T12:35:18.526676+00:00"
+  },
+  "597c617700c1": {
+    "score": 64,
+    "category": "business",
+    "filler": false,
+    "reason": "Nvidia board shake-up and tariffs, but you've said you get enough markets from Prof G.",
+    "scored_at": "2026-12-01T12:35:18.526676+00:00"
+  },
+  "e4505c7b81d6": {
+    "score": 66,
+    "category": "systems",
+    "filler": false,
+    "reason": "Stanford's Nir Halevy on diagnosing and fixing hierarchies; solid organizational systems thinking in a short slot.",
+    "scored_at": "2026-12-01T12:35:18.526676+00:00"
+  },
+  "9ab563ab970f": {
+    "score": 55,
+    "category": "business",
+    "filler": false,
+    "reason": "Knowledge Project on Ogilvy and persuasion; a decent mental-models fit but not a core topic.",
+    "scored_at": "2026-12-01T12:35:18.526676+00:00"
+  },
+  "4f16a3a11dc7": {
+    "score": 40,
+    "category": "parenting",
+    "filler": false,
+    "reason": "Family systems and habits angle, but generic parenting advice from a lower-tier source.",
+    "scored_at": "2026-12-01T12:35:18.526676+00:00"
+  },
+  "9845462f3c29": {
+    "score": 28,
+    "category": "news",
+    "filler": false,
+    "reason": "Partisan 2028 political chatter; not a topic you follow.",
+    "scored_at": "2026-12-01T12:35:18.526676+00:00"
+  },
+  "8934be7d5610": {
+    "score": 70,
+    "category": "news",
+    "filler": false,
+    "reason": "Concise Economist briefing on Huang's congressional grilling, chip smuggling, and teens' views of AI.",
+    "scored_at": "2026-12-01T12:35:18.526676+00:00"
+  },
+  "a9c2f7e96c68": {
+    "score": 72,
+    "category": "ai",
+    "filler": false,
+    "reason": "Adam Grant on AI and cheating plus Huang's return; a strong guest on AI and work.",
+    "scored_at": "2026-12-01T12:35:18.526676+00:00"
+  },
+  "a2b4ad6b39f9": {
+    "score": 50,
+    "category": "parenting",
+    "filler": false,
+    "reason": "Dr. Becky with Jonathan Haidt is excellent, but it's a revisit and parenting is occasional.",
+    "scored_at": "2026-12-01T12:35:18.526676+00:00"
+  },
+  "4bd2cda95998": {
+    "score": 86,
+    "category": "ai",
+    "filler": false,
+    "reason": "Nate Soares on superintelligence extinction risk; squarely your AI risk interest, though long at two hours.",
+    "scored_at": "2026-12-01T12:35:18.526676+00:00"
   }
 }

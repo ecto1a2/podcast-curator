@@ -932,6 +932,13 @@
       "sent": 1,
       "failed_feeds": [],
       "problem": null
+    },
+    {
+      "date": "2026-12-01T12:35:18.526676+00:00",
+      "claude_ok": true,
+      "sent": 0,
+      "failed_feeds": [],
+      "problem": null
     }
   ],
   "feedback": [
@@ -973,13 +980,11 @@
     ]
   },
   "last_run": {
-    "at": "2026-12-01T06:43:16.856747+00:00",
+    "at": "2026-12-01T12:35:18.526676+00:00",
     "dry_run": false,
-    "candidates": 388,
-    "scored": 22,
-    "changes": [
-      "sent (best available, score 90): We Might Be Drunk / Marc Maron w/ Mark Normand & Sam Morril - We Might Be Drunk Podcast"
-    ],
+    "candidates": 392,
+    "scored": 24,
+    "changes": [],
     "errors": []
   },
   "checkin_meta": {
