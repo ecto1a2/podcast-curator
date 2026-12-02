@@ -4333,25 +4333,25 @@
     "scored_at": "2026-11-30T05:42:46.889495+00:00"
   },
   "87803e9a3aec": {
-    "score": 30,
+    "score": 18,
     "category": "other",
     "filler": false,
-    "reason": "Generic productivity and habit-planning advice, only loosely tied to decision making.",
-    "scored_at": "2026-11-23T05:39:21.957298+00:00"
+    "reason": "Basic weekly planning advice; short but shallow.",
+    "scored_at": "2026-12-02T06:33:12.621763+00:00"
   },
   "f7c303d1e0de": {
-    "score": 42,
+    "score": 35,
     "category": "business",
     "filler": false,
-    "reason": "Tim Draper on thinking like an entrepreneur is business-adjacent, but it's a light self-improvement show.",
-    "scored_at": "2026-11-23T05:39:21.957298+00:00"
+    "reason": "Tim Draper on entrepreneurship is decent, but the show is a generic self-help format.",
+    "scored_at": "2026-12-02T06:33:12.621763+00:00"
   },
   "429f6566affa": {
-    "score": 12,
+    "score": 5,
     "category": "other",
     "filler": false,
-    "reason": "Mediumship and spirit communication is off your topics.",
-    "scored_at": "2026-11-23T05:39:21.957298+00:00"
+    "reason": "Mediumship and spirits; not your kind of consciousness topic.",
+    "scored_at": "2026-12-02T06:33:12.621763+00:00"
   },
   "63932b69738d": {
     "score": 12,
@@ -4382,11 +4382,11 @@
     "scored_at": "2026-11-23T05:39:21.957298+00:00"
   },
   "2e5052156670": {
-    "score": 66,
+    "score": 58,
     "category": "comedy",
     "filler": false,
-    "reason": "Tim Dillon riffs on Anthropic and Elon, in Nick Mullen's comedy orbit, so a decent comedy-meets-AI pick.",
-    "scored_at": "2026-11-23T05:39:21.957298+00:00"
+    "reason": "Tim Dillon riffing on Anthropic, Elon and doomsday prep; in Nick Mullen's circle, funny with some AI hook.",
+    "scored_at": "2026-12-02T06:33:12.621763+00:00"
   },
   "3d9633cf25db": {
     "score": 88,
@@ -4480,11 +4480,11 @@
     "scored_at": "2026-11-30T11:29:10.817696+00:00"
   },
   "748017364967": {
-    "score": 68,
+    "score": 58,
     "category": "systems",
     "filler": false,
-    "reason": "Cal Newport and Ben Meer on building repeatable systems instead of relying on discipline. It's a good systems-thinking fit.",
-    "scored_at": "2026-11-23T11:22:05.930736+00:00"
+    "reason": "Cal Newport and Ben Meer on systems over goals; relevant but more personal productivity than systems thinking.",
+    "scored_at": "2026-12-02T06:33:12.621763+00:00"
   },
   "22335a0f90d2": {
     "score": 72,
@@ -4662,46 +4662,46 @@
     "scored_at": "2026-11-25T05:29:39.788577+00:00"
   },
   "91bb63517e47": {
-    "score": 52,
+    "score": 42,
     "category": "geopolitics",
     "filler": false,
-    "reason": "Gerald Knaus is a deep expert on EU migration policy, but the UK-politics focus is only loosely on your topics.",
-    "scored_at": "2026-11-25T05:29:39.788577+00:00"
+    "reason": "Gerald Knaus is a sharp guest on European migration and Brexit, but UK politics is peripheral to you.",
+    "scored_at": "2026-12-02T06:33:12.621763+00:00"
   },
   "66f0b49462f1": {
+    "score": 50,
+    "category": "business",
+    "filler": false,
+    "reason": "Short Hank Green and Nilay Patel chat about effectiveness at work; mildly useful but mostly book promotion.",
+    "scored_at": "2026-12-02T06:33:12.621763+00:00"
+  },
+  "f380c161c18f": {
+    "score": 25,
+    "category": "business",
+    "filler": false,
+    "reason": "Holiday travel stock picks; light and not a topic you follow.",
+    "scored_at": "2026-12-02T06:33:12.621763+00:00"
+  },
+  "935996acc2ca": {
+    "score": 70,
+    "category": "crime_econ",
+    "filler": false,
+    "reason": "A $170M cattle Ponzi that fooled a major bank; fraud as a lens on finance, told well.",
+    "scored_at": "2026-12-02T06:33:12.621763+00:00"
+  },
+  "b0c357c3b8c5": {
+    "score": 80,
+    "category": "ai",
+    "filler": false,
+    "reason": "Dwarkesh answers the strongest objections to his recursive self-improvement essay; deep AI risk thinking you asked for.",
+    "scored_at": "2026-12-02T06:33:12.621763+00:00"
+  },
+  "534d7e483171": {
     "score": 55,
     "category": "business",
     "filler": false,
-    "reason": "Short, with Hank Green interviewing Nilay Patel on effectiveness at work, but it mostly promotes his book.",
-    "scored_at": "2026-11-25T05:29:39.788577+00:00"
-  },
-  "f380c161c18f": {
-    "score": 30,
-    "category": "business",
-    "filler": false,
-    "reason": "Travel stock picks are narrow stock-picking content that doesn't match your interests.",
-    "scored_at": "2026-11-25T05:29:39.788577+00:00"
-  },
-  "935996acc2ca": {
-    "score": 76,
-    "category": "crime_econ",
-    "filler": false,
-    "reason": "A $170M cattle Ponzi scheme that fooled a major bank. It's fraud as a lens on economics, in a short episode.",
-    "scored_at": "2026-11-25T05:29:39.788577+00:00"
-  },
-  "b0c357c3b8c5": {
-    "score": 84,
-    "category": "ai",
-    "filler": false,
-    "reason": "Dwarkesh responds to objections to his recursive self-improvement essay, which suits your AI risk interest and the Dwarkesh topic you asked for.",
-    "scored_at": "2026-11-25T05:29:39.788577+00:00"
-  },
-  "534d7e483171": {
-    "score": 52,
-    "category": "business",
-    "filler": false,
-    "reason": "Short and well run, with Durham's Aarron Atkinson-Toal on marketing psychology, but only loosely related to your interests.",
-    "scored_at": "2026-11-25T05:29:39.788577+00:00"
+    "reason": "Durham marketing professor on psychology behind buying; a short, decent HBR expert interview with moderate fit.",
+    "scored_at": "2026-12-02T06:33:12.621763+00:00"
   },
   "b9bc648617c0": {
     "score": 42,
@@ -5710,5 +5710,110 @@
     "filler": false,
     "reason": "Nate Soares on superintelligence extinction risk; squarely your AI risk interest, though long at two hours.",
     "scored_at": "2026-12-01T12:35:18.526676+00:00"
+  },
+  "a0698cbabe8b": {
+    "score": 45,
+    "category": "geopolitics",
+    "filler": false,
+    "reason": "Solid Goldhill and Campbell analysis of European politics, but it's more domestic politics than great-power strategy.",
+    "scored_at": "2026-12-02T06:33:12.621763+00:00"
+  },
+  "c4ac6a2b065d": {
+    "score": 42,
+    "category": "business",
+    "filler": false,
+    "reason": "Stock-picking chatter on a Tesla/SpaceX merger; light on depth and not much of the markets analysis you want.",
+    "scored_at": "2026-12-02T06:33:12.621763+00:00"
+  },
+  "c0f9208bf0a3": {
+    "score": 66,
+    "category": "healthcare",
+    "filler": false,
+    "reason": "Short WSJ look at GLP-1s for kids, covering pharma market expansion and risks; relevant to health strategy.",
+    "scored_at": "2026-12-02T06:33:12.621763+00:00"
+  },
+  "abd7bfa2d9b9": {
+    "score": 50,
+    "category": "comedy",
+    "filler": false,
+    "reason": "Raunchy comedy hangout with Bobby Lee; you passed on a Bobby Lee episode last time.",
+    "scored_at": "2026-12-02T06:33:12.621763+00:00"
+  },
+  "36cc5bc7e3f6": {
+    "score": 8,
+    "category": "other",
+    "filler": false,
+    "reason": "Spiritual self-help about energy and alignment; off your topics.",
+    "scored_at": "2026-12-02T06:33:12.621763+00:00"
+  },
+  "17872af20949": {
+    "score": 22,
+    "category": "other",
+    "filler": false,
+    "reason": "Generic self-improvement advice with little depth or expert guests.",
+    "scored_at": "2026-12-02T06:33:12.621763+00:00"
+  },
+  "a432da5d39c0": {
+    "score": 50,
+    "category": "big_ideas",
+    "filler": true,
+    "reason": "A 10-minute Sam Harris clip on meaning; fits your taste but it's a short clip, not a full episode.",
+    "scored_at": "2026-12-02T06:33:12.621763+00:00"
+  },
+  "db3bb1b6bc1c": {
+    "score": 82,
+    "category": "ai",
+    "filler": false,
+    "reason": "Cal Newport on the overlooked concern behind Anthropic's IPO; AI companies and work, in your lead theme.",
+    "scored_at": "2026-12-02T06:33:12.621763+00:00"
+  },
+  "770a0c6f3e6a": {
+    "score": 15,
+    "category": "other",
+    "filler": false,
+    "reason": "Generic habit-building tips; weak fit.",
+    "scored_at": "2026-12-02T06:33:12.621763+00:00"
+  },
+  "f0e64937e214": {
+    "score": 40,
+    "category": "ai",
+    "filler": false,
+    "reason": "Harari on AI, but framed through a religious Tower of Babel lens by a small show.",
+    "scored_at": "2026-12-02T06:33:12.621763+00:00"
+  },
+  "70827e563ee3": {
+    "score": 72,
+    "category": "healthcare",
+    "filler": false,
+    "reason": "STAT's quick take on the FDA leadership vacuum and China's biggest drugmakers; directly relevant to health strategy.",
+    "scored_at": "2026-12-02T06:33:12.621763+00:00"
+  },
+  "13020dd8177e": {
+    "score": 60,
+    "category": "healthcare",
+    "filler": false,
+    "reason": "Short STAT discussion of heart drug setbacks; useful biotech context but less policy-focused.",
+    "scored_at": "2026-12-02T06:33:12.621763+00:00"
+  },
+  "8460d2c087a0": {
+    "score": 70,
+    "category": "healthcare",
+    "filler": false,
+    "reason": "STAT on how Democrats' midterm win affects drug pricing and the FDA; relevant to health policy.",
+    "scored_at": "2026-12-02T06:33:12.621763+00:00"
+  },
+  "387b8d95185e": {
+    "score": 55,
+    "category": "healthcare",
+    "filler": false,
+    "reason": "Brief STAT debrief on Merck and Moderna's mRNA cancer vaccine data; more biotech than health system strategy.",
+    "scored_at": "2026-12-02T06:33:12.621763+00:00"
+  },
+  "33a9324b92f2": {
+    "score": 38,
+    "category": "healthcare",
+    "filler": false,
+    "reason": "A tribute to STAT's Helen Branswell; meaningful but light on strategy and policy content.",
+    "scored_at": "2026-12-02T06:33:12.621763+00:00"
   }
 }
