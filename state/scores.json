@@ -4368,11 +4368,11 @@
     "scored_at": "2026-11-23T05:39:21.957298+00:00"
   },
   "d6917e403837": {
-    "score": 73,
+    "score": 70,
     "category": "systems",
     "filler": false,
-    "reason": "Short Theory of Constraints case on WeWork using Alan Barnard's antifragility ideas, like your starred KPI Fireside episode.",
-    "scored_at": "2026-11-23T05:39:21.957298+00:00"
+    "reason": "Alan Barnard's Theory of Constraints lens on WeWork's collapse; close to your starred KPI Fireside episode.",
+    "scored_at": "2026-12-02T12:35:10.860144+00:00"
   },
   "4226ca10c95c": {
     "score": 77,
@@ -5815,5 +5815,47 @@
     "filler": false,
     "reason": "A tribute to STAT's Helen Branswell; meaningful but light on strategy and policy content.",
     "scored_at": "2026-12-02T06:33:12.621763+00:00"
+  },
+  "a74bca318ac7": {
+    "score": 52,
+    "category": "news",
+    "filler": false,
+    "reason": "Daily headline roundup, though the Jensen Huang testimony is a big AI story; thin on depth.",
+    "scored_at": "2026-12-02T12:35:10.860144+00:00"
+  },
+  "840aeb84bc01": {
+    "score": 82,
+    "category": "ai",
+    "filler": false,
+    "reason": "Chris McGuire breaks down the Jensen Huang hearings, which fits your AI, China and chips interest.",
+    "scored_at": "2026-12-02T12:35:10.860144+00:00"
+  },
+  "6916c8bd12d7": {
+    "score": 55,
+    "category": "business",
+    "filler": false,
+    "reason": "Short, well-told story on Buffett's famous index fund bet, though it sits at the edge of your topics.",
+    "scored_at": "2026-12-02T12:35:10.860144+00:00"
+  },
+  "17033e2a3bb4": {
+    "score": 38,
+    "category": "big_ideas",
+    "filler": false,
+    "reason": "Brian Greene is a great guest, but physics is outside your interests and it runs two hours.",
+    "scored_at": "2026-12-02T12:35:10.860144+00:00"
+  },
+  "32bd35250330": {
+    "score": 60,
+    "category": "news",
+    "filler": false,
+    "reason": "Economist take on Buffett's death plus Kim Jong Un in China; solid but broad.",
+    "scored_at": "2026-12-02T12:35:10.860144+00:00"
+  },
+  "821ab8344dd9": {
+    "score": 72,
+    "category": "business",
+    "filler": false,
+    "reason": "Nick Bloom, a Stanford economist, on AI, remote work and entry-level jobs; short and on your AI-and-work theme.",
+    "scored_at": "2026-12-02T12:35:10.860144+00:00"
   }
 }
