@@ -651,11 +651,11 @@
     "scored_at": "2026-11-18T21:49:08.368989+00:00"
   },
   "036593b70572": {
-    "score": 88,
+    "score": 82,
     "category": "big_ideas",
     "filler": false,
-    "reason": "Tyler Cowen interviews Terence Tao, a rare deep-expert conversation on what proof and beauty feel like.",
-    "scored_at": "2026-11-26T11:18:57.920890+00:00"
+    "reason": "Tyler Cowen with Terence Tao, an extraordinary specialist, on proof, beauty and the future of mathematics.",
+    "scored_at": "2026-12-03T12:41:08.728157+00:00"
   },
   "4112720c829f": {
     "score": 30,
@@ -1183,11 +1183,11 @@
     "scored_at": "2026-12-03T06:52:33.357182+00:00"
   },
   "4b34a9a7c7dc": {
-    "score": 58,
+    "score": 72,
     "category": "business",
     "filler": false,
-    "reason": "John Morley on why law firms collapse like bank runs, a neat systems-style case study.",
-    "scored_at": "2026-11-26T11:18:57.920890+00:00"
+    "reason": "Jon McNeill on how Musk solves problems, a first-principles operator story in Knowledge Project style.",
+    "scored_at": "2026-12-03T12:41:08.728157+00:00"
   },
   "ec7467e583ec": {
     "score": 42,
@@ -1799,25 +1799,25 @@
     "scored_at": "2026-11-19T10:25:12.507568+00:00"
   },
   "0801352e7a99": {
-    "score": 42,
+    "score": 50,
     "category": "news",
     "filler": false,
-    "reason": "Robert Reich on Democratic strategy, mostly domestic politics, with a short parenting note.",
-    "scored_at": "2026-11-26T11:18:57.920890+00:00"
+    "reason": "Robert Reich on Democratic strategy is mostly domestic politics, and it's Prof G again.",
+    "scored_at": "2026-12-03T12:41:08.728157+00:00"
   },
   "7aac002d5264": {
-    "score": 80,
+    "score": 88,
     "category": "ai",
     "filler": false,
-    "reason": "Odd Lots on the AI buildout's financing, the Anthropic IPO and the Nvidia turmoil.",
-    "scored_at": "2026-11-26T11:18:57.920890+00:00"
+    "reason": "Odd Lots on the Anthropic IPO, Nvidia and AI buildout financing, with sharp specialist analysis.",
+    "scored_at": "2026-12-03T12:41:08.728157+00:00"
   },
   "ebcc2a53f4cf": {
-    "score": 82,
+    "score": 78,
     "category": "healthcare",
     "filler": false,
-    "reason": "Martin Gaynor on whether the Sutter Health suits curbed hospital consolidation, directly relevant to health system strategy.",
-    "scored_at": "2026-11-26T11:18:57.920890+00:00"
+    "reason": "Martin Gaynor on the Sutter Health lawsuits and hospital consolidation, directly relevant to health system strategy.",
+    "scored_at": "2026-12-03T12:41:08.728157+00:00"
   },
   "692f7d931154": {
     "score": 34,
@@ -1830,15 +1830,15 @@
     "score": 66,
     "category": "geopolitics",
     "filler": false,
-    "reason": "Xi, Putin and Trump at APEC in Shenzhen, explained briefly by the Economist's China correspondent.",
-    "scored_at": "2026-11-26T11:18:57.920890+00:00"
+    "reason": "Xi, Putin and Trump meeting at APEC, a short and relevant take on great-power strategy.",
+    "scored_at": "2026-12-03T12:41:08.728157+00:00"
   },
   "b764874dbe43": {
-    "score": 64,
+    "score": 68,
     "category": "ai",
     "filler": false,
-    "reason": "What Huang's exit means for Nvidia, covering export controls and the AI chip race.",
-    "scored_at": "2026-11-26T11:18:57.920890+00:00"
+    "reason": "Nvidia after Huang, covering export controls and the AI aftershocks, in a short format.",
+    "scored_at": "2026-12-03T12:41:08.728157+00:00"
   },
   "b4294600e18a": {
     "score": 50,
@@ -1855,11 +1855,11 @@
     "scored_at": "2026-11-26T11:18:57.920890+00:00"
   },
   "08a0368dd095": {
-    "score": 55,
-    "category": "business",
+    "score": 58,
+    "category": "ai",
     "filler": false,
-    "reason": "Who succeeds Jensen Huang and how Nvidia survives the transition, plus Russia's Africa push.",
-    "scored_at": "2026-11-26T11:18:57.920890+00:00"
+    "reason": "Short take on Nvidia's leadership transition, partly overlapping with other Nvidia episodes.",
+    "scored_at": "2026-12-03T12:41:08.728157+00:00"
   },
   "e2528787bd64": {
     "score": 48,
@@ -1904,60 +1904,60 @@
     "scored_at": "2026-11-26T11:18:57.920890+00:00"
   },
   "6e7502c80077": {
-    "score": 42,
-    "category": "news",
-    "filler": false,
-    "reason": "Andy Burnham interview on UK foreign policy; moderate fit, mostly British politics.",
-    "scored_at": "2026-11-26T11:18:57.920890+00:00"
-  },
-  "41973d761010": {
-    "score": 62,
-    "category": "healthcare",
-    "filler": false,
-    "reason": "The business of longevity drugs after GLP-1s ties healthcare and biotech strategy in a short listen.",
-    "scored_at": "2026-11-26T11:18:57.920890+00:00"
-  },
-  "f76ea9c03bc4": {
-    "score": 72,
-    "category": "geopolitics",
-    "filler": false,
-    "reason": "Robert Pape on Iran war escalation is a deep-expert geopolitics conversation on a show you've starred.",
-    "scored_at": "2026-11-26T11:18:57.920890+00:00"
-  },
-  "a3877caa7a51": {
     "score": 45,
     "category": "news",
     "filler": false,
-    "reason": "Midterm results recap is a big event, but US partisan politics is not your core interest.",
-    "scored_at": "2026-11-26T11:18:57.920890+00:00"
+    "reason": "Interview with the UK prime minister on foreign policy. It's a mostly British politics angle, so only moderately relevant.",
+    "scored_at": "2026-12-03T12:41:08.728157+00:00"
   },
-  "c0b602365c89": {
-    "score": 60,
-    "category": "business",
-    "filler": false,
-    "reason": "K.C. Irving's story of vertical integration is a strong business deep dive, but at 125 minutes it runs long.",
-    "scored_at": "2026-11-26T11:18:57.920890+00:00"
-  },
-  "99a75ff73f8f": {
-    "score": 50,
+  "41973d761010": {
+    "score": 55,
     "category": "healthcare",
     "filler": false,
-    "reason": "Startups tackling egg aging and miscarriage is health innovation, though the fit is adjacent.",
-    "scored_at": "2026-11-26T11:18:57.920890+00:00"
+    "reason": "The business of longevity drugs after GLP-1s is a useful biotech and strategy angle, though short and light.",
+    "scored_at": "2026-12-03T12:41:08.728157+00:00"
   },
-  "8bfac2092c39": {
-    "score": 30,
-    "category": "news",
-    "filler": false,
-    "reason": "Midterms preview is a daily-style news roundup, outside your interests.",
-    "scored_at": "2026-11-26T11:18:57.920890+00:00"
-  },
-  "b12e0ff02224": {
-    "score": 50,
+  "f76ea9c03bc4": {
+    "score": 80,
     "category": "geopolitics",
     "filler": false,
-    "reason": "A 25-year assessment of Modi and India's direction is useful for how the world works.",
-    "scored_at": "2026-11-26T11:18:57.920890+00:00"
+    "reason": "Robert Pape is a deep expert on political violence and the Iran war. It fits your Diary of a CEO stars on geopolitics.",
+    "scored_at": "2026-12-03T12:41:08.728157+00:00"
+  },
+  "a3877caa7a51": {
+    "score": 38,
+    "category": "news",
+    "filler": false,
+    "reason": "A midterm results recap. It's a daily-style news roundup, not a big explained event.",
+    "scored_at": "2026-12-03T12:41:08.728157+00:00"
+  },
+  "c0b602365c89": {
+    "score": 55,
+    "category": "business",
+    "filler": false,
+    "reason": "Deep business dive on K.C. Irving's empire building. Strategy-rich, but it runs over two hours.",
+    "scored_at": "2026-12-03T12:41:08.728157+00:00"
+  },
+  "99a75ff73f8f": {
+    "score": 42,
+    "category": "healthcare",
+    "filler": false,
+    "reason": "Fertility biotech startups are loosely health-related, but the episode is a general news mix.",
+    "scored_at": "2026-12-03T12:41:08.728157+00:00"
+  },
+  "8bfac2092c39": {
+    "score": 86,
+    "category": "ai",
+    "filler": false,
+    "reason": "Wall Street's view of the AI trade after the Anthropic S-1. It fits your AI-business and Odd Lots interest.",
+    "scored_at": "2026-12-03T12:41:08.728157+00:00"
+  },
+  "b12e0ff02224": {
+    "score": 40,
+    "category": "geopolitics",
+    "filler": false,
+    "reason": "A 25-year look at Modi has some geopolitical value, but it's a general news episode.",
+    "scored_at": "2026-12-03T12:41:08.728157+00:00"
   },
   "158f1bc16f5b": {
     "score": 42,
@@ -1967,11 +1967,11 @@
     "scored_at": "2026-11-26T11:18:57.920890+00:00"
   },
   "114127a95b5d": {
-    "score": 74,
+    "score": 66,
     "category": "healthcare",
     "filler": false,
-    "reason": "Medicaid work requirements and outreach efforts are directly relevant to your health system strategy work.",
-    "scored_at": "2026-11-26T11:18:57.920890+00:00"
+    "reason": "Medicaid work requirements outreach is directly relevant health policy for a health system strategist, with expert guests.",
+    "scored_at": "2026-12-03T12:41:08.728157+00:00"
   },
   "ed0f449323a3": {
     "score": 98,
@@ -1981,11 +1981,11 @@
     "scored_at": "2026-11-19T10:25:12.507568+00:00"
   },
   "40bf828fad7c": {
-    "score": 40,
+    "score": 30,
     "category": "comedy",
     "filler": false,
-    "reason": "Comedy roundtable with Luis J. Gomez, but none of your favorite comedians are on it.",
-    "scored_at": "2026-11-26T11:18:57.920890+00:00"
+    "reason": "A raunchy comedy podcast with guests outside your favorite comedians. Not a strong fit.",
+    "scored_at": "2026-12-03T12:41:08.728157+00:00"
   },
   "c1cdc704dc21": {
     "score": 50,
@@ -2012,15 +2012,15 @@
     "score": 35,
     "category": "cooking",
     "filler": true,
-    "reason": "A rerun of the James Hoffmann coffee episode with no new content.",
-    "scored_at": "2026-11-26T11:18:57.920890+00:00"
+    "reason": "A rerun coffee episode with James Hoffmann. It's pleasant but not new content.",
+    "scored_at": "2026-12-03T12:41:08.728157+00:00"
   },
   "d361ad0906ea": {
-    "score": 55,
+    "score": 72,
     "category": "business",
     "filler": false,
-    "reason": "Ken Chenault on leading Amex through 9/11 and 2008 is a solid operator conversation.",
-    "scored_at": "2026-11-26T11:18:57.920890+00:00"
+    "reason": "Ken Chenault on leading through crisis and defining reality. It's a short, high-quality operator interview.",
+    "scored_at": "2026-12-03T12:41:08.728157+00:00"
   },
   "8eebdc8fdf57": {
     "score": 88,
@@ -2030,18 +2030,18 @@
     "scored_at": "2026-11-26T11:18:57.920890+00:00"
   },
   "46be77c182de": {
-    "score": 55,
-    "category": "systems",
-    "filler": false,
-    "reason": "Steven Kotler on flow and peak performance is solid on The Knowledge Project, but only loosely tied to your core topics.",
-    "scored_at": "2026-11-26T11:18:57.920890+00:00"
-  },
-  "c5bb0397f606": {
-    "score": 55,
+    "score": 50,
     "category": "big_ideas",
     "filler": false,
-    "reason": "James Marriott on the death of reading and a post-literate society is a thoughtful big-ideas conversation.",
-    "scored_at": "2026-11-26T11:18:57.920890+00:00"
+    "reason": "Steven Kotler on flow and peak performance. It's decent, but not core to your interests.",
+    "scored_at": "2026-12-03T12:41:08.728157+00:00"
+  },
+  "c5bb0397f606": {
+    "score": 58,
+    "category": "big_ideas",
+    "filler": false,
+    "reason": "James Marriott on the decline of reading and post-literate society. It's an interesting big-ideas topic.",
+    "scored_at": "2026-12-03T12:41:08.728157+00:00"
   },
   "f89ebccdd893": {
     "score": 38,
@@ -2054,29 +2054,29 @@
     "score": 25,
     "category": "news",
     "filler": false,
-    "reason": "Partisan campaign banter and daily politics, not a topic you follow.",
-    "scored_at": "2026-11-26T11:18:57.920890+00:00"
+    "reason": "A partisan political podcast on campaign-trail news, not a major event explained.",
+    "scored_at": "2026-12-03T12:41:08.728157+00:00"
   },
   "e96352daad64": {
-    "score": 58,
+    "score": 50,
     "category": "parenting",
     "filler": false,
-    "reason": "Dr. Becky with Chelsea Handler is a fun, insightful parenting angle.",
-    "scored_at": "2026-11-26T11:18:57.920890+00:00"
+    "reason": "Dr. Becky with Chelsea Handler on kids and parents. It fits your occasional parenting slot.",
+    "scored_at": "2026-12-03T12:41:08.728157+00:00"
   },
   "7b889d131fdd": {
-    "score": 38,
+    "score": 40,
     "category": "comedy",
     "filler": false,
-    "reason": "Comedy hangout with none of your favorite comedians, so it is a weak fit.",
-    "scored_at": "2026-11-26T11:18:57.920890+00:00"
+    "reason": "Stand-up comedy hangout that isn't from your named comedians. Fun but not a priority.",
+    "scored_at": "2026-12-03T12:41:08.728157+00:00"
   },
   "47a480b24968": {
     "score": 50,
     "category": "systems",
     "filler": false,
-    "reason": "KPI Fireside is a show you've starred, but this Utah business-lessons episode is only loosely related to your interests.",
-    "scored_at": "2026-11-26T11:18:57.920890+00:00"
+    "reason": "A KPI Fireside episode on Utah business lessons. It's on your continuous improvement theme but less specific.",
+    "scored_at": "2026-12-03T12:41:08.728157+00:00"
   },
   "85c629fd740a": {
     "score": 42,
@@ -2089,8 +2089,8 @@
     "score": 35,
     "category": "history",
     "filler": false,
-    "reason": "Garfield's rise is narrative history from a book about his assassination, so it is only a loose fit.",
-    "scored_at": "2026-11-26T11:18:57.920890+00:00"
+    "reason": "A book summary about Garfield's rise that ends in assassination. It's loosely historical and not a strong fit.",
+    "scored_at": "2026-12-03T12:41:08.728157+00:00"
   },
   "a8cb9ea5974d": {
     "score": 35,
@@ -2100,39 +2100,39 @@
     "scored_at": "2026-11-19T10:25:12.507568+00:00"
   },
   "7408a9334463": {
-    "score": 72,
+    "score": 62,
     "category": "comedy",
     "filler": false,
-    "reason": "Sam Morril on Bad Friends is a comedian you like, and a loose hang is fine.",
-    "scored_at": "2026-11-26T11:18:57.920890+00:00"
+    "reason": "Sam Morril guesting on Bad Friends. He's a comedian you like, though it's a looser hangout episode.",
+    "scored_at": "2026-12-03T12:41:08.728157+00:00"
   },
   "4e2fc9e964c0": {
-    "score": 80,
-    "category": "ai",
-    "filler": false,
-    "reason": "Lindsay Owens on how AI agents change pricing ties AI to business and the economy, and Odd Lots is sharp.",
-    "scored_at": "2026-11-26T11:18:57.920890+00:00"
-  },
-  "c69c979b1430": {
     "score": 84,
     "category": "ai",
     "filler": false,
-    "reason": "Bill Maher and Justine Bateman argue about AI on Club Random, a format you starred.",
-    "scored_at": "2026-11-26T11:18:57.920890+00:00"
+    "reason": "Lindsay Owens on how AI agents change prices. It joins AI and economics, with sharp Odd Lots questions.",
+    "scored_at": "2026-12-03T12:41:08.728157+00:00"
+  },
+  "c69c979b1430": {
+    "score": 82,
+    "category": "ai",
+    "filler": false,
+    "reason": "Bill Maher and Justine Bateman debate AI, and a Club Random episode is close to your stars.",
+    "scored_at": "2026-12-03T12:41:08.728157+00:00"
   },
   "44aa7f5b5c99": {
-    "score": 70,
+    "score": 66,
     "category": "business",
     "filler": false,
-    "reason": "Mark Cuban on AI, sales, and market crashes is operator-level business talk with an AI angle.",
-    "scored_at": "2026-11-26T11:18:57.920890+00:00"
+    "reason": "Mark Cuban on AI, sales, and market crashes. It's strong, though the format is somewhat generic.",
+    "scored_at": "2026-12-03T12:41:08.728157+00:00"
   },
   "27c2d73c9379": {
-    "score": 38,
+    "score": 34,
     "category": "news",
     "filler": false,
-    "reason": "Eric Holder on stopping election theft is partisan political talk outside your core topics.",
-    "scored_at": "2026-11-26T11:18:57.920890+00:00"
+    "reason": "Eric Holder on election subversion is politically focused and partisan, so it's a weaker fit.",
+    "scored_at": "2026-12-03T12:41:08.728157+00:00"
   },
   "d59502d0281e": {
     "score": 38,
@@ -2142,11 +2142,11 @@
     "scored_at": "2026-11-19T10:25:12.507568+00:00"
   },
   "8675d7128c39": {
-    "score": 52,
+    "score": 55,
     "category": "business",
     "filler": false,
-    "reason": "A restaurateur's three-decade operating story is a decent operator interview, but the topic is adjacent.",
-    "scored_at": "2026-11-26T11:18:57.920890+00:00"
+    "reason": "Odd Lots on a Chicago restaurateur and how he has kept a restaurant open for decades. It's a good operator story.",
+    "scored_at": "2026-12-03T12:41:08.728157+00:00"
   },
   "82a82b01d7fc": {
     "score": 90,
@@ -2156,18 +2156,18 @@
     "scored_at": "2026-11-26T11:18:57.920890+00:00"
   },
   "1549a782903c": {
-    "score": 62,
+    "score": 72,
     "category": "ai",
     "filler": false,
-    "reason": "AI and creative work is on your AI-and-work theme, but this is a general-audience take.",
-    "scored_at": "2026-11-26T11:18:57.920890+00:00"
+    "reason": "Freakonomics on AI's effect on human creativity and work. It's relevant to your AI and work interest.",
+    "scored_at": "2026-12-03T12:41:08.728157+00:00"
   },
   "a1475af656e8": {
     "score": 25,
     "category": "news",
     "filler": false,
-    "reason": "Partisan midterm polling talk, not a big event explained in depth.",
-    "scored_at": "2026-11-26T11:18:57.920890+00:00"
+    "reason": "A partisan political podcast on polls and campaign news, with little overlap with your interests.",
+    "scored_at": "2026-12-03T12:41:08.728157+00:00"
   },
   "b5eb1fe21423": {
     "score": 55,
@@ -2184,39 +2184,39 @@
     "scored_at": "2026-11-19T10:25:12.507568+00:00"
   },
   "892265d5b561": {
-    "score": 55,
+    "score": 58,
     "category": "history",
     "filler": false,
-    "reason": "Odd Lots on Maria Edgeworth and early economic ideas. It's interesting, but a niche literary angle.",
-    "scored_at": "2026-11-26T11:18:57.920890+00:00"
+    "reason": "Odd Lots on Maria Edgeworth and early economic literature is an interesting economics-history tangent.",
+    "scored_at": "2026-12-03T12:41:08.728157+00:00"
   },
   "c1cb7a53fda9": {
-    "score": 22,
+    "score": 40,
     "category": "cooking",
     "filler": false,
-    "reason": "Indian street food with chef Meherwan Irani. Cooking is only an occasional interest for you.",
-    "scored_at": "2026-11-26T11:18:57.920890+00:00"
+    "reason": "Indian street food with a chef is an occasional-cooking fit, but it's not a priority.",
+    "scored_at": "2026-12-03T12:41:08.728157+00:00"
   },
   "353a9fd47abb": {
-    "score": 15,
+    "score": 25,
     "category": "cooking",
     "filler": false,
-    "reason": "Light kitchen humor with Roz Chast. It's low on your priority topics.",
-    "scored_at": "2026-11-26T11:18:57.920890+00:00"
+    "reason": "Cooking-adjacent and light, but it's a humor-driven kitchen book chat with little depth for you.",
+    "scored_at": "2026-12-03T12:41:08.728157+00:00"
   },
   "a54dc819137a": {
-    "score": 74,
-    "category": "ai",
-    "filler": true,
-    "reason": "Karen Hao on who controls AI and the AGI race, but it's a short clip of an earlier episode.",
-    "scored_at": "2026-11-26T11:18:57.920890+00:00"
-  },
-  "b1dcbbc03b06": {
-    "score": 82,
+    "score": 72,
     "category": "ai",
     "filler": false,
-    "reason": "Dwarkesh's deep dive into the future of chips at Intel's fab. It's a topic you asked for.",
-    "scored_at": "2026-11-26T11:18:57.920890+00:00"
+    "reason": "Karen Hao on who controls AI and the AGI race; short, on your core AI theme.",
+    "scored_at": "2026-12-03T12:41:08.728157+00:00"
+  },
+  "b1dcbbc03b06": {
+    "score": 80,
+    "category": "ai",
+    "filler": false,
+    "reason": "Dwarkesh digs into Intel's fab and the future of chips, which underpin AI and geopolitics.",
+    "scored_at": "2026-12-03T12:41:08.728157+00:00"
   },
   "7f0ffa5227cf": {
     "score": 68,
@@ -2233,32 +2233,32 @@
     "scored_at": "2026-11-26T11:18:57.920890+00:00"
   },
   "90341e50ca92": {
-    "score": 72,
+    "score": 66,
     "category": "healthcare",
     "filler": false,
-    "reason": "Why Medicare Advantage plans keep disappearing, which bears directly on your health system strategy work.",
-    "scored_at": "2026-11-26T11:18:57.920890+00:00"
+    "reason": "Why Medicare Advantage plans keep vanishing, directly relevant to health system strategy and policy.",
+    "scored_at": "2026-12-03T12:41:08.728157+00:00"
   },
   "3acc7e63c6e7": {
-    "score": 12,
+    "score": 15,
     "category": "cooking",
     "filler": true,
-    "reason": "A 2022 archive rerun about ballpark vendors, with no new content.",
-    "scored_at": "2026-11-26T11:18:57.920890+00:00"
+    "reason": "A 2022 archive rerun about ballpark food vendors, not new content.",
+    "scored_at": "2026-12-03T12:41:08.728157+00:00"
   },
   "5e508f10519c": {
-    "score": 76,
+    "score": 68,
     "category": "geopolitics",
     "filler": false,
-    "reason": "President Zelenskyy on leading Ukraine through war and the cost of peace. Strong geopolitics, though long at 110 minutes.",
-    "scored_at": "2026-11-26T11:18:57.920890+00:00"
+    "reason": "Zelenskyy on wartime leadership and the cost of peace; long, but strong geopolitics from a rare guest.",
+    "scored_at": "2026-12-03T12:41:08.728157+00:00"
   },
   "94aa117bbb46": {
-    "score": 15,
+    "score": 12,
     "category": "comedy",
     "filler": false,
-    "reason": "A rowdy podcast episode with no tie to your listed comedians.",
-    "scored_at": "2026-11-26T11:18:57.920890+00:00"
+    "reason": "Not one of your comedians, and the episode is mostly chaotic banter.",
+    "scored_at": "2026-12-03T12:41:08.728157+00:00"
   },
   "113a3033e613": {
     "score": 62,
@@ -2282,25 +2282,25 @@
     "scored_at": "2026-12-01T06:43:16.856747+00:00"
   },
   "d2ef8647ceec": {
-    "score": 50,
+    "score": 55,
     "category": "business",
     "filler": false,
-    "reason": "Freakonomics on private equity's effects on the economy, a decent business topic that is marked as an update.",
-    "scored_at": "2026-11-26T11:18:57.920890+00:00"
+    "reason": "Private equity's economic impact, loosely tied to healthcare and markets, but it's an update of an older episode.",
+    "scored_at": "2026-12-03T12:41:08.728157+00:00"
   },
   "787695fc0d17": {
-    "score": 85,
+    "score": 86,
     "category": "ai",
     "filler": false,
-    "reason": "Cal Newport on AI regulation and its effect on learning. You starred his earlier AI conversation.",
-    "scored_at": "2026-11-26T11:18:57.920890+00:00"
+    "reason": "Cal Newport on AI regulation and its effect on learning; he's a past star of yours.",
+    "scored_at": "2026-12-03T12:41:08.728157+00:00"
   },
   "f16a07184eeb": {
-    "score": 50,
+    "score": 42,
     "category": "business",
     "filler": false,
-    "reason": "A short HBR episode on turning workplace envy into growth. It's pleasant but not central to your interests.",
-    "scored_at": "2026-11-26T11:18:57.920890+00:00"
+    "reason": "Short workplace psychology episode on turning envy into growth; useful but only loosely on your topics.",
+    "scored_at": "2026-12-03T12:41:08.728157+00:00"
   },
   "9da2b23e0ad1": {
     "score": 45,
@@ -2310,18 +2310,18 @@
     "scored_at": "2026-11-19T10:25:12.507568+00:00"
   },
   "a08f02382199": {
-    "score": 28,
+    "score": 25,
     "category": "other",
     "filler": false,
-    "reason": "Tips on mingling and small talk. It's off your topics.",
-    "scored_at": "2026-11-26T11:18:57.920890+00:00"
+    "reason": "Self-help on mingling and small talk, outside your core interests.",
+    "scored_at": "2026-12-03T12:41:08.728157+00:00"
   },
   "37fd18fd7804": {
-    "score": 22,
+    "score": 28,
     "category": "news",
     "filler": false,
-    "reason": "Partisan political commentary and daily news reaction. It's not a major event explained well.",
-    "scored_at": "2026-11-26T11:18:57.920890+00:00"
+    "reason": "Partisan daily political roundup, not the big-event explainer you prefer.",
+    "scored_at": "2026-12-03T12:41:08.728157+00:00"
   },
   "2b1ae554dbd7": {
     "score": 60,
@@ -2331,18 +2331,18 @@
     "scored_at": "2026-11-26T11:18:57.920890+00:00"
   },
   "b6d4ff1b4858": {
-    "score": 66,
+    "score": 58,
     "category": "parenting",
     "filler": false,
-    "reason": "Dr. Becky with astronaut Kellie Gerardi on raising kids who can survive failure. Parenting is occasional for you, but she's a favorite.",
-    "scored_at": "2026-11-26T11:18:57.920890+00:00"
+    "reason": "Dr. Becky on raising kids who survive failure, with astronaut Kellie Gerardi; fits your occasional parenting slot.",
+    "scored_at": "2026-12-03T12:41:08.728157+00:00"
   },
   "b5976bea83c7": {
-    "score": 30,
+    "score": 18,
     "category": "comedy",
     "filler": false,
-    "reason": "A storytelling comedy podcast with none of your listed comedians.",
-    "scored_at": "2026-11-26T11:18:57.920890+00:00"
+    "reason": "Raunchy comedy banter from comedians outside your list, with no ideas angle.",
+    "scored_at": "2026-12-03T12:41:08.728157+00:00"
   },
   "94a4b83e32bc": {
     "score": 78,
@@ -4949,18 +4949,18 @@
     "scored_at": "2026-11-26T11:18:57.920890+00:00"
   },
   "fc32d969b5cb": {
-    "score": 33,
+    "score": 22,
     "category": "news",
-    "filler": false,
-    "reason": "A daily headline roundup of storms and tariffs, with nothing major to explain in depth.",
-    "scored_at": "2026-11-26T11:18:57.920890+00:00"
+    "filler": true,
+    "reason": "A week-old daily headline roundup with nothing you'd need to catch up on.",
+    "scored_at": "2026-12-03T12:41:08.728157+00:00"
   },
   "f80a2a54cf29": {
     "score": 30,
     "category": "sports",
     "filler": true,
-    "reason": "A vault rerun from May with no new content, though Pablo Torre's Harambe story is fun.",
-    "scored_at": "2026-11-26T11:18:57.920890+00:00"
+    "reason": "A rerun about Harambe and a zoo mystery, light on business or corruption angles.",
+    "scored_at": "2026-12-03T12:41:08.728157+00:00"
   },
   "57ebe8d962fc": {
     "score": 86,
@@ -4984,32 +4984,32 @@
     "scored_at": "2026-11-26T11:18:57.920890+00:00"
   },
   "04201b69bc9c": {
-    "score": 35,
+    "score": 40,
     "category": "news",
     "filler": false,
-    "reason": "Spanish election and Mattel, a short briefing with little tie to your interests.",
-    "scored_at": "2026-11-26T11:18:57.920890+00:00"
+    "reason": "Spain election and toys, a general news roundup that is a bit dated.",
+    "scored_at": "2026-12-03T12:41:08.728157+00:00"
   },
   "e6d3418f28ea": {
-    "score": 70,
+    "score": 78,
     "category": "business",
     "filler": false,
-    "reason": "Historian Marc Levinson on how UPS built modern logistics, a good company deep dive with a systems angle.",
-    "scored_at": "2026-11-26T11:18:57.920890+00:00"
+    "reason": "Marc Levinson on how UPS created modern logistics, a supply-chain deep dive from an author-expert.",
+    "scored_at": "2026-12-03T12:41:08.728157+00:00"
   },
   "6daed3821f32": {
-    "score": 72,
+    "score": 62,
     "category": "healthcare",
     "filler": false,
-    "reason": "Rural health care access and emerging fixes, solid health policy reporting from Tradeoffs.",
-    "scored_at": "2026-11-26T11:18:57.920890+00:00"
+    "reason": "Rural health care crisis and emerging solutions, relevant to health system strategy.",
+    "scored_at": "2026-12-03T12:41:08.728157+00:00"
   },
   "a38c686dc068": {
-    "score": 38,
+    "score": 40,
     "category": "other",
     "filler": false,
-    "reason": "Ethical hacker Ryan Montgomery on personal privacy; cybersecurity is off your topics and the episode runs long.",
-    "scored_at": "2026-11-26T11:18:57.920890+00:00"
+    "reason": "Ethical hacker on personal privacy, only tangentially connected to your interests and long.",
+    "scored_at": "2026-12-03T12:41:08.728157+00:00"
   },
   "cbd3c482e68b_dup_guard": {
     "score": 0,
@@ -5955,5 +5955,96 @@
     "filler": false,
     "reason": "Anthropic cofounder Jack Clark on AI and society, in a short 19-minute episode.",
     "scored_at": "2026-12-03T06:52:33.357182+00:00"
+  },
+  "e768127ad750": {
+    "score": 30,
+    "category": "news",
+    "filler": false,
+    "reason": "A daily headline roundup, and nothing here is a major event explained in depth.",
+    "scored_at": "2026-12-03T12:41:08.728157+00:00"
+  },
+  "6eedcb44a09d": {
+    "score": 88,
+    "category": "healthcare",
+    "filler": false,
+    "reason": "Zocdoc CEO Oliver Kharraz on AI agents and the end of websites, which fits digital health and AI strategy.",
+    "scored_at": "2026-12-03T12:41:08.728157+00:00"
+  },
+  "5a57ccaaf029": {
+    "score": 66,
+    "category": "sports",
+    "filler": false,
+    "reason": "Pablo Torre on the business side of sports: MLB salary-cap stakes, private equity, billionaire owners.",
+    "scored_at": "2026-12-03T12:41:08.728157+00:00"
+  },
+  "7acbb940c8a4": {
+    "score": 58,
+    "category": "business",
+    "filler": false,
+    "reason": "Robert Armstrong of the FT on Buffett's legacy plus Jensen Huang hearings, though you said less Prof G.",
+    "scored_at": "2026-12-03T12:41:08.728157+00:00"
+  },
+  "b7b2f7013367": {
+    "score": 93,
+    "category": "ai",
+    "filler": false,
+    "reason": "Ezra Klein on AI bottlenecks and the AI boom, with Odd Lots hosts, hits your top themes.",
+    "scored_at": "2026-12-03T12:41:08.728157+00:00"
+  },
+  "70c95b79a1b6": {
+    "score": 80,
+    "category": "ai",
+    "filler": false,
+    "reason": "Pentagon's Emil Michael on the Anthropic dispute, Nvidia, China chip exports and AI in warfare.",
+    "scored_at": "2026-12-03T12:41:08.728157+00:00"
+  },
+  "f775c91dfd1e": {
+    "score": 58,
+    "category": "business",
+    "filler": false,
+    "reason": "HCLTech's CEO on halving headcount while doubling revenue with AI, a useful AI-and-work angle.",
+    "scored_at": "2026-12-03T12:41:08.728157+00:00"
+  },
+  "610fa64ac9ef": {
+    "score": 55,
+    "category": "geopolitics",
+    "filler": false,
+    "reason": "Short Economist episode on Kazakhstan's AI push, with a geopolitical angle.",
+    "scored_at": "2026-12-03T12:41:08.728157+00:00"
+  },
+  "607d6a3399b6": {
+    "score": 60,
+    "category": "geopolitics",
+    "filler": false,
+    "reason": "Anne Applebaum is a strong guest, though the midterms politics only loosely fits your interests.",
+    "scored_at": "2026-12-03T12:41:08.728157+00:00"
+  },
+  "b93ed4dbf7ab": {
+    "score": 94,
+    "category": "healthcare",
+    "filler": false,
+    "reason": "Bob Wachter on AI as a golden age for medicine, squarely on AI in healthcare.",
+    "scored_at": "2026-12-03T12:41:08.728157+00:00"
+  },
+  "05dba1e2abe9": {
+    "score": 38,
+    "category": "cooking",
+    "filler": true,
+    "reason": "Stanley Tucci archive rerun, more celebrity food chat than cooking.",
+    "scored_at": "2026-12-03T12:41:08.728157+00:00"
+  },
+  "4b34a9a7c7dd": {
+    "score": 0,
+    "category": "other",
+    "filler": true,
+    "reason": "placeholder",
+    "scored_at": "2026-12-03T12:41:08.728157+00:00"
+  },
+  "4b34a9a7c7de": {
+    "score": 0,
+    "category": "other",
+    "filler": true,
+    "reason": "placeholder",
+    "scored_at": "2026-12-03T12:41:08.728157+00:00"
   }
 }

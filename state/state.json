@@ -789,13 +789,6 @@
   },
   "health": [
     {
-      "date": "2026-11-19T12:21:10.365547+00:00",
-      "claude_ok": true,
-      "sent": 1,
-      "failed_feeds": [],
-      "problem": null
-    },
-    {
       "date": "2026-11-20T10:25:22.363901+00:00",
       "claude_ok": true,
       "sent": 1,
@@ -1007,6 +1000,15 @@
         "Nonzero with Robert Wright"
       ],
       "problem": null
+    },
+    {
+      "date": "2026-12-03T12:41:08.728157+00:00",
+      "claude_ok": true,
+      "sent": 0,
+      "failed_feeds": [
+        "Nonzero with Robert Wright"
+      ],
+      "problem": null
     }
   ],
   "feedback": [
@@ -1048,17 +1050,13 @@
     ]
   },
   "last_run": {
-    "at": "2026-12-03T06:52:33.357182+00:00",
+    "at": "2026-12-03T12:41:08.728157+00:00",
     "dry_run": false,
-    "candidates": 416,
-    "scored": 147,
-    "changes": [
-      "sent (exploring ChinaTalk, score 85): ChinaTalk / What's Broken About China's Economy + The Cost of Keeping China Out | Meg Rithmire"
-    ],
+    "candidates": 415,
+    "scored": 70,
+    "changes": [],
     "errors": [
-      "feed failed for Nonzero with Robert Wright: HTTP Error 403: Forbidden",
-      "starred episode not found yet: The Ezra Klein Show / Michael Pollan's Journey to the Borderlands of Consciousness",
-      "starred episode not found yet: The Ezra Klein Show / Something That Traditional Economics"
+      "feed failed for Nonzero with Robert Wright: HTTP Error 403: Forbidden"
     ]
   },
   "checkin_meta": {
