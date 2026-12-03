@@ -16,7 +16,7 @@
         "tier": 2,
         "reason": "Dan Wang-style China analysis and tech geopolitics",
         "added": "2026-11-18T21:49:08.368989+00:00",
-        "hits": 1,
+        "hits": 2,
         "kept": true
       },
       {
@@ -492,11 +492,11 @@
     },
     "The Ezra Klein Show|Michael Pollan's Journey to the Borderlands of Consciousness": {
       "candidate": null,
-      "checked": "2026-11-26T05:29:50.933212+00:00"
+      "checked": "2026-12-03T06:52:33.357182+00:00"
     },
     "The Ezra Klein Show|Something That Traditional Economics": {
       "candidate": null,
-      "checked": "2026-11-26T05:29:50.933212+00:00"
+      "checked": "2026-12-03T06:52:33.357182+00:00"
     },
     "Prof G Markets|Cal Newport: The AI Industry Is Betting": {
       "candidate": {
@@ -789,13 +789,6 @@
   },
   "health": [
     {
-      "date": "2026-11-19T10:25:12.507568+00:00",
-      "claude_ok": true,
-      "sent": 0,
-      "failed_feeds": [],
-      "problem": null
-    },
-    {
       "date": "2026-11-19T12:21:10.365547+00:00",
       "claude_ok": true,
       "sent": 1,
@@ -1005,6 +998,15 @@
       "sent": 0,
       "failed_feeds": [],
       "problem": null
+    },
+    {
+      "date": "2026-12-03T06:52:33.357182+00:00",
+      "claude_ok": true,
+      "sent": 1,
+      "failed_feeds": [
+        "Nonzero with Robert Wright"
+      ],
+      "problem": null
     }
   ],
   "feedback": [
@@ -1046,12 +1048,18 @@
     ]
   },
   "last_run": {
-    "at": "2026-12-02T12:35:10.860144+00:00",
+    "at": "2026-12-03T06:52:33.357182+00:00",
     "dry_run": false,
-    "candidates": 424,
-    "scored": 7,
-    "changes": [],
-    "errors": []
+    "candidates": 416,
+    "scored": 147,
+    "changes": [
+      "sent (exploring ChinaTalk, score 85): ChinaTalk / What's Broken About China's Economy + The Cost of Keeping China Out | Meg Rithmire"
+    ],
+    "errors": [
+      "feed failed for Nonzero with Robert Wright: HTTP Error 403: Forbidden",
+      "starred episode not found yet: The Ezra Klein Show / Michael Pollan's Journey to the Borderlands of Consciousness",
+      "starred episode not found yet: The Ezra Klein Show / Something That Traditional Economics"
+    ]
   },
   "checkin_meta": {
     "2": {
