@@ -799,13 +799,6 @@
   },
   "health": [
     {
-      "date": "2026-11-21T10:07:44.700155+00:00",
-      "claude_ok": true,
-      "sent": 1,
-      "failed_feeds": [],
-      "problem": null
-    },
-    {
       "date": "2026-11-21T13:36:54.295546+00:00",
       "claude_ok": true,
       "sent": 2,
@@ -1019,6 +1012,13 @@
       "sent": 1,
       "failed_feeds": [],
       "problem": null
+    },
+    {
+      "date": "2026-12-04T11:21:31.513319+00:00",
+      "claude_ok": true,
+      "sent": 0,
+      "failed_feeds": [],
+      "problem": null
     }
   ],
   "feedback": [
@@ -1060,16 +1060,12 @@
     ]
   },
   "last_run": {
-    "at": "2026-12-04T05:35:23.606391+00:00",
+    "at": "2026-12-04T11:21:31.513319+00:00",
     "dry_run": false,
-    "candidates": 404,
-    "scored": 40,
-    "changes": [
-      "sent (short pick, score 94): Tradeoffs / ‘We Can’t Afford All These Humans’: A Doctor's Take on AI in Health Care"
-    ],
-    "errors": [
-      "could not find a feed for discovery show 'Tough Crowd with Colin Quinn' (closest: The Bonfire with Big Jay Oakerson and Robert Kelly)"
-    ]
+    "candidates": 407,
+    "scored": 34,
+    "changes": [],
+    "errors": []
   },
   "checkin_meta": {
     "2": {

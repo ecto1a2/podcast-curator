@@ -3325,46 +3325,46 @@
     "scored_at": "2026-11-27T11:14:17.812523+00:00"
   },
   "823f2671231d": {
-    "score": 30,
+    "score": 28,
     "category": "cooking",
     "filler": false,
-    "reason": "Thanksgiving recipes from Ottolenghi arrive after the holiday, so it is less useful now.",
-    "scored_at": "2026-11-27T11:14:17.812523+00:00"
+    "reason": "Thanksgiving recipe episode, past its moment and not a strong topic fit.",
+    "scored_at": "2026-12-04T11:21:31.513319+00:00"
   },
   "13d3b0e002f2": {
-    "score": 55,
+    "score": 42,
     "category": "news",
     "filler": false,
-    "reason": "Weekly roundup touching Nvidia and politics; fine for a short slot but not essential.",
-    "scored_at": "2026-11-27T11:14:17.812523+00:00"
+    "reason": "Older weekly recap on the Nvidia cover-up; superseded by newer coverage.",
+    "scored_at": "2026-12-04T11:21:31.513319+00:00"
   },
   "e8b1a0291022": {
-    "score": 28,
+    "score": 30,
     "category": "other",
-    "filler": true,
-    "reason": "Replay clip of a David Sinclair longevity segment; a recap, not new content.",
-    "scored_at": "2026-11-27T11:14:17.812523+00:00"
+    "filler": false,
+    "reason": "David Sinclair on longevity is a strong guest, but diet and aging is outside your core topics.",
+    "scored_at": "2026-12-04T11:21:31.513319+00:00"
   },
   "0f90a1f2d464": {
     "score": 50,
     "category": "comedy",
     "filler": false,
-    "reason": "Bill Maher and Quentin Tarantino on movies; a long rerun with only a loose link to your tastes.",
-    "scored_at": "2026-11-27T11:14:17.812523+00:00"
+    "reason": "Bill Maher and Tarantino is a good talk, but it's a movie rabbit hole and a rerun-style classic.",
+    "scored_at": "2026-12-04T11:21:31.513319+00:00"
   },
   "ac9049b7402f": {
     "score": 42,
-    "category": "history",
+    "category": "cooking",
     "filler": false,
-    "reason": "Jacques Pépin's life story is a narrative chapter in a series, so it needs the earlier chapters.",
-    "scored_at": "2026-11-27T11:14:17.812523+00:00"
+    "reason": "Jacques Pépin's life story is charming, but it's chapter 2 of a series and only an occasional topic for you.",
+    "scored_at": "2026-12-04T11:21:31.513319+00:00"
   },
   "83db6e91d8f6": {
-    "score": 85,
+    "score": 88,
     "category": "ai",
     "filler": false,
-    "reason": "Jack Dorsey on reorganizing Block around AI; strong AI-and-work strategy from an operator.",
-    "scored_at": "2026-11-27T11:14:17.812523+00:00"
+    "reason": "Jack Dorsey on reorganizing Block around AI hits your AI-and-work and business strategy sweet spot, in a short episode.",
+    "scored_at": "2026-12-04T11:21:31.513319+00:00"
   },
   "537dc4b9a515": {
     "score": 55,
@@ -3444,18 +3444,18 @@
     "scored_at": "2026-11-27T11:14:17.812523+00:00"
   },
   "dfd260dcf574": {
-    "score": 86,
+    "score": 88,
     "category": "ai",
     "filler": false,
-    "reason": "How a US AI company uses Chinese open-weight models, plus the policy risk; AI, China and business together.",
-    "scored_at": "2026-11-27T11:14:17.812523+00:00"
+    "reason": "Odd Lots on how a US AI company uses Chinese open-weight models; fits your AI strategy, China and markets interests.",
+    "scored_at": "2026-12-04T11:21:31.513319+00:00"
   },
   "020a07d0e872": {
-    "score": 28,
+    "score": 25,
     "category": "cooking",
     "filler": false,
-    "reason": "Thanksgiving Q&A episode that is now past its date.",
-    "scored_at": "2026-11-27T11:14:17.812523+00:00"
+    "reason": "Turkey Day Q&A, past its moment and low fit.",
+    "scored_at": "2026-12-04T11:21:31.513319+00:00"
   },
   "f2a50d5f946b": {
     "score": 50,
@@ -5124,74 +5124,74 @@
     "scored_at": "2026-11-27T05:31:27.633507+00:00"
   },
   "ab43d05ebe50": {
-    "score": 35,
+    "score": 28,
     "category": "news",
     "filler": false,
-    "reason": "Daily headline roundup with no major event explained in depth.",
-    "scored_at": "2026-11-27T11:14:17.812523+00:00"
+    "reason": "Stale daily headline roundup from last week.",
+    "scored_at": "2026-12-04T11:21:31.513319+00:00"
   },
   "7ffaadc6c81d": {
-    "score": 45,
+    "score": 52,
     "category": "sports",
     "filler": false,
-    "reason": "Pablo Torre with Desus Nice and Jason Schreier on GTA VI; fun, but the topic is only loosely on your list.",
-    "scored_at": "2026-11-27T11:14:17.812523+00:00"
+    "reason": "Desus Nice and Jason Schreier on GTA VI as culture and labor; fun but only loosely on topic.",
+    "scored_at": "2026-12-04T11:21:31.513319+00:00"
   },
   "f16a69740a20": {
-    "score": 80,
-    "category": "business",
-    "filler": false,
-    "reason": "Patrick Boyle on Anthropic's IPO and what it means for OpenAI; strong AI business angle.",
-    "scored_at": "2026-11-27T11:14:17.812523+00:00"
-  },
-  "b19edf069786": {
-    "score": 91,
+    "score": 82,
     "category": "ai",
     "filler": false,
-    "reason": "Terence Tao on how AI is transforming mathematics; a deep expert on AI and work.",
-    "scored_at": "2026-11-27T11:14:17.812523+00:00"
+    "reason": "Patrick Boyle on Anthropic's IPO, what it means for OpenAI, and the market correction; strong AI business fit.",
+    "scored_at": "2026-12-04T11:21:31.513319+00:00"
+  },
+  "b19edf069786": {
+    "score": 88,
+    "category": "ai",
+    "filler": false,
+    "reason": "Terence Tao on how AI is transforming mathematics; a Conversations with Tyler-style deep expert.",
+    "scored_at": "2026-12-04T11:21:31.513319+00:00"
   },
   "ced223587efd": {
-    "score": 66,
+    "score": 62,
     "category": "big_ideas",
     "filler": false,
-    "reason": "Thi Nguyen on games, meaning and scorekeeping; a philosophy-of-meaning idea in your wheelhouse.",
-    "scored_at": "2026-11-27T11:14:17.812523+00:00"
+    "reason": "Philosopher Thi Nguyen on scorekeeping, games and meaning; a thoughtful ideas episode.",
+    "scored_at": "2026-12-04T11:21:31.513319+00:00"
   },
   "501e401e33dc": {
-    "score": 50,
+    "score": 52,
     "category": "business",
     "filler": false,
-    "reason": "The money behind the manosphere is an interesting economics angle, but the topic is a bit tangential.",
-    "scored_at": "2026-11-27T11:14:17.812523+00:00"
+    "reason": "Economist looks at the money behind the manosphere, plus China football; short and well made, mid-fit.",
+    "scored_at": "2026-12-04T11:21:31.513319+00:00"
   },
   "70acde63a891": {
-    "score": 68,
-    "category": "geopolitics",
+    "score": 62,
+    "category": "business",
     "filler": false,
-    "reason": "Isabella Weber on affordability policy; solid economics with an expert guest.",
-    "scored_at": "2026-11-27T11:14:17.812523+00:00"
+    "reason": "Odd Lots with Isabella Weber on an affordability agenda; solid economics, though more policy than markets.",
+    "scored_at": "2026-12-04T11:21:31.513319+00:00"
   },
   "ce0c0affb0b6": {
-    "score": 35,
+    "score": 33,
     "category": "cooking",
     "filler": false,
-    "reason": "Baking-focused Milk Street episode; cooking is only an occasional interest.",
-    "scored_at": "2026-11-27T11:14:17.812523+00:00"
+    "reason": "Baking Q&A with Rose Levy Beranbaum; narrow cooking interest.",
+    "scored_at": "2026-12-04T11:21:31.513319+00:00"
   },
   "f41d97c2cf8b": {
-    "score": 25,
+    "score": 22,
     "category": "other",
     "filler": true,
-    "reason": "Short replay clip on an MMA fighter's background; a recap, not new content.",
-    "scored_at": "2026-11-27T11:14:17.812523+00:00"
+    "reason": "Short replay clip of an earlier Tom Aspinall interview.",
+    "scored_at": "2026-12-04T11:21:31.513319+00:00"
   },
   "15aa4433b9bb": {
-    "score": 42,
+    "score": 55,
     "category": "other",
     "filler": false,
-    "reason": "Long Diary of a CEO episode on hacking and privacy; only loosely connected to your interests.",
-    "scored_at": "2026-11-27T11:14:17.812523+00:00"
+    "reason": "Ethical hacker Ryan Montgomery on privacy and surveillance, adjacent to your Moxie Marlinspike pick.",
+    "scored_at": "2026-12-04T11:21:31.513319+00:00"
   },
   "b603343c591b": {
     "score": 45,
@@ -6186,5 +6186,117 @@
     "filler": false,
     "reason": "Biohub's Alex Rives on virtual cells and AI world models of biology; deep expert, tangential to healthcare strategy.",
     "scored_at": "2026-12-04T05:35:23.606391+00:00"
+  },
+  "79f2c88b3ad8": {
+    "score": 55,
+    "category": "news",
+    "filler": false,
+    "reason": "Short briefing on Jensen Huang's chip-smuggling admission and Hormuz fighting; useful quick catch-up, but a headline roundup.",
+    "scored_at": "2026-12-04T11:21:31.513319+00:00"
+  },
+  "46bbaca80ebe": {
+    "score": 78,
+    "category": "sports",
+    "filler": false,
+    "reason": "Pablo Torre-style money investigation into Mayweather's finances and deals, the business and corruption side of sports you like.",
+    "scored_at": "2026-12-04T11:21:31.513319+00:00"
+  },
+  "f09e3867ca48": {
+    "score": 52,
+    "category": "big_ideas",
+    "filler": false,
+    "reason": "Thoughtful Ezra Klein giving episode on animal welfare; a moral-ideas angle, but off your core topics.",
+    "scored_at": "2026-12-04T11:21:31.513319+00:00"
+  },
+  "c391f911c215": {
+    "score": 80,
+    "category": "ai",
+    "filler": false,
+    "reason": "Paul Kedrosky on Nvidia, the AI trade and what markets are getting wrong; close to your starred Prof G AI episodes.",
+    "scored_at": "2026-12-04T11:21:31.513319+00:00"
+  },
+  "5e7be0a5f7ef": {
+    "score": 42,
+    "category": "big_ideas",
+    "filler": false,
+    "reason": "Short Fermi paradox compilation with Brian Cox; interesting but not tied to your main interests.",
+    "scored_at": "2026-12-04T11:21:31.513319+00:00"
+  },
+  "34fc8952d40f": {
+    "score": 55,
+    "category": "ai",
+    "filler": false,
+    "reason": "Hard Fork on using Claude for dating advice; AI-themed and entertaining, but lightweight.",
+    "scored_at": "2026-12-04T11:21:31.513319+00:00"
+  },
+  "7f85770dab7f": {
+    "score": 58,
+    "category": "big_ideas",
+    "filler": false,
+    "reason": "A behavioral economics pioneer argues happiness is the wrong goal; a meaning-and-ideas angle.",
+    "scored_at": "2026-12-04T11:21:31.513319+00:00"
+  },
+  "2c04e4512baf": {
+    "score": 55,
+    "category": "geopolitics",
+    "filler": false,
+    "reason": "Economist's tight take on Israel's coalition talks with Eisenkot, plus Asia's enthusiasm for AI.",
+    "scored_at": "2026-12-04T11:21:31.513319+00:00"
+  },
+  "48f15457bdc9": {
+    "score": 38,
+    "category": "news",
+    "filler": false,
+    "reason": "Partisan political commentary at 92 minutes; the Huang hearing angle is covered better elsewhere.",
+    "scored_at": "2026-12-04T11:21:31.513319+00:00"
+  },
+  "303acc147052": {
+    "score": 55,
+    "category": "news",
+    "filler": false,
+    "reason": "Short weekly recap covering Jensen's return and U.S. markets, but you may already be saturated on Prof G.",
+    "scored_at": "2026-12-04T11:21:31.513319+00:00"
+  },
+  "928c5e8e4026": {
+    "score": 68,
+    "category": "business",
+    "filler": false,
+    "reason": "Odd Lots with EA veteran Bing Gordon on gamification, games and venture capital; a distinctive operator voice.",
+    "scored_at": "2026-12-04T11:21:31.513319+00:00"
+  },
+  "bf67b1b37c85": {
+    "score": 55,
+    "category": "cooking",
+    "filler": false,
+    "reason": "Jacques Pépin and Julia Child's story closes this narrative series; fits your occasional cooking slot.",
+    "scored_at": "2026-12-04T11:21:31.513319+00:00"
+  },
+  "2dfbb0e8bccb": {
+    "score": 42,
+    "category": "cooking",
+    "filler": false,
+    "reason": "Michael Twitty on Southern food history; good, but cooking is only an occasional interest.",
+    "scored_at": "2026-12-04T11:21:31.513319+00:00"
+  },
+  "1c4c9c8355b3": {
+    "score": 28,
+    "category": "business",
+    "filler": true,
+    "reason": "Short replay clip of an earlier Emma Grede interview.",
+    "scored_at": "2026-12-04T11:21:31.513319+00:00"
+  },
+  "e524d63e6c99": {
+    "score": 85,
+    "category": "ai",
+    "filler": false,
+    "reason": "J.P. Morgan's Michael Cembalest on AI debt and a possible 2027 crash; deep expert on AI and markets.",
+    "scored_at": "2026-12-04T11:21:31.513319+00:00"
+  },
+  "e5e73f5ff6b0": {
+    "score": 33,
+    "category": "cooking",
+    "filler": false,
+    "reason": "Simple dessert recipes; not a strong fit for you.",
+    "scored_at": "2026-12-04T11:21:31.513319+00:00"
   }
 }
