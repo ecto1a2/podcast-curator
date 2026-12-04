@@ -436,6 +436,29 @@
       "explore_reason": "Dan Wang-style China analysis and tech geopolitics",
       "added_at": "2026-12-03T06:52:33.357182+00:00",
       "kind": "discovery"
+    },
+    {
+      "id": "b93ed4dbf7ab",
+      "show": "Tradeoffs",
+      "title": "‘We Can’t Afford All These Humans’: A Doctor's Take on AI in Health Care",
+      "audio_url": "https://sphinx.acast.com/p/acast/s/tradeoffs/e/6b0f222a39ef93f6fb0af122/media.mp3",
+      "audio_type": "audio/mpeg",
+      "published": "2026-12-03T08:00:00+00:00",
+      "minutes": 27,
+      "description": "We talk with physician and writer Bob Wachter about why he’s cautiously optimistic that artificial intelligence will usher in a ‘golden age’ of medicine — and the questions he still has about these powerful new tools. Guest: Bob Wachter , Chair, Department of Medicine, UC San Francisco; Author, A Giant Leap: How AI Is Transforming Healthcare and What That Means for Our Future Learn more: Read a transcript of the episode and explore additional resources on our website . Tradeoffs helps you cut through the noise with clear, deeply reported journalism on the forces driving health care's toughest ",
+      "link": "https://tradeoffs.org/2026/03/05/we-cant-afford-all-these-humans-a-doctors-take-on-ai-in-health-care",
+      "guid": "6b0f222a39ef93f6fb0af122",
+      "image": "https://assets.pippa.io/shows/61435631f581aac8b8520e65/1738425512484-849e776c-47fc-4dd4-b56d-e7d075c8b5ce.jpeg",
+      "source": "discovery",
+      "score": 94,
+      "category": "healthcare",
+      "reason": "Bob Wachter on AI as a golden age for medicine, squarely on AI in healthcare.",
+      "buzz": null,
+      "buzz_note": null,
+      "explore_term": null,
+      "explore_reason": null,
+      "added_at": "2026-12-04T05:35:23.606391+00:00",
+      "kind": "discovery"
     }
   ],
   "history": [
@@ -746,6 +769,19 @@
       "added_at": "2026-12-03T06:52:33.357182+00:00",
       "removed_at": null,
       "explore_term": "ChinaTalk"
+    },
+    {
+      "id": "b93ed4dbf7ab",
+      "show": "Tradeoffs",
+      "title": "‘We Can’t Afford All These Humans’: A Doctor's Take on AI in Health Care",
+      "source": "discovery",
+      "category": "healthcare",
+      "score": 94,
+      "minutes": 27,
+      "kind": "discovery",
+      "added_at": "2026-12-04T05:35:23.606391+00:00",
+      "removed_at": null,
+      "explore_term": null
     }
   ]
 }
