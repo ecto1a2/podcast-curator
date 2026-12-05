@@ -3731,39 +3731,39 @@
     "scored_at": "2026-11-28T11:10:34.624160+00:00"
   },
   "033cd01a7436": {
-    "score": 38,
+    "score": 35,
     "category": "business",
     "filler": false,
-    "reason": "Scott Galloway essay read aloud; you want less Prof G and the topic is generic.",
-    "scored_at": "2026-11-28T11:10:34.624160+00:00"
+    "reason": "A generic Galloway essay read aloud, weak on your topics.",
+    "scored_at": "2026-12-05T11:14:24.790705+00:00"
   },
   "53c7be1aa2ff": {
     "score": 84,
     "category": "geopolitics",
     "filler": false,
-    "reason": "Kyle Chan on China's AI-driven industrial policy; combines China strategy and AI with a deep specialist.",
-    "scored_at": "2026-11-28T11:10:34.624160+00:00"
+    "reason": "Kyle Chan on how AI is reshaping China's industrial policy, matching your Odd Lots and China interests.",
+    "scored_at": "2026-12-05T11:14:24.790705+00:00"
   },
   "4af5b7fa87cc": {
-    "score": 45,
+    "score": 30,
     "category": "comedy",
     "filler": false,
-    "reason": "Comedy hangout podcast with a loose Friendsgiving theme; it isn't from your core comedians.",
-    "scored_at": "2026-11-28T11:10:34.624160+00:00"
+    "reason": "A chaotic comedy hang outside your listed comedians, so it's a weak fit.",
+    "scored_at": "2026-12-05T11:14:24.790705+00:00"
   },
   "04b071b06d9a": {
     "score": 66,
     "category": "comedy",
     "filler": false,
-    "reason": "Andrew Santino hosts Jeremiah Watkins on comedy and fatherhood; a solid pick from one of your comedians.",
-    "scored_at": "2026-11-28T11:10:34.624160+00:00"
+    "reason": "Andrew Santino with Jeremiah Watkins on comedy and fatherhood, a solid Whiskey Ginger episode.",
+    "scored_at": "2026-12-05T11:14:24.790705+00:00"
   },
   "02b675624a27": {
-    "score": 55,
+    "score": 42,
     "category": "news",
     "filler": false,
-    "reason": "Rohingya genocide ruling plus AI and cybercrime; well explained, though only partly in your wheelhouse.",
-    "scored_at": "2026-11-28T11:10:34.624160+00:00"
+    "reason": "Economist daily on the Rohingya genocide ruling, serious but outside your main interests.",
+    "scored_at": "2026-12-05T11:14:24.790705+00:00"
   },
   "c5c4e080bbd1": {
     "score": 62,
@@ -3774,17 +3774,17 @@
   },
   "fe332979870c": {
     "score": 45,
-    "category": "business",
+    "category": "other",
     "filler": false,
-    "reason": "Freakonomics on housing regulation and Austin; economics-minded but not a core topic for you.",
-    "scored_at": "2026-11-28T11:10:34.624160+00:00"
+    "reason": "Freakonomics on housing and zoning, interesting policy but part two of a series.",
+    "scored_at": "2026-12-05T11:14:24.790705+00:00"
   },
   "ae7676034746": {
-    "score": 40,
+    "score": 35,
     "category": "news",
     "filler": false,
-    "reason": "Partisan politics roundup; it touches Nvidia and China but doesn't dig deep.",
-    "scored_at": "2026-11-28T11:10:34.624160+00:00"
+    "reason": "Partisan political roundup, though it touches the Nvidia scandal and a Trump-Xi-Putin meeting.",
+    "scored_at": "2026-12-05T11:14:24.790705+00:00"
   },
   "87bcc38caf46": {
     "score": 42,
@@ -3801,11 +3801,11 @@
     "scored_at": "2026-11-28T11:10:34.624160+00:00"
   },
   "ecaa0bf38267": {
-    "score": 68,
+    "score": 62,
     "category": "comedy",
     "filler": false,
-    "reason": "Judd Apatow with Neal Brennan on his own mind and career; strong guest on a show you know.",
-    "scored_at": "2026-11-28T11:10:34.624160+00:00"
+    "reason": "Judd Apatow with Neal Brennan on self-awareness and career fear is reflective, though you skipped the Bobby Lee episode.",
+    "scored_at": "2026-12-05T11:14:24.790705+00:00"
   },
   "ac3341ac325c": {
     "score": 66,
@@ -3822,11 +3822,11 @@
     "scored_at": "2026-11-28T11:10:34.624160+00:00"
   },
   "5ab4a262caa5": {
-    "score": 30,
+    "score": 40,
     "category": "comedy",
     "filler": false,
-    "reason": "You said no to the Bobby Lee episode; this isn't a fit.",
-    "scored_at": "2026-11-28T11:10:34.624160+00:00"
+    "reason": "You already passed on this Bobby Lee episode.",
+    "scored_at": "2026-12-05T11:14:24.790705+00:00"
   },
   "5b35ccc987ac": {
     "score": 50,
@@ -5278,18 +5278,18 @@
     "scored_at": "2026-11-28T05:24:53.492757+00:00"
   },
   "2cc245249ec3": {
-    "score": 55,
+    "score": 60,
     "category": "business",
     "filler": false,
-    "reason": "Short Nvidia scandal take from Ed Elson; relevant to AI companies but brief and opinionated.",
-    "scored_at": "2026-11-28T11:10:34.624160+00:00"
+    "reason": "Quick follow-up on the Nvidia scandal fallout, tied to the AI story you've been tracking.",
+    "scored_at": "2026-12-05T11:14:24.790705+00:00"
   },
   "8fbec303a016": {
     "score": 82,
     "category": "ai",
     "filler": false,
-    "reason": "Max Tegmark on AI risk, regulation, and consciousness; hits AI risk and big ideas together.",
-    "scored_at": "2026-11-28T11:10:34.624160+00:00"
+    "reason": "Max Tegmark on AI risk, frontier lab safety and consciousness, which hits two of your core themes.",
+    "scored_at": "2026-12-05T11:14:24.790705+00:00"
   },
   "6ac7d7ec41a4": {
     "score": 35,
@@ -6396,5 +6396,33 @@
     "filler": false,
     "reason": "The AI 2027 team updates its intelligence-explosion forecast. Strong on AI risk, but a 3-hour article reading.",
     "scored_at": "2026-12-05T05:27:10.036990+00:00"
+  },
+  "892e7fa8e463": {
+    "score": 80,
+    "category": "ai",
+    "filler": false,
+    "reason": "Decoder with Oliver Cameron on world models and robotics, a strong AI business strategy conversation.",
+    "scored_at": "2026-12-05T11:14:24.790705+00:00"
+  },
+  "f2c6ebf33dba": {
+    "score": 58,
+    "category": "business",
+    "filler": false,
+    "reason": "Short take on the AI selloff and market resilience, though you've said you get enough markets.",
+    "scored_at": "2026-12-05T11:14:24.790705+00:00"
+  },
+  "a8923a3443e8": {
+    "score": 38,
+    "category": "business",
+    "filler": false,
+    "reason": "A Galloway essay read aloud on SpaceX. It's thin on topic fit and on the AI angle.",
+    "scored_at": "2026-12-05T11:14:24.790705+00:00"
+  },
+  "46a7baaaf806": {
+    "score": 5,
+    "category": "other",
+    "filler": false,
+    "reason": "Psychic listener stories are far from your interests.",
+    "scored_at": "2026-12-05T11:14:24.790705+00:00"
   }
 }
