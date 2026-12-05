@@ -799,13 +799,6 @@
   },
   "health": [
     {
-      "date": "2026-11-21T13:36:54.295546+00:00",
-      "claude_ok": true,
-      "sent": 2,
-      "failed_feeds": [],
-      "problem": null
-    },
-    {
       "date": "2026-11-22T05:22:30.870000+00:00",
       "claude_ok": true,
       "sent": 0,
@@ -1019,6 +1012,13 @@
       "sent": 0,
       "failed_feeds": [],
       "problem": null
+    },
+    {
+      "date": "2026-12-05T05:27:10.036990+00:00",
+      "claude_ok": true,
+      "sent": 1,
+      "failed_feeds": [],
+      "problem": null
     }
   ],
   "feedback": [
@@ -1060,11 +1060,13 @@
     ]
   },
   "last_run": {
-    "at": "2026-12-04T11:21:31.513319+00:00",
+    "at": "2026-12-05T05:27:10.036990+00:00",
     "dry_run": false,
-    "candidates": 407,
-    "scored": 34,
-    "changes": [],
+    "candidates": 428,
+    "scored": 39,
+    "changes": [
+      "sent (best available, score 93): Odd Lots / Ezra Klein on Bottlenecks and the AI Boom"
+    ],
     "errors": []
   },
   "checkin_meta": {

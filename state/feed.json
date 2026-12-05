@@ -436,6 +436,29 @@
       "explore_reason": null,
       "added_at": "2026-12-04T05:35:23.606391+00:00",
       "kind": "discovery"
+    },
+    {
+      "id": "b7b2f7013367",
+      "show": "Odd Lots",
+      "title": "Ezra Klein on Bottlenecks and the AI Boom",
+      "audio_url": "https://podtrac.com/pts/redirect.mp3/tracking.swap.fm/track/UVBrz8bN8aM2Xe47PEPu/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/8a94442e-5a74-4fa2-8b8d-ae27003a8d6b/4a732a07-ba06-4c09-b29b-b514016c98f3/audio.mp3?utm_source=Podcast&in_playlist=982f5071-765c-403d-969d-ae27003a8d83",
+      "audio_type": "audio/mpeg",
+      "published": "2026-12-03T09:00:00+00:00",
+      "minutes": 62,
+      "description": "There's so much that happened in 2026 — from the ups and downs of the AI trade to the Nvidia scandal, plus the historic results of the US midterms. In this episode, we speak with Ezra Klein, New York Time s columnist and host of The Ezra Klein Show . Like us, he's spent much of this year thinking about AI and its impact on the world. Ezra argues that we may get incredibly advanced AI — good enough to crack some of the world's most famous math problems — and still see little change in actual productivity, since progress depends on changing the physical world, which is still very hard. We also t",
+      "link": "https://omny.fm/shows/odd-lots/ezra-klein-on-bottlenecks-and-the-ai-boom",
+      "guid": "4a732a07-ba06-4c09-b29b-b514016c98f3",
+      "image": "https://www.omnycontent.com/d/playlist/e73c998e-6e60-432f-8610-ae210140c5b1/8a94442e-5a74-4fa2-8b8d-ae27003a8d6b/982f5071-765c-403d-969d-ae27003a8d83/image.jpg?t=1681322812&size=Large",
+      "source": "discovery",
+      "score": 93,
+      "category": "ai",
+      "reason": "Ezra Klein on AI bottlenecks and the AI boom, with Odd Lots hosts, hits your top themes.",
+      "buzz": null,
+      "buzz_note": null,
+      "explore_term": null,
+      "explore_reason": null,
+      "added_at": "2026-12-05T05:27:10.036990+00:00",
+      "kind": "discovery"
     }
   ],
   "history": [
@@ -757,6 +780,19 @@
       "minutes": 27,
       "kind": "discovery",
       "added_at": "2026-12-04T05:35:23.606391+00:00",
+      "removed_at": null,
+      "explore_term": null
+    },
+    {
+      "id": "b7b2f7013367",
+      "show": "Odd Lots",
+      "title": "Ezra Klein on Bottlenecks and the AI Boom",
+      "source": "discovery",
+      "category": "ai",
+      "score": 93,
+      "minutes": 62,
+      "kind": "discovery",
+      "added_at": "2026-12-05T05:27:10.036990+00:00",
       "removed_at": null,
       "explore_term": null
     }
