@@ -2905,11 +2905,11 @@
     "scored_at": "2026-11-19T10:25:12.507568+00:00"
   },
   "253c8378dc8e": {
-    "score": 64,
+    "score": 68,
     "category": "comedy",
     "filler": false,
-    "reason": "Michael Che with Trevor Noah on comedy's unwritten rules, though it runs well past two hours.",
-    "scored_at": "2026-11-27T05:31:27.633507+00:00"
+    "reason": "Michael Che with Trevor Noah on SNL and comedy culture; good but long at over two hours.",
+    "scored_at": "2026-12-06T05:27:38.017221+00:00"
   },
   "3274ced32952": {
     "score": 22,
@@ -3017,11 +3017,11 @@
     "scored_at": "2026-11-28T05:24:53.492757+00:00"
   },
   "7e1d6f656f92": {
-    "score": 56,
+    "score": 50,
     "category": "comedy",
     "filler": false,
-    "reason": "Michael Che on writing at SNL and comedy culture, but the host's political slant dilutes the comedy.",
-    "scored_at": "2026-11-27T05:31:27.633507+00:00"
+    "reason": "Michael Che interviewed by Hasan on SNL and comedy culture; political bent, less comedic.",
+    "scored_at": "2026-12-06T05:27:38.017221+00:00"
   },
   "f46efe8f58f3": {
     "score": 66,
@@ -3034,8 +3034,8 @@
     "score": 55,
     "category": "comedy",
     "filler": false,
-    "reason": "Michael Che's standalone Breakfast Club interview on standup versus SNL. Decent, not deep.",
-    "scored_at": "2026-11-27T05:31:27.633507+00:00"
+    "reason": "Michael Che radio interview on his special and SNL; standard promo run, still decent.",
+    "scored_at": "2026-12-06T05:27:38.017221+00:00"
   },
   "a783c82bd4a1": {
     "score": 58,
@@ -3213,18 +3213,18 @@
     "scored_at": "2026-11-27T05:31:27.633507+00:00"
   },
   "a1d359b4ce3f": {
-    "score": 82,
-    "category": "crime_econ",
+    "score": 78,
+    "category": "big_ideas",
     "filler": false,
-    "reason": "Tyler Cowen and Richard Hanania on Nostromo, Latin American crime and populism.",
-    "scored_at": "2026-11-27T05:31:27.633507+00:00"
+    "reason": "Tyler Cowen with Richard Hanania on Nostromo, Latin American crime, and populism; classic Conversations with Tyler.",
+    "scored_at": "2026-12-06T05:27:38.017221+00:00"
   },
   "b5d3f99e8213": {
     "score": 86,
     "category": "comedy",
     "filler": false,
-    "reason": "Michael Che with Mark Normand and Sam Morril, three comics you like trading SNL stories and joke swaps.",
-    "scored_at": "2026-11-27T05:31:27.633507+00:00"
+    "reason": "Michael Che with Sam Morril and Mark Normand; three of your favorite comedians in a loose, funny hang.",
+    "scored_at": "2026-12-06T05:27:38.017221+00:00"
   },
   "cca5e7b96f7f": {
     "score": 80,
@@ -3395,11 +3395,11 @@
     "scored_at": "2026-11-28T05:24:53.492757+00:00"
   },
   "dfcd274ee6bf": {
-    "score": 70,
-    "category": "systems",
+    "score": 72,
+    "category": "healthcare",
     "filler": false,
-    "reason": "Healthcare innovation through the lens of asking the right questions, which echoes your starred IdeaCast episode on questions.",
-    "scored_at": "2026-11-27T11:14:17.812523+00:00"
+    "reason": "Healthcare innovation and asking the right questions, blending systems thinking with health strategy; fits your starred HBR theme.",
+    "scored_at": "2026-12-06T05:27:38.017221+00:00"
   },
   "09d70016b96a": {
     "score": 66,
@@ -3416,25 +3416,25 @@
     "scored_at": "2026-11-27T11:14:17.812523+00:00"
   },
   "ea0a058c2f04": {
-    "score": 74,
+    "score": 80,
     "category": "healthcare",
     "filler": false,
-    "reason": "John Halamka of Mayo Clinic Platform on what health data and AI governance can and can't answer.",
-    "scored_at": "2026-11-27T11:14:17.812523+00:00"
+    "reason": "John Halamka of Mayo Clinic Platform on real-world data and AI governance; strong health system strategy expert.",
+    "scored_at": "2026-12-06T05:27:38.017221+00:00"
   },
   "4738fda2cad3": {
-    "score": 50,
+    "score": 58,
     "category": "ai",
     "filler": false,
-    "reason": "Short take on AI energy and ROI strategy, though it's an AI-generated deep dive with a lighter guest.",
-    "scored_at": "2026-11-27T11:14:17.812523+00:00"
+    "reason": "Short AI strategy and systems take on power and ROI, but it reads like a generated deep-dive.",
+    "scored_at": "2026-12-06T05:27:38.017221+00:00"
   },
   "0f47f141220b": {
-    "score": 55,
-    "category": "ai",
+    "score": 66,
+    "category": "healthcare",
     "filler": false,
-    "reason": "AWS healthcare AI strategy from Dan Sheeran, relevant to your work but more corporate and promotional.",
-    "scored_at": "2026-11-27T11:14:17.812523+00:00"
+    "reason": "AWS's Dan Sheeran on AI for healthcare and life sciences; relevant, though more vendor-flavored.",
+    "scored_at": "2026-12-06T05:27:38.017221+00:00"
   },
   "59c0849c21e7": {
     "score": 45,
@@ -3465,11 +3465,11 @@
     "scored_at": "2026-11-27T11:14:17.812523+00:00"
   },
   "7ad42c40d288": {
-    "score": 72,
+    "score": 76,
     "category": "big_ideas",
     "filler": false,
-    "reason": "Tyler Cowen with Roman Mars on design and noticing everyday things, a favorite format with an unusually deep guest.",
-    "scored_at": "2026-11-27T11:14:17.812523+00:00"
+    "reason": "Roman Mars with Tyler Cowen on design in everyday life; a charming expert conversation.",
+    "scored_at": "2026-12-06T05:27:38.017221+00:00"
   },
   "8bf50df43241": {
     "score": 66,
@@ -3503,15 +3503,15 @@
     "score": 60,
     "category": "geopolitics",
     "filler": false,
-    "reason": "Short, clear explainer on China's two-speed economy and its export of overcapacity.",
-    "scored_at": "2026-11-27T11:14:17.812523+00:00"
+    "reason": "Short explainer on China's two-speed economy and export pressures; useful but dated.",
+    "scored_at": "2026-12-06T05:27:38.017221+00:00"
   },
   "0f207e529ce2": {
-    "score": 82,
-    "category": "big_ideas",
+    "score": 84,
+    "category": "business",
     "filler": false,
-    "reason": "Tyler Cowen interviews Pulitzer winner Liaquat Ahamed on financial crises and 1873, a classic deep-expert conversation.",
-    "scored_at": "2026-11-27T11:14:17.812523+00:00"
+    "reason": "Liaquat Ahamed on financial crises and the 1873 depression; Pulitzer-winning expert with sharp Tyler questions.",
+    "scored_at": "2026-12-06T05:27:38.017221+00:00"
   },
   "3cdfaec60ce4": {
     "score": 90,
@@ -4970,11 +4970,11 @@
     "scored_at": "2026-11-26T11:18:57.920890+00:00"
   },
   "dfbe544b6051": {
-    "score": 91,
-    "category": "healthcare",
+    "score": 88,
+    "category": "ai",
     "filler": false,
-    "reason": "OpenAI's head of health products, Ashley Alexander, on health systems and clinicians, which is exactly your AI-in-healthcare lane.",
-    "scored_at": "2026-11-26T11:18:57.920890+00:00"
+    "reason": "OpenAI's head of health products, Ashley Alexander, on ChatGPT in healthcare and health system partnerships; squarely your lane.",
+    "scored_at": "2026-12-06T05:27:38.017221+00:00"
   },
   "94ed9dffccc7": {
     "score": 84,
@@ -5110,11 +5110,11 @@
     "scored_at": "2026-11-27T05:31:27.633507+00:00"
   },
   "a415d3e87de5": {
-    "score": 10,
+    "score": 18,
     "category": "excluded",
     "filler": false,
-    "reason": "Gossip-heavy Bachelor and Gypsy Rose roast show, with only a passing Che mention.",
-    "scored_at": "2026-11-27T05:31:27.633507+00:00"
+    "reason": "Bachelor and Gypsy Rose gossip roast; Che is only a brief clip.",
+    "scored_at": "2026-12-06T05:27:38.017221+00:00"
   },
   "a8577c53899a": {
     "score": 72,
@@ -5201,18 +5201,18 @@
     "scored_at": "2026-11-27T11:14:17.812523+00:00"
   },
   "42e1576bf8a8": {
-    "score": 88,
+    "score": 84,
     "category": "ai",
     "filler": false,
-    "reason": "Exclusive interview with Dario and Daniela Amodei on Anthropic's IPO, covering safety, compute and public-market expectations. It fits your AI company interest.",
-    "scored_at": "2026-11-27T11:14:17.812523+00:00"
+    "reason": "Exclusive interview with Dario and Daniela Amodei on Anthropic's IPO, safety, and compute; right in your AI sweet spot.",
+    "scored_at": "2026-12-06T05:27:38.017221+00:00"
   },
   "4227ac2ee4e4": {
-    "score": 68,
-    "category": "history",
+    "score": 80,
+    "category": "geopolitics",
     "filler": false,
-    "reason": "Tonio Andrade on why China lost the gunpowder age, a ChinaTalk deep dive on military and tech history.",
-    "scored_at": "2026-11-27T11:14:17.812523+00:00"
+    "reason": "Historian Tonio Andrade on why China lost the gunpowder age; strong great-power history and ChinaTalk fit.",
+    "scored_at": "2026-12-06T05:27:38.017221+00:00"
   },
   "71a9727df73e": {
     "score": 45,
@@ -6424,5 +6424,40 @@
     "filler": false,
     "reason": "Psychic listener stories are far from your interests.",
     "scored_at": "2026-12-05T11:14:24.790705+00:00"
+  },
+  "dfe991a8b642": {
+    "score": 15,
+    "category": "business",
+    "filler": false,
+    "reason": "Personal finance tax and retirement numbers; not a topic you follow.",
+    "scored_at": "2026-12-06T05:27:38.017221+00:00"
+  },
+  "7a4dd3c3e287": {
+    "score": 35,
+    "category": "news",
+    "filler": false,
+    "reason": "Daily headline roundup with no major explained event; skip unless you want a quick catch-up.",
+    "scored_at": "2026-12-06T05:27:38.017221+00:00"
+  },
+  "79dfb629e518": {
+    "score": 82,
+    "category": "business",
+    "filler": false,
+    "reason": "JPMorgan's Michael Cembalest on AI-fueled debt and crash risk; deep expert, strong AI-business fit, but long.",
+    "scored_at": "2026-12-06T05:27:38.017221+00:00"
+  },
+  "53119cbd430f": {
+    "score": 62,
+    "category": "comedy",
+    "filler": false,
+    "reason": "Michael Che on music he loves; lighter and off-ideas, but a favorite comedian in a relaxed chat.",
+    "scored_at": "2026-12-06T05:27:38.017221+00:00"
+  },
+  "548d449055cc": {
+    "score": 66,
+    "category": "comedy",
+    "filler": false,
+    "reason": "Michael Che on SNL and stand-up with Chris Distefano; solid but mostly promo-style comedy chat.",
+    "scored_at": "2026-12-06T05:27:38.017221+00:00"
   }
 }
