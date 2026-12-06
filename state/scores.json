@@ -3913,11 +3913,11 @@
     "scored_at": "2026-11-30T05:42:46.889495+00:00"
   },
   "6568afdbba65": {
-    "score": 82,
-    "category": "geopolitics",
+    "score": 88,
+    "category": "ai",
     "filler": false,
-    "reason": "Dylan Patel of SemiAnalysis and Jordan Schneider on Nvidia, chip export laws and China: AI meets great-power strategy.",
-    "scored_at": "2026-11-29T05:28:15.633032+00:00"
+    "reason": "Dylan Patel of SemiAnalysis on Jensen's exit, chip export policy and China; you liked the previous emergency pod.",
+    "scored_at": "2026-12-06T11:13:14.770869+00:00"
   },
   "57f47073da16": {
     "score": 81,
@@ -4039,25 +4039,25 @@
     "scored_at": "2026-11-22T05:22:30.870000+00:00"
   },
   "ec09073a4230": {
-    "score": 76,
+    "score": 78,
     "category": "comedy",
     "filler": false,
-    "reason": "Kevin Ryan and H. Foley in their usual Patreon-questions format. Reliable laughs for chores.",
-    "scored_at": "2026-11-29T05:28:15.633032+00:00"
+    "reason": "Kevin Ryan and H. Foley answering Patreon questions; the core Are You Garbage format you love.",
+    "scored_at": "2026-12-06T11:13:14.770869+00:00"
   },
   "35e1bd56c10c": {
-    "score": 72,
+    "score": 66,
     "category": "comedy",
     "filler": false,
-    "reason": "Are You Garbage with stand-up Crystal Marie Denha. Solid comedy hang from your hosts.",
-    "scored_at": "2026-11-29T05:28:15.633032+00:00"
+    "reason": "Guest-led AYG episode with Crystal Marie Denha; fun, but a lesser-known guest than your favorites.",
+    "scored_at": "2026-12-06T11:13:14.770869+00:00"
   },
   "f18f37720db1": {
-    "score": 74,
+    "score": 77,
     "category": "comedy",
     "filler": false,
-    "reason": "Kevin Ryan and H. Foley answering listener questions. Easy, funny chore listening.",
-    "scored_at": "2026-11-29T05:28:15.633032+00:00"
+    "reason": "Kevin Ryan and H. Foley in their family Q&A format; reliably funny.",
+    "scored_at": "2026-12-06T11:13:14.770869+00:00"
   },
   "adc9a297511a": {
     "score": 60,
@@ -4067,39 +4067,39 @@
     "scored_at": "2026-11-22T05:22:30.870000+00:00"
   },
   "41ff0e12814e": {
-    "score": 80,
+    "score": 82,
     "category": "comedy",
     "filler": false,
-    "reason": "Sam Tallent, a Stavvy's World regular you liked, joins Are You Garbage for a long, funny hang.",
-    "scored_at": "2026-11-29T05:28:15.633032+00:00"
+    "reason": "Sam Tallent is a Stavvy's World regular you've enjoyed; he should be great with Kevin and H.",
+    "scored_at": "2026-12-06T11:13:14.770869+00:00"
   },
   "4dab91529f0d": {
-    "score": 70,
+    "score": 66,
     "category": "comedy",
     "filler": false,
-    "reason": "Are You Garbage with comic Colum Tyrrell. Good fit with your comedy taste.",
-    "scored_at": "2026-11-29T05:28:15.633032+00:00"
+    "reason": "Colum Tyrrell on AYG; a solid comedian hang from the Whiskey Ginger circle.",
+    "scored_at": "2026-12-06T11:13:14.770869+00:00"
   },
   "59e87aaae5b3": {
-    "score": 72,
+    "score": 76,
     "category": "comedy",
     "filler": false,
-    "reason": "A core Kevin Ryan and H. Foley family episode. Dependable comedy slot.",
-    "scored_at": "2026-11-29T05:28:15.633032+00:00"
+    "reason": "Another Kevin Ryan and H. Foley family episode; dependable laughs.",
+    "scored_at": "2026-12-06T11:13:14.770869+00:00"
   },
   "4dcaf50e0292": {
+    "score": 75,
+    "category": "comedy",
+    "filler": false,
+    "reason": "Kevin Ryan and H. Foley Patreon-question episode; a good chore listen.",
+    "scored_at": "2026-12-06T11:13:14.770869+00:00"
+  },
+  "11f4b7bfe10f": {
     "score": 68,
     "category": "comedy",
     "filler": false,
-    "reason": "Another Kevin Ryan and H. Foley listener-questions episode. Fun, though a few weeks old.",
-    "scored_at": "2026-11-29T05:28:15.633032+00:00"
-  },
-  "11f4b7bfe10f": {
-    "score": 72,
-    "category": "comedy",
-    "filler": false,
-    "reason": "Tom Thakkar, who has been on Stavvy's World, joins Are You Garbage. A good comedy hang.",
-    "scored_at": "2026-11-29T05:28:15.633032+00:00"
+    "reason": "Tom Thakkar, a Stavvy's World guest, joins AYG; likely a fun episode.",
+    "scored_at": "2026-12-06T11:13:14.770869+00:00"
   },
   "eece2c38af96": {
     "score": 66,
@@ -4231,8 +4231,8 @@
     "score": 25,
     "category": "news",
     "filler": false,
-    "reason": "Partisan US politics focus-group analysis; it falls outside your topics and isn't a major event explained well.",
-    "scored_at": "2026-11-29T11:11:49.389624+00:00"
+    "reason": "Partisan focus-group politics, off your topics.",
+    "scored_at": "2026-12-06T11:13:14.770869+00:00"
   },
   "07d57f4fb0a6": {
     "score": 35,
@@ -5299,18 +5299,18 @@
     "scored_at": "2026-11-28T11:10:34.624160+00:00"
   },
   "fec8be8c0663": {
-    "score": 28,
+    "score": 22,
     "category": "business",
     "filler": false,
-    "reason": "Personal-finance retirement advice. It's off your core topics and not especially deep.",
-    "scored_at": "2026-11-29T05:28:15.633032+00:00"
+    "reason": "Retirement-saving tips are personal finance, not the markets or strategy you follow.",
+    "scored_at": "2026-12-06T11:13:14.770869+00:00"
   },
   "960d0b4d8f93": {
-    "score": 45,
+    "score": 50,
     "category": "news",
     "filler": false,
-    "reason": "A short brief on the Congress/NVIDIA hearing with some AI angle. It's a daily roundup, so only a modest fit.",
-    "scored_at": "2026-11-29T05:28:15.633032+00:00"
+    "reason": "Covers Nvidia's Jensen Huang facing Congress, but it's a short daily headline roundup.",
+    "scored_at": "2026-12-06T11:13:14.770869+00:00"
   },
   "ac7e3a6bc0bf": {
     "score": 40,
@@ -5390,11 +5390,11 @@
     "scored_at": "2026-11-29T05:28:15.633032+00:00"
   },
   "f42b642d2739": {
-    "score": 40,
+    "score": 38,
     "category": "news",
     "filler": false,
-    "reason": "Well-reported NPR feature, but it's a cultural-politics story outside your core interests, so only a modest fit.",
-    "scored_at": "2026-11-29T11:11:49.389624+00:00"
+    "reason": "Interesting angle on boys and politics, but it's a European culture story, not a core interest.",
+    "scored_at": "2026-12-06T11:13:14.770869+00:00"
   },
   "c92ef27de914": {
     "score": 90,
@@ -6459,5 +6459,33 @@
     "filler": false,
     "reason": "Michael Che on SNL and stand-up with Chris Distefano; solid but mostly promo-style comedy chat.",
     "scored_at": "2026-12-06T05:27:38.017221+00:00"
+  },
+  "2dc6d8f26438": {
+    "score": 66,
+    "category": "business",
+    "filler": false,
+    "reason": "Danny Meyer is a first-rate operator; hiring and hospitality lessons transfer to health systems, though restaurants aren't a core topic.",
+    "scored_at": "2026-12-06T11:13:14.770869+00:00"
+  },
+  "93495b241b51": {
+    "score": 22,
+    "category": "news",
+    "filler": false,
+    "reason": "Corporal punishment in schools is a human-interest story outside your core topics.",
+    "scored_at": "2026-12-06T11:13:14.770869+00:00"
+  },
+  "89aa2e3c8c3d": {
+    "score": 40,
+    "category": "news",
+    "filler": false,
+    "reason": "David Shor is a sharp guest, but this is mostly partisan US politics with a short AI segment.",
+    "scored_at": "2026-12-06T11:13:14.770869+00:00"
+  },
+  "62ad58a2b800": {
+    "score": 82,
+    "category": "geopolitics",
+    "filler": false,
+    "reason": "Covers Jensen's testimony, AI hacking and national security with Jordan Schneider; fits your AI and China interests.",
+    "scored_at": "2026-12-06T11:13:14.770869+00:00"
   }
 }

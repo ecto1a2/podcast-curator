@@ -799,13 +799,6 @@
   },
   "health": [
     {
-      "date": "2026-11-23T05:39:21.957298+00:00",
-      "claude_ok": true,
-      "sent": 1,
-      "failed_feeds": [],
-      "problem": null
-    },
-    {
       "date": "2026-11-23T11:22:05.930736+00:00",
       "claude_ok": true,
       "sent": 2,
@@ -1021,6 +1014,15 @@
         "Nonzero with Robert Wright"
       ],
       "problem": null
+    },
+    {
+      "date": "2026-12-06T11:13:14.770869+00:00",
+      "claude_ok": true,
+      "sent": 0,
+      "failed_feeds": [
+        "Nonzero with Robert Wright"
+      ],
+      "problem": null
     }
   ],
   "feedback": [
@@ -1062,13 +1064,11 @@
     ]
   },
   "last_run": {
-    "at": "2026-12-06T05:27:38.017221+00:00",
+    "at": "2026-12-06T11:13:14.770869+00:00",
     "dry_run": false,
-    "candidates": 407,
-    "scored": 21,
-    "changes": [
-      "sent (best available, score 92): Conversations with Tyler / Dan Wang on What China and America Can Learn from Each Other"
-    ],
+    "candidates": 406,
+    "scored": 17,
+    "changes": [],
     "errors": [
       "feed failed for Nonzero with Robert Wright: HTTP Error 403: Forbidden"
     ]
