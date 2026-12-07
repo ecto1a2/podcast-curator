@@ -783,13 +783,6 @@
   },
   "health": [
     {
-      "date": "2026-11-24T02:55:50.323005+00:00",
-      "claude_ok": true,
-      "sent": 0,
-      "failed_feeds": [],
-      "problem": null
-    },
-    {
       "date": "2026-11-24T05:28:50.437045+00:00",
       "claude_ok": true,
       "sent": 1,
@@ -1007,6 +1000,13 @@
       "sent": 1,
       "failed_feeds": [],
       "problem": null
+    },
+    {
+      "date": "2026-12-07T11:28:13.355423+00:00",
+      "claude_ok": true,
+      "sent": 0,
+      "failed_feeds": [],
+      "problem": null
     }
   ],
   "feedback": [
@@ -1062,13 +1062,11 @@
     ]
   },
   "last_run": {
-    "at": "2026-12-07T05:42:52.675525+00:00",
+    "at": "2026-12-07T11:28:13.355423+00:00",
     "dry_run": false,
-    "candidates": 406,
-    "scored": 30,
-    "changes": [
-      "sent (exploring The Cognitive Revolution, score 88): \"The Cognitive Revolution\" / Spend the Lead on Safety: Biden AI Advisors Ben Buchanan & Tantum Collins on the Fate of the World"
-    ],
+    "candidates": 394,
+    "scored": 17,
+    "changes": [],
     "errors": []
   },
   "checkin_meta": {

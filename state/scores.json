@@ -4935,11 +4935,11 @@
     "scored_at": "2026-12-05T05:27:10.036990+00:00"
   },
   "c073e945f35f": {
-    "score": 52,
+    "score": 45,
     "category": "ai",
     "filler": false,
-    "reason": "A review of Daniel Kokotajlo on Rogan covers AI risk, but it's secondhand commentary on the original.",
-    "scored_at": "2026-11-26T05:29:50.933212+00:00"
+    "reason": "Second-hand review of the Kokotajlo episode; better to hear the original conversation instead.",
+    "scored_at": "2026-12-07T11:28:13.355423+00:00"
   },
   "3392446692a8": {
     "score": 86,
@@ -6557,5 +6557,117 @@
     "filler": false,
     "reason": "Technical interview on TypeSafe AI's Jev model; on-topic but dense and 2.5 hours.",
     "scored_at": "2026-12-07T05:42:52.675525+00:00"
+  },
+  "e5043ada99e3": {
+    "score": 45,
+    "category": "news",
+    "filler": false,
+    "reason": "Daily headline roundup; the Eisenkot item is notable but this is a brief news digest.",
+    "scored_at": "2026-12-07T11:28:13.355423+00:00"
+  },
+  "28e3a38386a6": {
+    "score": 55,
+    "category": "healthcare",
+    "filler": false,
+    "reason": "Short, practical look at health system influencer strategy, though it is only half the conversation.",
+    "scored_at": "2026-12-07T11:28:13.355423+00:00"
+  },
+  "5bbf631e3085": {
+    "score": 60,
+    "category": "big_ideas",
+    "filler": false,
+    "reason": "Maria Ressa on tech power and democracy; a thoughtful Gray Area conversation, though it is not core AI.",
+    "scored_at": "2026-12-07T11:28:13.355423+00:00"
+  },
+  "f45a26ce6b49": {
+    "score": 52,
+    "category": "business",
+    "filler": false,
+    "reason": "Nvidia and Jensen Huang's Congress testimony fits your AI interest, but you wanted less Prof G markets.",
+    "scored_at": "2026-12-07T11:28:13.355423+00:00"
+  },
+  "3c1ef7f09e86": {
+    "score": 30,
+    "category": "other",
+    "filler": false,
+    "reason": "Happiness and consumer psychology of ownership; not a topic you follow.",
+    "scored_at": "2026-12-07T11:28:13.355423+00:00"
+  },
+  "957153e58aec": {
+    "score": 76,
+    "category": "healthcare",
+    "filler": false,
+    "reason": "Year-end digital health review on healthcare AI, exits and trust; directly in your strategy lane, like your Heart of Healthcare stars.",
+    "scored_at": "2026-12-07T11:28:13.355423+00:00"
+  },
+  "27abc413f753": {
+    "score": 80,
+    "category": "systems",
+    "filler": false,
+    "reason": "Patrick McKenzie on ATM infrastructure, the Complex Systems style you asked for. A deep money-plumbing dive.",
+    "scored_at": "2026-12-07T11:28:13.355423+00:00"
+  },
+  "c4b6729f2542": {
+    "score": 80,
+    "category": "healthcare",
+    "filler": false,
+    "reason": "Stanford's Michelle Mello, a leading expert, on AI in prior authorization; a sharp, short fit for health strategy.",
+    "scored_at": "2026-12-07T11:28:13.355423+00:00"
+  },
+  "39017a9ddfaa": {
+    "score": 82,
+    "category": "healthcare",
+    "filler": false,
+    "reason": "David Brailer on why AI may raise health care costs; a contrarian view that matters for strategy.",
+    "scored_at": "2026-12-07T11:28:13.355423+00:00"
+  },
+  "3e61167093f3": {
+    "score": 66,
+    "category": "ai",
+    "filler": false,
+    "reason": "Short Economist take on whether AI has cracked bitcoin; ties to your recent crypto and security interest.",
+    "scored_at": "2026-12-07T11:28:13.355423+00:00"
+  },
+  "5be59247cc26": {
+    "score": 50,
+    "category": "business",
+    "filler": false,
+    "reason": "Jobs market and Jensen Huang commentary, but you wanted less Prof G and this is Q&A format.",
+    "scored_at": "2026-12-07T11:28:13.355423+00:00"
+  },
+  "0d57fcb6b311": {
+    "score": 35,
+    "category": "comedy",
+    "filler": false,
+    "reason": "Bad Friends is a comedy show but not on your named list; low-ish fit.",
+    "scored_at": "2026-12-07T11:28:13.355423+00:00"
+  },
+  "032db0fa230d": {
+    "score": 84,
+    "category": "ai",
+    "filler": false,
+    "reason": "Odd Lots on AI-driven post-quantum cryptography risk; follows your Moxie Marlinspike interest and Odd Lots request.",
+    "scored_at": "2026-12-07T11:28:13.355423+00:00"
+  },
+  "0876f296ff57": {
+    "score": 42,
+    "category": "other",
+    "filler": false,
+    "reason": "Linda Perry is a music and personal-story guest; Club Random is a favorite but the topic is off your list.",
+    "scored_at": "2026-12-07T11:28:13.355423+00:00"
+  },
+  "dfa7baf1cdb4": {
+    "score": 38,
+    "category": "other",
+    "filler": false,
+    "reason": "Luck and love-life habits is self-help territory, and it runs long.",
+    "scored_at": "2026-12-07T11:28:13.355423+00:00"
+  },
+  "918e19561b70": {
+    "score": 78,
+    "category": "ai",
+    "filler": false,
+    "reason": "Daniel Kokotajlo on AI 2027 and AI risk, like the Christiano episode you liked, though long.",
+    "scored_at": "2026-12-07T11:28:13.355423+00:00"
   }
 }
