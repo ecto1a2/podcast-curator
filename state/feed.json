@@ -1,29 +1,6 @@
 {
   "items": [
     {
-      "id": "82dadfcb9a69",
-      "show": "Ground Truths",
-      "title": "Michael Lewis: The NIH “Murder Mystery,” DOGE, and Our Government Immune System",
-      "audio_url": "https://api.substack.com/feed/podcast/217874085/b8fe02cd6112174e9ee19d5678e184db.mp3",
-      "audio_type": "audio/mpeg",
-      "published": "2026-10-06T13:53:21Z",
-      "minutes": 63,
-      "description": "Michael Lewis is one of the best storytellers of our era. You know and likely have read his books Moneyball, The Big Short, The Blind Side, Flash Boys, Liar’s Poker, and The Undoing Project, to name a few. He has long been one of my favorite authors. This was the first interview that Michael did on his new book, BLOCKERS, published on October 6th, streamed live on Substack Sept 29th. It’s his 21st book and 4 of the last 5 have been about the US government: The Fifth Risk (2019), Premonition (2021), and Who Is Government? (2025). His ability to talk with the silent civil servant heroes of multi",
-      "link": "https://podcasts.apple.com/us/podcast/michael-lewis-the-nih-murder-mystery-doge-and/id1728526108?i=1000793460272&uo=4",
-      "guid": "substack:post:217874085",
-      "image": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/44/0d/8d/440d8ddf-03a2-5b08-f7c6-11907f2e9732/mza_12289963176262846584.jpg/600x600bb.jpg",
-      "source": "explore",
-      "score": 78,
-      "category": "healthcare",
-      "reason": "Michael Lewis on his new book about NIH and DOGE; sharp storytelling on health policy.",
-      "buzz": null,
-      "buzz_note": null,
-      "explore_term": "Eric Topol",
-      "explore_reason": "AI in healthcare, strong fit with Heart of Healthcare",
-      "added_at": "2026-11-23T05:39:21.957298+00:00",
-      "kind": "discovery"
-    },
-    {
       "id": "cd94b0245de5",
       "show": "Pardon My Take",
       "title": "NFL Week 11, Fastest 2 Minutes, Niners Dominate The Vikings, Remembering Tom Jackson And Who's Back Of The Week",
@@ -413,6 +390,29 @@
       "explore_reason": null,
       "added_at": "2026-12-06T05:27:38.017221+00:00",
       "kind": "discovery"
+    },
+    {
+      "id": "b6c8f7b28924",
+      "show": "\"The Cognitive Revolution\"",
+      "title": "Spend the Lead on Safety: Biden AI Advisors Ben Buchanan & Tantum Collins on the Fate of the World",
+      "audio_url": "https://pdst.fm/e/mgln.ai/e/1113/pscrb.fm/rss/p/traffic.megaphone.fm/RINTP7551102643.mp3",
+      "audio_type": "audio/mpeg",
+      "published": "2026-11-21T08:00:45+00:00",
+      "minutes": 110,
+      "description": "Former Biden administration AI advisors Ben Buchanan and Tantum Collins join Nathan to discuss their book, The Bitter Struggle, and their experience shaping U.S. policy on compute supply chains and export controls. Drawing on their backgrounds in government and DeepMind, they unpack the geopolitical strategy of building an allied compute lead over China in order to spend that advantage on safety. The conversation probes the clash between frontier lab idealism and national security, bilateral talks over AI risks in nuclear command, and persistent technical hurdles like reward hacking. For full ",
+      "link": "https://www.cognitiverevolution.ai/spend-the-lead-on-safety-biden-ai-advisors-ben-buchanan-tantum-collins-on-the-fate-of-the-world/",
+      "guid": "e71d7d82-e57c-11f1-9d5f-b78cef15135a",
+      "image": "https://megaphone-images.spotifycdn.com/podcasts/e71d7d82-e57c-11f1-9d5f-b78cef15135a/image/decfe9ea98a63247bb5a036c92487c96.png?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
+      "source": "explore",
+      "score": 88,
+      "category": "ai",
+      "reason": "Ben Buchanan on compute lead, export controls and China; ties AI risk to great-power strategy.",
+      "buzz": null,
+      "buzz_note": null,
+      "explore_term": "The Cognitive Revolution",
+      "explore_reason": "Deep AI-researcher interviews, like Dwarkesh",
+      "added_at": "2026-12-07T05:42:52.675525+00:00",
+      "kind": "discovery"
     }
   ],
   "history": [
@@ -534,7 +534,7 @@
       "minutes": 63,
       "kind": "discovery",
       "added_at": "2026-11-23T05:39:21.957298+00:00",
-      "removed_at": null,
+      "removed_at": "2026-12-07T05:42:52.675525+00:00",
       "explore_term": "Eric Topol"
     },
     {
@@ -762,6 +762,19 @@
       "added_at": "2026-12-06T05:27:38.017221+00:00",
       "removed_at": null,
       "explore_term": null
+    },
+    {
+      "id": "b6c8f7b28924",
+      "show": "\"The Cognitive Revolution\"",
+      "title": "Spend the Lead on Safety: Biden AI Advisors Ben Buchanan & Tantum Collins on the Fate of the World",
+      "source": "explore",
+      "category": "ai",
+      "score": 88,
+      "minutes": 110,
+      "kind": "discovery",
+      "added_at": "2026-12-07T05:42:52.675525+00:00",
+      "removed_at": null,
+      "explore_term": "The Cognitive Revolution"
     }
   ]
 }
