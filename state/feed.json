@@ -367,6 +367,29 @@
       "explore_reason": "Deep AI-researcher interviews, like Dwarkesh",
       "added_at": "2026-12-07T05:42:52.675525+00:00",
       "kind": "discovery"
+    },
+    {
+      "id": "b98fe82f066c",
+      "show": "The Tim Dillon Show",
+      "title": "Boomers, Waymos, and The Return of Jensen Huang",
+      "audio_url": "https://clrtpod.com/m/pscrb.fm/rss/p/dts.podtrac.com/redirect.mp3/audioboom.com/posts/8982351.mp3?modified=1795886064&sid=5093219&source=rss",
+      "audio_type": "audio/mpeg",
+      "published": "2026-11-28T17:00:00Z",
+      "minutes": 80,
+      "description": "Episode #523 – Tim reflects on boomers' concerns about AI, revelations from the Pope's diary, a recklessly misinterpreted fashion subculture among Afghan boys, and those living happily on the edge of societal collapse. Become a Friend Of The Show https://bit.ly/BecomeAFriendOfTheShow and get access to weekly bonus audio episodes of the podcast! American Royalty Tour🎟 https://punchup.live/TimDillonSPONSORS: Aura FramesAdditional $5 off at https://auraframes.com/pdp/TIM. Promo Code TIM HIMSVisit hims.com/tim to get personalized, affordable care for weight loss, hair loss, sex, testosterone, and ",
+      "link": "https://podcasts.apple.com/us/podcast/boomers-waymos-and-the-return-of-jensen-huang/id1135137367?i=1000804572339&uo=4",
+      "guid": "audioboom-01a22158-65dd-79ae-b285-d99aa1c302dc",
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/db/97/47/db9747ee-bd3d-87fd-74a6-ee251e2e825a/mza_17922787508538611172.jpg/600x600bb.jpg",
+      "source": "explore",
+      "score": 71,
+      "category": "comedy",
+      "reason": "Tim Dillon's take on boomers' AI fears and Waymos, plus the return of Jensen Huang, which fits your AI interest.",
+      "buzz": null,
+      "buzz_note": null,
+      "explore_term": "Tim Dillon",
+      "explore_reason": "Nick Mullen's close comedy circle; ideas-heavy conversations",
+      "added_at": "2026-12-08T05:28:48.159149+00:00",
+      "kind": "discovery"
     }
   ],
   "history": [
@@ -729,6 +752,19 @@
       "added_at": "2026-12-07T05:42:52.675525+00:00",
       "removed_at": null,
       "explore_term": "The Cognitive Revolution"
+    },
+    {
+      "id": "b98fe82f066c",
+      "show": "The Tim Dillon Show",
+      "title": "Boomers, Waymos, and The Return of Jensen Huang",
+      "source": "explore",
+      "category": "comedy",
+      "score": 71,
+      "minutes": 80,
+      "kind": "discovery",
+      "added_at": "2026-12-08T05:28:48.159149+00:00",
+      "removed_at": null,
+      "explore_term": "Tim Dillon"
     }
   ]
 }

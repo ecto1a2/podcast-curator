@@ -3241,11 +3241,11 @@
     "scored_at": "2026-11-27T11:14:17.812523+00:00"
   },
   "6799a207b219": {
-    "score": 40,
+    "score": 45,
     "category": "big_ideas",
     "filler": false,
-    "reason": "Short promo-style episode about Cal Newport's new book. Mildly interesting but not essential.",
-    "scored_at": "2026-11-29T05:28:15.633032+00:00"
+    "reason": "A short Cal Newport episode on tech and flourishing. It works as a chore-length listen but is only loosely on topic.",
+    "scored_at": "2026-12-08T05:28:48.159149+00:00"
   },
   "f7f22dd76b83": {
     "score": 70,
@@ -3570,46 +3570,46 @@
     "scored_at": "2026-11-20T10:25:22.363901+00:00"
   },
   "fe6317c52652": {
-    "score": 45,
-    "category": "big_ideas",
+    "score": 40,
+    "category": "comedy",
     "filler": false,
-    "reason": "A short commentary breakdown of Tim Dillon's generational-wealth rant. It's secondhand and thin.",
-    "scored_at": "2026-11-29T05:28:15.633032+00:00"
+    "reason": "Commentary on a Tim Dillon clip with a host breaking down the numbers, not a real Dillon conversation.",
+    "scored_at": "2026-12-08T05:28:48.159149+00:00"
   },
   "068963255948": {
-    "score": 72,
+    "score": 68,
     "category": "healthcare",
     "filler": false,
-    "reason": "Cardiac surgery chair Jo Chikwe talks leadership with Eric Topol. A deep expert with a healthcare-system angle.",
-    "scored_at": "2026-11-29T05:28:15.633032+00:00"
+    "reason": "Cardiac surgery chair Jo Chikwe on leadership, in a deep specialist interview in the Schwartz neurosurgery mold.",
+    "scored_at": "2026-12-08T05:28:48.159149+00:00"
   },
   "5ffc56e9b573": {
-    "score": 66,
+    "score": 70,
     "category": "comedy",
     "filler": false,
-    "reason": "Tim Dillon on the NVIDIA and Jensen Huang saga and Chinese spies. It's comedic, with AI and China themes.",
-    "scored_at": "2026-11-29T05:28:15.633032+00:00"
+    "reason": "Tim Dillon on the Jensen Huang and NVIDIA situation and Chinese spies, an AI and China angle with comedy.",
+    "scored_at": "2026-12-08T05:28:48.159149+00:00"
   },
   "ec7d6445d440": {
-    "score": 84,
+    "score": 86,
     "category": "ai",
     "filler": false,
-    "reason": "Ethan Mollick, Wharton's leading AI-and-work voice, on where AI stands now, with a healthcare-minded interviewer in Eric Topol.",
-    "scored_at": "2026-11-29T05:28:15.633032+00:00"
+    "reason": "Wharton's Ethan Mollick on where AI stands and where it's heading, a top AI-and-work guest.",
+    "scored_at": "2026-12-08T05:28:48.159149+00:00"
   },
   "9c355867869d": {
-    "score": 55,
+    "score": 60,
     "category": "comedy",
     "filler": false,
-    "reason": "Tim Dillon on the midterms and data centers is a comedian riffing on ideas, but heavy on politics.",
-    "scored_at": "2026-11-29T05:28:15.633032+00:00"
+    "reason": "Tim Dillon on the midterms and data centers. It's topical comedy, but the politics are heavy.",
+    "scored_at": "2026-12-08T05:28:48.159149+00:00"
   },
   "56f9c4879996": {
-    "score": 42,
+    "score": 56,
     "category": "comedy",
     "filler": false,
-    "reason": "Tim Dillon's Halloween rant touches on Hegseth and robots, but mostly a loose news riff.",
-    "scored_at": "2026-11-29T05:28:15.633032+00:00"
+    "reason": "Tim Dillon on Hegseth's doomsday plan and Musk's robots. It's decent comedy but mostly news riffing.",
+    "scored_at": "2026-12-08T05:28:48.159149+00:00"
   },
   "fcae6afc5f5b": {
     "score": 58,
@@ -3619,25 +3619,25 @@
     "scored_at": "2026-11-29T05:28:15.633032+00:00"
   },
   "cc1f8520ad91": {
-    "score": 40,
+    "score": 42,
     "category": "comedy",
-    "filler": false,
-    "reason": "Tim Dillon on a bro-chat show is mostly Long Island banter and light on ideas.",
-    "scored_at": "2026-11-29T05:28:15.633032+00:00"
+    "filler": true,
+    "reason": "A fan-favorite rerun of Tim Dillon on a bro-chat show, with no new content.",
+    "scored_at": "2026-12-08T05:28:48.159149+00:00"
   },
   "a9e11198cba0": {
-    "score": 38,
+    "score": 52,
     "category": "comedy",
     "filler": false,
-    "reason": "Tim Dillon on Vivek, French riots and MAGA is a news-roundup riff with no strong hook.",
-    "scored_at": "2026-11-29T05:28:15.633032+00:00"
+    "reason": "An older Tim Dillon news-riff episode on Vivek, France and MAGA, so less timely.",
+    "scored_at": "2026-12-08T05:28:48.159149+00:00"
   },
   "aff959d8bad9": {
-    "score": 36,
+    "score": 50,
     "category": "comedy",
     "filler": false,
-    "reason": "Tim Dillon on Trump staffers and Crumbl cookies is a headline roundup, not your strongest fit.",
-    "scored_at": "2026-11-29T05:28:15.633032+00:00"
+    "reason": "An older Tim Dillon episode on Trump-world personnel and Crumbl, mostly dated topical riffing.",
+    "scored_at": "2026-12-08T05:28:48.159149+00:00"
   },
   "53666a545f71": {
     "score": 35,
@@ -4438,46 +4438,46 @@
     "scored_at": "2026-11-30T11:29:10.817696+00:00"
   },
   "e81544e2a97d": {
-    "score": 74,
+    "score": 66,
     "category": "ai",
     "filler": false,
-    "reason": "Economist on AI apparently solving the Riemann hypothesis; short, and AI-focused.",
-    "scored_at": "2026-11-30T11:29:10.817696+00:00"
+    "reason": "AI apparently cracking the Riemann hypothesis, plus what it means for mathematics, from The Economist.",
+    "scored_at": "2026-12-08T05:28:48.159149+00:00"
   },
   "29d62b1b0490": {
     "score": 66,
     "category": "ai",
     "filler": false,
-    "reason": "Short Galloway episode on whether AI creates more jobs than it destroys; AI and work.",
-    "scored_at": "2026-11-30T11:29:10.817696+00:00"
+    "reason": "A compact Scott Galloway take on whether AI creates more jobs than it destroys.",
+    "scored_at": "2026-12-08T05:28:48.159149+00:00"
   },
   "e8a1f8e317c6": {
-    "score": 45,
+    "score": 30,
     "category": "comedy",
     "filler": false,
-    "reason": "Bad Friends Friendsgiving; a comedy podcast, but not among your favorite comedians.",
-    "scored_at": "2026-11-30T11:29:10.817696+00:00"
+    "reason": "Bad Friends holiday hangout with no tie to your interests.",
+    "scored_at": "2026-12-08T05:28:48.159149+00:00"
   },
   "447ef6b71442": {
     "score": 86,
-    "category": "geopolitics",
+    "category": "ai",
     "filler": false,
-    "reason": "Odd Lots with Afra Wang on China's AI enthusiasm; combines AI, China, and economics, all topics you asked for.",
-    "scored_at": "2026-11-30T11:29:10.817696+00:00"
+    "reason": "Afra Wang on Chinese AI enthusiasm and what it means for China's economy, mixing AI and China.",
+    "scored_at": "2026-12-08T05:28:48.159149+00:00"
   },
   "0fbd3206fb1f": {
-    "score": 60,
+    "score": 50,
     "category": "comedy",
     "filler": false,
-    "reason": "Club Random with Ann Wilson; Bill Maher's format, but the music focus is less your lane.",
-    "scored_at": "2026-11-30T11:29:10.817696+00:00"
+    "reason": "Ann Wilson on Club Random is mostly rock and music talk, so it's a weaker fit.",
+    "scored_at": "2026-12-08T05:28:48.159149+00:00"
   },
   "6d8a51be2c86": {
-    "score": 80,
+    "score": 74,
     "category": "business",
     "filler": false,
-    "reason": "Steve Eisman, the investor from The Big Short, on AI-driven bubble risk; strong guest on a topic you care about.",
-    "scored_at": "2026-11-30T11:29:10.817696+00:00"
+    "reason": "Steve Eisman on whether the AI boom ends in a crash, with real market depth.",
+    "scored_at": "2026-12-08T05:28:48.159149+00:00"
   },
   "748017364967": {
     "score": 58,
@@ -5313,11 +5313,11 @@
     "scored_at": "2026-12-06T11:13:14.770869+00:00"
   },
   "ac7e3a6bc0bf": {
-    "score": 40,
+    "score": 52,
     "category": "other",
     "filler": false,
-    "reason": "Strong Diary of a CEO guest, but cybersecurity and privacy tips fall outside your interests.",
-    "scored_at": "2026-11-29T05:28:15.633032+00:00"
+    "reason": "Ethical hacker Ryan Montgomery on privacy is relevant, but it's long and consumer-focused.",
+    "scored_at": "2026-12-08T05:28:48.159149+00:00"
   },
   "62ae749b0d80": {
     "score": 48,
@@ -5327,11 +5327,11 @@
     "scored_at": "2026-11-29T05:28:15.633032+00:00"
   },
   "e57e8bc2a36c": {
-    "score": 22,
+    "score": 25,
     "category": "other",
     "filler": false,
-    "reason": "Fringe pyramids-and-entities talk. It only touches consciousness in a pseudoscientific way.",
-    "scored_at": "2026-11-29T05:28:15.633032+00:00"
+    "reason": "A fringe, two-hour-plus talk on pyramids and entities, not the rigorous consciousness discussion you like.",
+    "scored_at": "2026-12-08T05:28:48.159149+00:00"
   },
   "d6f4eb88bd80": {
     "score": 52,
@@ -5348,25 +5348,25 @@
     "scored_at": "2026-11-29T05:28:15.633032+00:00"
   },
   "7fabf001c793": {
-    "score": 32,
-    "category": "big_ideas",
-    "filler": false,
-    "reason": "A self-improvement take on the 48 Laws of Power. It's pop psychology and light on depth.",
-    "scored_at": "2026-11-29T05:28:15.633032+00:00"
-  },
-  "ed50b1a6ec17": {
-    "score": 15,
+    "score": 30,
     "category": "other",
     "filler": false,
-    "reason": "Manifestation and vibrational-frequency content. It doesn't match your interests.",
-    "scored_at": "2026-11-29T05:28:15.633032+00:00"
+    "reason": "Self-improvement take on Robert Greene's power book. It's loosely on theme but shallow compared with your usual picks.",
+    "scored_at": "2026-12-08T05:28:48.159149+00:00"
+  },
+  "ed50b1a6ec17": {
+    "score": 8,
+    "category": "other",
+    "filler": false,
+    "reason": "Manifestation and vibrational-frequency talk, which doesn't match anything you listen for.",
+    "scored_at": "2026-12-08T05:28:48.159149+00:00"
   },
   "72199112e075": {
-    "score": 45,
-    "category": "big_ideas",
+    "score": 38,
+    "category": "other",
     "filler": false,
-    "reason": "A short Cal Newport episode with Brad Stulberg on a deep life. Decent, but it's about a pop star.",
-    "scored_at": "2026-11-29T05:28:15.633032+00:00"
+    "reason": "Cal Newport and Brad Stulberg on Noah Kahan and the deep life. It's pop-culture-driven and light on your core topics.",
+    "scored_at": "2026-12-08T05:28:48.159149+00:00"
   },
   "9227189373ef": {
     "score": 38,
@@ -5376,18 +5376,18 @@
     "scored_at": "2026-11-29T05:28:15.633032+00:00"
   },
   "3f1b11203651": {
-    "score": 68,
-    "category": "big_ideas",
+    "score": 62,
+    "category": "news",
     "filler": false,
-    "reason": "Sam Harris on TRIGGERnometry, discussing politics after the midterms. A long conversation, but one you'd likely enjoy.",
-    "scored_at": "2026-11-29T05:28:15.633032+00:00"
+    "reason": "Sam Harris on the midterms and the Democrats. It runs 134 minutes, past your two-hour cap.",
+    "scored_at": "2026-12-08T05:28:48.159149+00:00"
   },
   "b98fe82f066c": {
-    "score": 68,
+    "score": 71,
     "category": "comedy",
     "filler": false,
-    "reason": "Tim Dillon on boomers, AI worries and Jensen Huang's return. It's comedy with an ideas bent, close to Nick Mullen's circle.",
-    "scored_at": "2026-11-29T05:28:15.633032+00:00"
+    "reason": "Tim Dillon's take on boomers' AI fears and Waymos, plus the return of Jensen Huang, which fits your AI interest.",
+    "scored_at": "2026-12-08T05:28:48.159149+00:00"
   },
   "f42b642d2739": {
     "score": 38,
@@ -5481,46 +5481,46 @@
     "scored_at": "2026-11-30T11:29:10.817696+00:00"
   },
   "f5ead0d7d9c7": {
-    "score": 55,
+    "score": 58,
     "category": "healthcare",
     "filler": false,
-    "reason": "Quick 11-minute look at influencers and hospital trust; relevant to health system strategy, though lightweight.",
-    "scored_at": "2026-11-30T11:29:10.817696+00:00"
+    "reason": "Quick look at how influencers shape patient trust in health systems, relevant to your strategy work.",
+    "scored_at": "2026-12-08T05:28:48.159149+00:00"
   },
   "dbbf44b14673": {
-    "score": 42,
+    "score": 30,
     "category": "news",
     "filler": false,
-    "reason": "Daily headline roundup; mentions Jensen Huang questioning, but not a major event explained in depth.",
-    "scored_at": "2026-11-30T11:29:10.817696+00:00"
+    "reason": "A daily headline roundup with nothing major enough to clear your news bar.",
+    "scored_at": "2026-12-08T05:28:48.159149+00:00"
   },
   "f7005fefeb4e": {
-    "score": 66,
+    "score": 62,
     "category": "business",
     "filler": false,
-    "reason": "Nilay Patel interviews Grindr's CEO, including its move into HIV-prevention telehealth and AI questions.",
-    "scored_at": "2026-11-30T11:29:10.817696+00:00"
+    "reason": "Nilay Patel presses Grindr's CEO on product strategy and its move into telehealth healthcare.",
+    "scored_at": "2026-12-08T05:28:48.159149+00:00"
   },
   "9a42285c53ac": {
-    "score": 58,
+    "score": 55,
     "category": "business",
     "filler": false,
-    "reason": "Galloway on Nvidia's board and governance; useful for strategy, though you want less Prof G markets.",
-    "scored_at": "2026-11-30T11:29:10.817696+00:00"
+    "reason": "Good governance lens on Nvidia's board, but it's more markets talk from Prof G.",
+    "scored_at": "2026-12-08T05:28:48.159149+00:00"
   },
   "80515af27d49": {
-    "score": 25,
+    "score": 33,
     "category": "other",
     "filler": false,
-    "reason": "Happiness science on giving; not a topic you prioritize.",
-    "scored_at": "2026-11-30T11:29:10.817696+00:00"
+    "reason": "A happiness-science episode on charitable giving, off your main topics.",
+    "scored_at": "2026-12-08T05:28:48.159149+00:00"
   },
   "50cf2f5805ac": {
     "score": 78,
     "category": "healthcare",
     "filler": false,
-    "reason": "Machinify CEO David Pierre on AI fueling payer-provider billing fights; squarely health system strategy plus AI.",
-    "scored_at": "2026-11-30T11:29:10.817696+00:00"
+    "reason": "Machinify CEO David Pierre on AI escalating the payer-provider billing fight, on a show you've starred.",
+    "scored_at": "2026-12-08T05:28:48.159149+00:00"
   },
   "566c2cfc883c": {
     "score": 84,
@@ -5537,32 +5537,32 @@
     "scored_at": "2026-11-30T11:29:10.817696+00:00"
   },
   "101fcff83884": {
-    "score": 50,
+    "score": 35,
     "category": "news",
     "filler": false,
-    "reason": "Economist's explainer on Spain's election; well done, but only moderately on your topics.",
-    "scored_at": "2026-11-30T11:29:10.817696+00:00"
+    "reason": "A well-made Economist briefing on Spain's election, but regional news.",
+    "scored_at": "2026-12-08T05:28:48.159149+00:00"
   },
   "19171a031c2c": {
-    "score": 55,
+    "score": 30,
     "category": "comedy",
     "filler": false,
-    "reason": "Bad Friends with Bobby Lee on GTA VI; comedy, but outside your listed comedians.",
-    "scored_at": "2026-11-30T11:29:10.817696+00:00"
+    "reason": "Bad Friends banter about Bobby Lee and GTA, and you passed on Bobby Lee before.",
+    "scored_at": "2026-12-08T05:28:48.159149+00:00"
   },
   "a5b935adee90": {
-    "score": 85,
+    "score": 79,
     "category": "geopolitics",
     "filler": false,
-    "reason": "Odd Lots with Louis-Vincent Gave on US-China relations after Jensen Huang's reinstatement; great-power strategy plus Nvidia.",
-    "scored_at": "2026-11-30T11:29:10.817696+00:00"
+    "reason": "Louis-Vincent Gave on US-China relations after Nvidia's CEO fight, squarely in Odd Lots territory you asked for.",
+    "scored_at": "2026-12-08T05:28:48.159149+00:00"
   },
   "37fb25e40930": {
     "score": 82,
     "category": "comedy",
     "filler": false,
-    "reason": "Club Random with Jim Norton; a comedian talking ideas with Bill Maher, a format you've starred.",
-    "scored_at": "2026-11-30T11:29:10.817696+00:00"
+    "reason": "Jim Norton on Club Random, a comedian-driven ideas conversation in the vein of your starred episodes.",
+    "scored_at": "2026-12-08T05:28:48.159149+00:00"
   },
   "25f6e7a9fb06": {
     "score": 85,
@@ -6669,5 +6669,96 @@
     "filler": false,
     "reason": "Daniel Kokotajlo on AI 2027 and AI risk, like the Christiano episode you liked, though long.",
     "scored_at": "2026-12-07T11:28:13.355423+00:00"
+  },
+  "574df0fc0905": {
+    "score": 55,
+    "category": "business",
+    "filler": false,
+    "reason": "Covers CoreWeave's funding and the AI infrastructure debt squeeze, a useful business angle, though a lighter show.",
+    "scored_at": "2026-12-08T05:28:48.159149+00:00"
+  },
+  "7bc3075aabeb": {
+    "score": 76,
+    "category": "ai",
+    "filler": false,
+    "reason": "A short, sharp Journal explainer on AI threatening encryption and bitcoin, in a show you've starred.",
+    "scored_at": "2026-12-08T05:28:48.159149+00:00"
+  },
+  "97b78883a283": {
+    "score": 42,
+    "category": "comedy",
+    "filler": false,
+    "reason": "Fun comedy hangout, but not with comedians from your core list.",
+    "scored_at": "2026-12-08T05:28:48.159149+00:00"
+  },
+  "e93878ffc49c": {
+    "score": 35,
+    "category": "comedy",
+    "filler": false,
+    "reason": "Raucous comedy hangout, but not from your list of comedians.",
+    "scored_at": "2026-12-08T05:28:48.159149+00:00"
+  },
+  "85693a5d855b": {
+    "score": 55,
+    "category": "business",
+    "filler": false,
+    "reason": "Forecasting and profitability frameworks on KPI Fireside, though aimed at agencies rather than systems thinking.",
+    "scored_at": "2026-12-08T05:28:48.159149+00:00"
+  },
+  "eb4a8a835428": {
+    "score": 58,
+    "category": "ai",
+    "filler": false,
+    "reason": "Cal Newport on thinking on paper versus outsourcing it to chatbots, a thoughtful AI-and-work angle.",
+    "scored_at": "2026-12-08T05:28:48.159149+00:00"
+  },
+  "1e2fe2135172": {
+    "score": 30,
+    "category": "big_ideas",
+    "filler": true,
+    "reason": "A seven-minute Sam Harris clip with no new content.",
+    "scored_at": "2026-12-08T05:28:48.159149+00:00"
+  },
+  "94606b12d8f6": {
+    "score": 22,
+    "category": "other",
+    "filler": true,
+    "reason": "A repackaged Sam Harris clip with sensational framing and a promotional angle.",
+    "scored_at": "2026-12-08T05:28:48.159149+00:00"
+  },
+  "82dec434d026": {
+    "score": 20,
+    "category": "other",
+    "filler": true,
+    "reason": "A thin self-help clip with no description.",
+    "scored_at": "2026-12-08T05:28:48.159149+00:00"
+  },
+  "cc18b0e24197": {
+    "score": 22,
+    "category": "other",
+    "filler": false,
+    "reason": "Generic morning-routine advice that doesn't match your interests.",
+    "scored_at": "2026-12-08T05:28:48.159149+00:00"
+  },
+  "a3c56f14e117": {
+    "score": 35,
+    "category": "business",
+    "filler": false,
+    "reason": "Oren Klaff on persuasion and negotiation is decent but off your core topics.",
+    "scored_at": "2026-12-08T05:28:48.159149+00:00"
+  },
+  "ae735099179a": {
+    "score": 60,
+    "category": "big_ideas",
+    "filler": false,
+    "reason": "Sam Harris debates Piers Morgan on AI, Israel-Gaza and ideas, a heated but familiar format.",
+    "scored_at": "2026-12-08T05:28:48.159149+00:00"
+  },
+  "433992c61838": {
+    "score": 66,
+    "category": "comedy",
+    "filler": false,
+    "reason": "Tim Dillon, close to Nick Mullen's circle, riffs on Buffett, MAHA and Jensen Huang's Senate testimony.",
+    "scored_at": "2026-12-08T05:28:48.159149+00:00"
   }
 }
