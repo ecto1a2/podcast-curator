@@ -3402,11 +3402,11 @@
     "scored_at": "2026-12-06T05:27:38.017221+00:00"
   },
   "09d70016b96a": {
-    "score": 66,
+    "score": 72,
     "category": "healthcare",
     "filler": false,
-    "reason": "Practical look at getting evidence to physicians and changing practice through data, useful for health system strategy.",
-    "scored_at": "2026-11-27T11:14:17.812523+00:00"
+    "reason": "Practical look at getting evidence to physicians at the point of care, from EvidenceCare's Brian Fengler; strong health system strategy angle.",
+    "scored_at": "2026-12-09T06:00:26.302242+00:00"
   },
   "72384f8bb5fe": {
     "score": 58,
@@ -3899,18 +3899,18 @@
     "scored_at": "2026-11-21T10:07:44.700155+00:00"
   },
   "7958916a0d4e": {
-    "score": 83,
+    "score": 80,
     "category": "ai",
     "filler": false,
-    "reason": "Jordan Schneider with Estonia's ex-government CIO Luukas Ilves on AI agents reshaping government, and it's getting buzz.",
-    "scored_at": "2026-11-30T05:42:46.889495+00:00"
+    "reason": "Estonia's former government CIO Luukas Ilves on AI agents reshaping government; sharp and specific systems thinking.",
+    "scored_at": "2026-12-09T06:00:26.302242+00:00"
   },
   "8f95cb7ad473": {
-    "score": 80,
+    "score": 82,
     "category": "geopolitics",
     "filler": false,
-    "reason": "A fast 39-minute breakdown of the new BIS export rule and China's AI compute loophole.",
-    "scored_at": "2026-11-30T05:42:46.889495+00:00"
+    "reason": "Short, timely episode on the export control rule closing the cloud loophole and on China's AI compute.",
+    "scored_at": "2026-12-09T06:00:26.302242+00:00"
   },
   "6568afdbba65": {
     "score": 88,
@@ -3927,39 +3927,39 @@
     "scored_at": "2026-12-07T05:42:52.675525+00:00"
   },
   "0172956dca41": {
-    "score": 62,
+    "score": 55,
     "category": "news",
     "filler": false,
-    "reason": "A roundtable on Democratic strategy plus the Jensen Huang story, more US politics than China.",
-    "scored_at": "2026-11-30T05:42:46.889495+00:00"
+    "reason": "Loose roundtable on Democrats' next moves and Jensen gossip; less depth than your usual ChinaTalk picks.",
+    "scored_at": "2026-12-09T06:00:26.302242+00:00"
   },
   "85b2d66bb86e": {
-    "score": 66,
+    "score": 60,
     "category": "geopolitics",
     "filler": false,
-    "reason": "Defense experts on the Iran blockade and war funding, solid great-power analysis.",
-    "scored_at": "2026-11-30T05:42:46.889495+00:00"
+    "reason": "Iran war and defense politics roundtable; relevant to Middle East strategy but a niche, wonky format.",
+    "scored_at": "2026-12-09T06:00:26.302242+00:00"
   },
   "1d54f3ff3379": {
-    "score": 35,
+    "score": 52,
     "category": "geopolitics",
     "filler": false,
-    "reason": "Satire of China's AI industry, but the conversation is in Chinese.",
-    "scored_at": "2026-11-30T05:42:46.889495+00:00"
+    "reason": "Satire of China's AI industry, but it's in Chinese and you'd need the English translation.",
+    "scored_at": "2026-12-09T06:00:26.302242+00:00"
   },
   "b667433e8e20": {
-    "score": 64,
+    "score": 62,
     "category": "geopolitics",
     "filler": false,
-    "reason": "WarTalk on the Iran blockade and who gets pitched on the next war.",
-    "scored_at": "2026-11-30T05:42:46.889495+00:00"
+    "reason": "WarTalk on the Iran blockade and war-making incentives; solid Middle East strategy but a niche format.",
+    "scored_at": "2026-12-09T06:00:26.302242+00:00"
   },
   "f5708e5fc80c": {
-    "score": 70,
-    "category": "ai",
+    "score": 68,
+    "category": "geopolitics",
     "filler": false,
-    "reason": "Barnett Koven on superintelligence as geopolitical power and a Manhattan Project for AI.",
-    "scored_at": "2026-11-30T05:42:46.889495+00:00"
+    "reason": "AI and superintelligence as geopolitical power, from Accenture Federal's Barnett Koven; relevant, though a corporate guest.",
+    "scored_at": "2026-12-09T06:00:26.302242+00:00"
   },
   "5d42f685862f": {
     "score": 85,
@@ -3972,8 +3972,8 @@
     "score": 72,
     "category": "geopolitics",
     "filler": false,
-    "reason": "Michael Kofman is a top Ukraine war analyst; strong great-power strategy on drones and US military lessons.",
-    "scored_at": "2026-11-30T05:42:46.889495+00:00"
+    "reason": "Michael Kofman, a top expert on the Ukraine war, on lessons for the US military.",
+    "scored_at": "2026-12-09T06:00:26.302242+00:00"
   },
   "f6c716fec1b5": {
     "score": 76,
@@ -4599,53 +4599,53 @@
     "scored_at": "2026-12-01T12:35:18.526676+00:00"
   },
   "ea1b0e971aba": {
-    "score": 58,
+    "score": 35,
     "category": "news",
     "filler": false,
-    "reason": "Economist's daily briefing on Huang's return, now older news; the measles item adds a health angle.",
-    "scored_at": "2026-12-01T12:35:18.526676+00:00"
+    "reason": "Older Economist daily briefing on Huang's return, now stale.",
+    "scored_at": "2026-12-09T06:00:26.302242+00:00"
   },
   "52596c256731": {
-    "score": 78,
+    "score": 62,
     "category": "business",
     "filler": false,
-    "reason": "Bing Gordon on Amazon's board and Bezos, Jobs and Spielberg; deep operator insight on strategy.",
-    "scored_at": "2026-12-01T12:35:18.526676+00:00"
+    "reason": "Bing Gordon on early Amazon board meetings and Bezos, a strong operator conversation.",
+    "scored_at": "2026-12-09T06:00:26.302242+00:00"
   },
   "0528a456c4db": {
-    "score": 20,
+    "score": 15,
     "category": "other",
     "filler": false,
-    "reason": "Christmas movie nostalgia with Andy Richter; off your topics.",
-    "scored_at": "2026-12-01T12:35:18.526676+00:00"
+    "reason": "Christmas movie nostalgia about Elf, off your topics.",
+    "scored_at": "2026-12-09T06:00:26.302242+00:00"
   },
   "2baa1ee07ee3": {
-    "score": 30,
+    "score": 22,
     "category": "news",
     "filler": false,
-    "reason": "Long partisan political podcast, with Nvidia only one of several segments.",
-    "scored_at": "2026-12-01T12:35:18.526676+00:00"
+    "reason": "Long partisan politics podcast, only partly touching Nvidia.",
+    "scored_at": "2026-12-09T06:00:26.302242+00:00"
   },
   "5dab9aeeb8d7": {
-    "score": 44,
+    "score": 50,
     "category": "big_ideas",
     "filler": false,
-    "reason": "Daniel Cox on young men and the dating divide; a relationships angle, but only loosely on-topic.",
-    "scored_at": "2026-12-01T12:35:18.526676+00:00"
+    "reason": "Daniel Cox on the gender divide and young men's isolation, loosely tied to your interest in men and boys.",
+    "scored_at": "2026-12-09T06:00:26.302242+00:00"
   },
   "c983acb8f931": {
-    "score": 84,
+    "score": 68,
     "category": "business",
     "filler": false,
-    "reason": "Odd Lots on Huang's return and the AI trade; a new topic you asked for, with specialist guests.",
-    "scored_at": "2026-12-01T12:35:18.526676+00:00"
+    "reason": "Odd Lots on Huang's return and the AI trade, tight specialist market analysis.",
+    "scored_at": "2026-12-09T06:00:26.302242+00:00"
   },
   "a0bb620d13c4": {
-    "score": 35,
+    "score": 38,
     "category": "parenting",
     "filler": false,
-    "reason": "Short holiday Q&A from Dr. Becky; light, and parenting is occasional.",
-    "scored_at": "2026-12-01T12:35:18.526676+00:00"
+    "reason": "Holiday listener Q&A with Dr. Becky, a lightweight episode.",
+    "scored_at": "2026-12-09T06:00:26.302242+00:00"
   },
   "94701a0e8a3e": {
     "score": 88,
@@ -5096,11 +5096,11 @@
     "scored_at": "2026-11-27T05:31:27.633507+00:00"
   },
   "7539b597499b": {
-    "score": 70,
+    "score": 86,
     "category": "comedy",
     "filler": false,
-    "reason": "Michael Che on building a special, SNL and bombing, in a tight 44 minutes.",
-    "scored_at": "2026-11-27T05:31:27.633507+00:00"
+    "reason": "Michael Che, one of your starred guests, on building a special and learning from Carlin and Patrice.",
+    "scored_at": "2026-12-09T06:00:26.302242+00:00"
   },
   "61b56a4ba17a": {
     "score": 38,
@@ -5439,11 +5439,11 @@
     "scored_at": "2026-12-07T05:42:52.675525+00:00"
   },
   "f31e54ac5f60": {
-    "score": 75,
-    "category": "ai",
+    "score": 62,
+    "category": "healthcare",
     "filler": false,
-    "reason": "Bill Hersh, a leading informatics educator, on how AI changes what we teach and test.",
-    "scored_at": "2026-11-30T05:42:46.889495+00:00"
+    "reason": "Bill Hersh on testing and teaching when AI gives the answer, tied to AI and work.",
+    "scored_at": "2026-12-09T06:00:26.302242+00:00"
   },
   "f0fcca689f7d": {
     "score": 30,
@@ -5453,11 +5453,11 @@
     "scored_at": "2026-11-30T05:42:46.889495+00:00"
   },
   "fb3fdfedd639": {
-    "score": 78,
-    "category": "ai",
+    "score": 66,
+    "category": "healthcare",
     "filler": false,
-    "reason": "An OpenEvidence clinical strategy VP explains how the tool grades evidence, directly relevant to AI in health systems.",
-    "scored_at": "2026-11-30T05:42:46.889495+00:00"
+    "reason": "OpenEvidence's clinical strategy lead on how the AI tool works, useful for health system strategy.",
+    "scored_at": "2026-12-09T06:00:26.302242+00:00"
   },
   "ceb62120b501": {
     "score": 70,
@@ -5622,94 +5622,94 @@
   },
   "2d805545ecf4": {
     "score": 30,
-    "category": "other",
+    "category": "business",
     "filler": false,
-    "reason": "Leadership isolation talk with Daniel Hallak; not about AI or digital health despite the explore tag.",
-    "scored_at": "2026-12-01T06:43:16.856747+00:00"
+    "reason": "Generic leadership isolation talk with no real tie to your AI or healthcare interests.",
+    "scored_at": "2026-12-09T06:00:26.302242+00:00"
   },
   "299e9a2b07da": {
-    "score": 50,
+    "score": 25,
     "category": "news",
     "filler": false,
-    "reason": "Short NPR rundown touching Nvidia hearings, but it's a daily headline roundup, so only a modest fit.",
-    "scored_at": "2026-12-01T12:35:18.526676+00:00"
+    "reason": "Daily headline roundup from a week ago, not a major event explained in depth.",
+    "scored_at": "2026-12-09T06:00:26.302242+00:00"
   },
   "d3b8fd0cb2c5": {
-    "score": 38,
+    "score": 30,
     "category": "other",
-    "filler": true,
-    "reason": "A rerun vault episode about a voice actor, off your topics and not new content.",
-    "scored_at": "2026-12-01T12:35:18.526676+00:00"
+    "filler": false,
+    "reason": "A rerun vault episode about a voice actor, off your topics.",
+    "scored_at": "2026-12-09T06:00:26.302242+00:00"
   },
   "6559d20863b0": {
     "score": 66,
     "category": "big_ideas",
     "filler": false,
-    "reason": "Ezra Klein with Kazuo Ishiguro on AI and what it means to be human; strong but literary.",
-    "scored_at": "2026-12-01T12:35:18.526676+00:00"
+    "reason": "Ezra Klein with Kazuo Ishiguro on AI and what it means to be human.",
+    "scored_at": "2026-12-09T06:00:26.302242+00:00"
   },
   "597c617700c1": {
-    "score": 64,
+    "score": 48,
     "category": "business",
     "filler": false,
-    "reason": "Nvidia board shake-up and tariffs, but you've said you get enough markets from Prof G.",
-    "scored_at": "2026-12-01T12:35:18.526676+00:00"
+    "reason": "Nvidia board shakeup and tariff effects with Ryan Petersen, a bit of a markets rehash.",
+    "scored_at": "2026-12-09T06:00:26.302242+00:00"
   },
   "e4505c7b81d6": {
-    "score": 66,
+    "score": 60,
     "category": "systems",
     "filler": false,
-    "reason": "Stanford's Nir Halevy on diagnosing and fixing hierarchies; solid organizational systems thinking in a short slot.",
-    "scored_at": "2026-12-01T12:35:18.526676+00:00"
+    "reason": "Stanford's Nir Halevy on diagnosing and fixing hierarchies, a useful systems-thinking lens on organizations.",
+    "scored_at": "2026-12-09T06:00:26.302242+00:00"
   },
   "9ab563ab970f": {
-    "score": 55,
+    "score": 50,
     "category": "business",
     "filler": false,
-    "reason": "Knowledge Project on Ogilvy and persuasion; a decent mental-models fit but not a core topic.",
-    "scored_at": "2026-12-01T12:35:18.526676+00:00"
+    "reason": "David Ogilvy's persuasion lessons, a decent business episode on the Knowledge Project, but not core.",
+    "scored_at": "2026-12-09T06:00:26.302242+00:00"
   },
   "4f16a3a11dc7": {
-    "score": 40,
+    "score": 42,
     "category": "parenting",
     "filler": false,
-    "reason": "Family systems and habits angle, but generic parenting advice from a lower-tier source.",
-    "scored_at": "2026-12-01T12:35:18.526676+00:00"
+    "reason": "Systems and habits for family life, but a generic self-help take.",
+    "scored_at": "2026-12-09T06:00:26.302242+00:00"
   },
   "9845462f3c29": {
-    "score": 28,
+    "score": 22,
     "category": "news",
     "filler": false,
-    "reason": "Partisan 2028 political chatter; not a topic you follow.",
-    "scored_at": "2026-12-01T12:35:18.526676+00:00"
+    "reason": "Partisan 2028 politics chatter, not a topic you follow.",
+    "scored_at": "2026-12-09T06:00:26.302242+00:00"
   },
   "8934be7d5610": {
-    "score": 70,
+    "score": 55,
     "category": "news",
     "filler": false,
-    "reason": "Concise Economist briefing on Huang's congressional grilling, chip smuggling, and teens' views of AI.",
-    "scored_at": "2026-12-01T12:35:18.526676+00:00"
+    "reason": "Short Economist briefing on Jensen Huang facing Congress over chip smuggling and national security.",
+    "scored_at": "2026-12-09T06:00:26.302242+00:00"
   },
   "a9c2f7e96c68": {
+    "score": 62,
+    "category": "ai",
+    "filler": false,
+    "reason": "Adam Grant on AI and cheating, plus what Huang's return means at Nvidia.",
+    "scored_at": "2026-12-09T06:00:26.302242+00:00"
+  },
+  "a2b4ad6b39f9": {
+    "score": 55,
+    "category": "parenting",
+    "filler": false,
+    "reason": "Jonathan Haidt with Dr. Becky on phone-based childhood, though it's a revisit.",
+    "scored_at": "2026-12-09T06:00:26.302242+00:00"
+  },
+  "4bd2cda95998": {
     "score": 72,
     "category": "ai",
     "filler": false,
-    "reason": "Adam Grant on AI and cheating plus Huang's return; a strong guest on AI and work.",
-    "scored_at": "2026-12-01T12:35:18.526676+00:00"
-  },
-  "a2b4ad6b39f9": {
-    "score": 50,
-    "category": "parenting",
-    "filler": false,
-    "reason": "Dr. Becky with Jonathan Haidt is excellent, but it's a revisit and parenting is occasional.",
-    "scored_at": "2026-12-01T12:35:18.526676+00:00"
-  },
-  "4bd2cda95998": {
-    "score": 86,
-    "category": "ai",
-    "filler": false,
-    "reason": "Nate Soares on superintelligence extinction risk; squarely your AI risk interest, though long at two hours.",
-    "scored_at": "2026-12-01T12:35:18.526676+00:00"
+    "reason": "Nate Soares on AI extinction risk, a core AI risk topic, though it's long at two hours.",
+    "scored_at": "2026-12-09T06:00:26.302242+00:00"
   },
   "a0698cbabe8b": {
     "score": 45,
@@ -6837,5 +6837,152 @@
     "filler": true,
     "reason": "placeholder",
     "scored_at": "2026-12-08T11:22:23.101390+00:00"
+  },
+  "a569ed6c62ca": {
+    "score": 55,
+    "category": "history",
+    "filler": false,
+    "reason": "Strong narrative history with Andrew Preston on Vietnam, though history is only an occasional interest.",
+    "scored_at": "2026-12-09T06:00:26.302242+00:00"
+  },
+  "6dd593fe9a5e": {
+    "score": 50,
+    "category": "geopolitics",
+    "filler": false,
+    "reason": "Russia and Europe security discussion, but a daily-style politics roundup with less depth than you prefer.",
+    "scored_at": "2026-12-09T06:00:26.302242+00:00"
+  },
+  "e9c65446f79b": {
+    "score": 45,
+    "category": "business",
+    "filler": false,
+    "reason": "SpaceX/Tesla merger and AI safety talk, but a retail-investing show with little depth.",
+    "scored_at": "2026-12-09T06:00:26.302242+00:00"
+  },
+  "269ad8a923b2": {
+    "score": 52,
+    "category": "business",
+    "filler": false,
+    "reason": "Short, well-reported corporate fight over Wendy's between Peltz and its CEO, a solid company story.",
+    "scored_at": "2026-12-09T06:00:26.302242+00:00"
+  },
+  "d169c90a6353": {
+    "score": 84,
+    "category": "business",
+    "filler": false,
+    "reason": "Morris Chang on building TSMC, the chip company at the center of AI and China.",
+    "scored_at": "2026-12-09T06:00:26.302242+00:00"
+  },
+  "f0ae8f3b0a27": {
+    "score": 58,
+    "category": "comedy",
+    "filler": false,
+    "reason": "Mark Normand with Chris Williamson in a short clip, a quick chore-length listen.",
+    "scored_at": "2026-12-09T06:00:26.302242+00:00"
+  },
+  "e31e46f6315e": {
+    "score": 45,
+    "category": "comedy",
+    "filler": false,
+    "reason": "Mark Normand's podcast, but the full episode sits behind Patreon and this is only a teaser.",
+    "scored_at": "2026-12-09T06:00:26.302242+00:00"
+  },
+  "4ff5398e0a34": {
+    "score": 58,
+    "category": "healthcare",
+    "filler": false,
+    "reason": "Recap of AI-in-medicine conversations with Halamka and others, though a reflections episode is less fresh.",
+    "scored_at": "2026-12-09T06:00:26.302242+00:00"
+  },
+  "b092f855bcb4": {
+    "score": 74,
+    "category": "healthcare",
+    "filler": false,
+    "reason": "Cedars-Sinai's CMIO on ambient scribes and Epic AI, directly relevant to your health system work.",
+    "scored_at": "2026-12-09T06:00:26.302242+00:00"
+  },
+  "e322c15cb1d4": {
+    "score": 66,
+    "category": "healthcare",
+    "filler": false,
+    "reason": "AI in healthcare with Johns Hopkins anesthesiology chair Danny Muehlschlegel, but a narrow specialty slant limits the appeal.",
+    "scored_at": "2026-12-09T06:00:26.302242+00:00"
+  },
+  "c6f3c8587308": {
+    "score": 74,
+    "category": "healthcare",
+    "filler": false,
+    "reason": "Nolla Health's Luis Wenus on AI prescribing in Utah and clinical accountability; a timely AI-in-healthcare question.",
+    "scored_at": "2026-12-09T06:00:26.302242+00:00"
+  },
+  "dc4fc6868ea4": {
+    "score": 84,
+    "category": "geopolitics",
+    "filler": false,
+    "reason": "Ex-CIA deputy director David Cohen on AI, industrial espionage, and cyber risk; deep expert, great-power strategy.",
+    "scored_at": "2026-12-09T06:00:26.302242+00:00"
+  },
+  "e7b073cb494b": {
+    "score": 60,
+    "category": "comedy",
+    "filler": false,
+    "reason": "Sam Tallent's own show; he's a Stavvy's World regular you enjoy, though not one of your core comedians.",
+    "scored_at": "2026-12-09T06:00:26.302242+00:00"
+  },
+  "c0e0e8dbda7b": {
+    "score": 58,
+    "category": "comedy",
+    "filler": false,
+    "reason": "Sam Tallent's comedy podcast from your Stavvy's World circle; fun, but not a lead comedian.",
+    "scored_at": "2026-12-09T06:00:26.302242+00:00"
+  },
+  "7ca20147314b": {
+    "score": 58,
+    "category": "comedy",
+    "filler": false,
+    "reason": "Sam Tallent's comedy podcast from your Stavvy's World circle; fun, but not a lead comedian.",
+    "scored_at": "2026-12-09T06:00:26.302242+00:00"
+  },
+  "321e16bba8a4": {
+    "score": 66,
+    "category": "business",
+    "filler": false,
+    "reason": "Matt Levine on markets, AI worry, and money laundering, light but smart; one for a chore day.",
+    "scored_at": "2026-12-09T06:00:26.302242+00:00"
+  },
+  "4d6415e5cf15": {
+    "score": 84,
+    "category": "ai",
+    "filler": false,
+    "reason": "Demis Hassabis on AI governance and risk with Reid Hoffman, in a short 26 minutes.",
+    "scored_at": "2026-12-09T06:00:26.302242+00:00"
+  },
+  "38b1d83e05eb": {
+    "score": 45,
+    "category": "comedy",
+    "filler": false,
+    "reason": "Sam Tallent on Rogan runs nearly three hours and is outside your core comedians and the two-hour cap.",
+    "scored_at": "2026-12-09T06:00:26.302242+00:00"
+  },
+  "4e6372083c10": {
+    "score": 70,
+    "category": "business",
+    "filler": false,
+    "reason": "Matt Levine and Max Abelson on AI worry, post-AGI finance, and corporate governance; smart and short.",
+    "scored_at": "2026-12-09T06:00:26.302242+00:00"
+  },
+  "2493ffe00c7e": {
+    "score": 64,
+    "category": "business",
+    "filler": false,
+    "reason": "Matt Levine with Tice Brown on markets and finance oddities; clever but niche.",
+    "scored_at": "2026-12-09T06:00:26.302242+00:00"
+  },
+  "e360d775200c": {
+    "score": 62,
+    "category": "business",
+    "filler": false,
+    "reason": "Matt Levine and Mary Childs on gambling, prime brokerage, and market quirks; entertaining, but not core to your interests.",
+    "scored_at": "2026-12-09T06:00:26.302242+00:00"
   }
 }

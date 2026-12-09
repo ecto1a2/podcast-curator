@@ -367,6 +367,29 @@
       "explore_reason": "Nick Mullen's close comedy circle; ideas-heavy conversations",
       "added_at": "2026-12-08T05:28:48.159149+00:00",
       "kind": "discovery"
+    },
+    {
+      "id": "e03ecb64a503",
+      "show": "Whiskey Ginger with Andrew Santino",
+      "title": "Sam Morril on Stand-Up, New York & His New Special | Whiskey Ginger",
+      "audio_url": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/claritaspod.com/measure/mgln.ai/e/27/traffic.megaphone.fm/BSN6985091047.mp3",
+      "audio_type": "audio/mpeg",
+      "published": "2026-11-13T12:00:00+00:00",
+      "minutes": 82,
+      "description": "Welcome to Whiskey Ginger a Wave series. Andrew Santino sits down with comedian Sam Morril for another round of Whiskey Ginger. One of New York City's sharpest stand-up comics, Sam brings his signature dry delivery, dark humor, and razor-sharp joke writing to the conversation. Sam's brand-new Netflix special, Incorrect, is streaming NOW! From disastrous hookups and historical assassinations to some seriously questionable pest control, Sam delivers another hour of the dark, meticulously crafted comedy he's known for. WATCH SAM MORRIL: INCORRECT ON NETFLIX: https://www.netflix.com/title/82155480",
+      "link": "",
+      "guid": "5d3265b4-ddfd-11f1-a177-932a88679435",
+      "image": "https://megaphone-images.spotifycdn.com/podcasts/945529ee-165e-11ec-bbee-37b2e2966d81/image/678ad903ffd2ea176830c26eaa1dcc26.jpg?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
+      "source": "discovery",
+      "score": 90,
+      "category": "comedy",
+      "reason": "Sam Morril with Andrew Santino on stand-up and his new special; two of your comedians.",
+      "buzz": null,
+      "buzz_note": null,
+      "explore_term": null,
+      "explore_reason": null,
+      "added_at": "2026-12-09T06:00:26.302242+00:00",
+      "kind": "discovery"
     }
   ],
   "history": [
@@ -742,6 +765,19 @@
       "added_at": "2026-12-08T05:28:48.159149+00:00",
       "removed_at": null,
       "explore_term": "Tim Dillon"
+    },
+    {
+      "id": "e03ecb64a503",
+      "show": "Whiskey Ginger with Andrew Santino",
+      "title": "Sam Morril on Stand-Up, New York & His New Special | Whiskey Ginger",
+      "source": "discovery",
+      "category": "comedy",
+      "score": 90,
+      "minutes": 82,
+      "kind": "discovery",
+      "added_at": "2026-12-09T06:00:26.302242+00:00",
+      "removed_at": null,
+      "explore_term": null
     }
   ]
 }
