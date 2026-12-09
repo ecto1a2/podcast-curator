@@ -4690,18 +4690,18 @@
     "scored_at": "2026-12-02T06:33:12.621763+00:00"
   },
   "b0c357c3b8c5": {
-    "score": 80,
+    "score": 70,
     "category": "ai",
     "filler": false,
-    "reason": "Dwarkesh answers the strongest objections to his recursive self-improvement essay; deep AI risk thinking you asked for.",
-    "scored_at": "2026-12-02T06:33:12.621763+00:00"
+    "reason": "Dwarkesh answers objections to his recursive self-improvement essay; deep AI content, though a response format.",
+    "scored_at": "2026-12-09T11:59:14.229190+00:00"
   },
   "534d7e483171": {
-    "score": 55,
+    "score": 40,
     "category": "business",
     "filler": false,
-    "reason": "Durham marketing professor on psychology behind buying; a short, decent HBR expert interview with moderate fit.",
-    "scored_at": "2026-12-02T06:33:12.621763+00:00"
+    "reason": "Short marketing psychology episode, only loosely related to your interests.",
+    "scored_at": "2026-12-09T11:59:14.229190+00:00"
   },
   "b9bc648617c0": {
     "score": 42,
@@ -5712,32 +5712,32 @@
     "scored_at": "2026-12-09T06:00:26.302242+00:00"
   },
   "a0698cbabe8b": {
-    "score": 45,
+    "score": 35,
     "category": "geopolitics",
     "filler": false,
-    "reason": "Solid Goldhill and Campbell analysis of European politics, but it's more domestic politics than great-power strategy.",
-    "scored_at": "2026-12-02T06:33:12.621763+00:00"
+    "reason": "European far-right politics is a borderline topic, and this is a standard politics roundup.",
+    "scored_at": "2026-12-09T11:59:14.229190+00:00"
   },
   "c4ac6a2b065d": {
-    "score": 42,
+    "score": 28,
     "category": "business",
     "filler": false,
-    "reason": "Stock-picking chatter on a Tesla/SpaceX merger; light on depth and not much of the markets analysis you want.",
-    "scored_at": "2026-12-02T06:33:12.621763+00:00"
+    "reason": "Stock-picking chatter on Tesla and SpaceX with no standout expert.",
+    "scored_at": "2026-12-09T11:59:14.229190+00:00"
   },
   "c0f9208bf0a3": {
-    "score": 66,
+    "score": 60,
     "category": "healthcare",
     "filler": false,
-    "reason": "Short WSJ look at GLP-1s for kids, covering pharma market expansion and risks; relevant to health strategy.",
-    "scored_at": "2026-12-02T06:33:12.621763+00:00"
+    "reason": "Short, well-reported look at GLP-1s for kids and the drugmakers' market challenges.",
+    "scored_at": "2026-12-09T11:59:14.229190+00:00"
   },
   "abd7bfa2d9b9": {
-    "score": 50,
+    "score": 38,
     "category": "comedy",
     "filler": false,
-    "reason": "Raunchy comedy hangout with Bobby Lee; you passed on a Bobby Lee episode last time.",
-    "scored_at": "2026-12-02T06:33:12.621763+00:00"
+    "reason": "Bobby Lee chaos episode; you passed on Bobby Lee recently and this isn't ideas-driven comedy.",
+    "scored_at": "2026-12-09T11:59:14.229190+00:00"
   },
   "36cc5bc7e3f6": {
     "score": 8,
@@ -5782,32 +5782,32 @@
     "scored_at": "2026-12-02T06:33:12.621763+00:00"
   },
   "70827e563ee3": {
-    "score": 72,
+    "score": 68,
     "category": "healthcare",
     "filler": false,
-    "reason": "STAT's quick take on the FDA leadership vacuum and China's biggest drugmakers; directly relevant to health strategy.",
-    "scored_at": "2026-12-02T06:33:12.621763+00:00"
+    "reason": "STAT covers the FDA leadership search and China's top drugmakers in a short episode.",
+    "scored_at": "2026-12-09T11:59:14.229190+00:00"
   },
   "13020dd8177e": {
-    "score": 60,
+    "score": 58,
     "category": "healthcare",
     "filler": false,
-    "reason": "Short STAT discussion of heart drug setbacks; useful biotech context but less policy-focused.",
-    "scored_at": "2026-12-02T06:33:12.621763+00:00"
+    "reason": "Short look at heart drug failures and what they mean for cardiovascular research.",
+    "scored_at": "2026-12-09T11:59:14.229190+00:00"
   },
   "8460d2c087a0": {
-    "score": 70,
+    "score": 64,
     "category": "healthcare",
     "filler": false,
-    "reason": "STAT on how Democrats' midterm win affects drug pricing and the FDA; relevant to health policy.",
-    "scored_at": "2026-12-02T06:33:12.621763+00:00"
+    "reason": "Covers how the midterms affect drug pricing and the FDA's fate.",
+    "scored_at": "2026-12-09T11:59:14.229190+00:00"
   },
   "387b8d95185e": {
-    "score": 55,
+    "score": 50,
     "category": "healthcare",
     "filler": false,
-    "reason": "Brief STAT debrief on Merck and Moderna's mRNA cancer vaccine data; more biotech than health system strategy.",
-    "scored_at": "2026-12-02T06:33:12.621763+00:00"
+    "reason": "Short oncology update on the Merck and Moderna mRNA vaccine; older and more biotech-heavy.",
+    "scored_at": "2026-12-09T11:59:14.229190+00:00"
   },
   "33a9324b92f2": {
     "score": 38,
@@ -6984,5 +6984,110 @@
     "filler": false,
     "reason": "Matt Levine and Mary Childs on gambling, prime brokerage, and market quirks; entertaining, but not core to your interests.",
     "scored_at": "2026-12-09T06:00:26.302242+00:00"
+  },
+  "e1b6e16e426d": {
+    "score": 96,
+    "category": "ai",
+    "filler": false,
+    "reason": "Tyler Cowen interviewing Kevin Roose on AI labs, doomers and work hits your top theme and favorite show.",
+    "scored_at": "2026-12-09T11:59:14.229190+00:00"
+  },
+  "f8124ffb3400": {
+    "score": 45,
+    "category": "news",
+    "filler": false,
+    "reason": "Short daily roundup; the Nvidia smuggling item is relevant, but it's mostly headline coverage.",
+    "scored_at": "2026-12-09T11:59:14.229190+00:00"
+  },
+  "881f4d2ce880": {
+    "score": 62,
+    "category": "news",
+    "filler": false,
+    "reason": "Ezra Klein interviewing Obama is notable, but US party politics is only loosely in your lane.",
+    "scored_at": "2026-12-09T11:59:14.229190+00:00"
+  },
+  "88995ad25ef2": {
+    "score": 66,
+    "category": "business",
+    "filler": false,
+    "reason": "Gil Luria on Nvidia and AI earnings sustainability, plus Alex Stamos on cyber risk; solid but you wanted less Prof G.",
+    "scored_at": "2026-12-09T11:59:14.229190+00:00"
+  },
+  "1b25b7eaf48b": {
+    "score": 58,
+    "category": "business",
+    "filler": false,
+    "reason": "Short, clear explainer on the 10-year Treasury rate; useful for how the economy works.",
+    "scored_at": "2026-12-09T11:59:14.229190+00:00"
+  },
+  "2a7938791689": {
+    "score": 66,
+    "category": "healthcare",
+    "filler": false,
+    "reason": "Christina Farr and Halle Tecco give a digital health insider take on the Theranos saga.",
+    "scored_at": "2026-12-09T11:59:14.229190+00:00"
+  },
+  "23e297b7424f": {
+    "score": 48,
+    "category": "news",
+    "filler": false,
+    "reason": "A far-right party leading a German state is a notable event, but European politics isn't a core interest.",
+    "scored_at": "2026-12-09T11:59:14.229190+00:00"
+  },
+  "2952a1901283": {
+    "score": 30,
+    "category": "business",
+    "filler": false,
+    "reason": "Media and gaming business angle with Julia Alexander; off your main topics.",
+    "scored_at": "2026-12-09T11:59:14.229190+00:00"
+  },
+  "a9c31048b34b": {
+    "score": 82,
+    "category": "ai",
+    "filler": false,
+    "reason": "Odd Lots dissects the Jensen Huang hearings and what scrutiny means for the AI industry.",
+    "scored_at": "2026-12-09T11:59:14.229190+00:00"
+  },
+  "86c28be0e6fa": {
+    "score": 22,
+    "category": "sports",
+    "filler": false,
+    "reason": "Boxing rivalry face-off; not the business or corruption angle of sports you want.",
+    "scored_at": "2026-12-09T11:59:14.229190+00:00"
+  },
+  "471a97bb99d9": {
+    "score": 35,
+    "category": "cooking",
+    "filler": false,
+    "reason": "Chocolate Q&A is pleasant cooking content, but low priority.",
+    "scored_at": "2026-12-09T11:59:14.229190+00:00"
+  },
+  "0ceafdfa92a3": {
+    "score": 88,
+    "category": "ai",
+    "filler": false,
+    "reason": "Bill Gates on AI risks, labor turmoil and abundance, interviewed by Zanny Minton Beddoes.",
+    "scored_at": "2026-12-09T11:59:14.229190+00:00"
+  },
+  "57242c8724f3": {
+    "score": 82,
+    "category": "ai",
+    "filler": false,
+    "reason": "OpenAI's physician network lead explains how ChatGPT is tested for clinical use, including the Epic connection.",
+    "scored_at": "2026-12-09T11:59:14.229190+00:00"
+  },
+  "361faf5f7816": {
+    "score": 50,
+    "category": "comedy",
+    "filler": false,
+    "reason": "Sam Tallent's show is from the Stavvy circle, but it's a looser hangout.",
+    "scored_at": "2026-12-09T11:59:14.229190+00:00"
+  },
+  "d431d03b341b": {
+    "score": 48,
+    "category": "comedy",
+    "filler": false,
+    "reason": "Another Sam Tallent hangout; fun but not top-tier for you.",
+    "scored_at": "2026-12-09T11:59:14.229190+00:00"
   }
 }
