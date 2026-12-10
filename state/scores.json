@@ -4130,18 +4130,18 @@
     "scored_at": "2026-11-22T05:22:30.870000+00:00"
   },
   "d364e4c00d7b": {
-    "score": 80,
+    "score": 78,
     "category": "big_ideas",
     "filler": false,
-    "reason": "Alain de Botton, a guest you starred on Blocks, in a long Rick Rubin conversation on meaning and love.",
-    "scored_at": "2026-12-01T06:43:16.856747+00:00"
+    "reason": "Alain de Botton on love, meaning and philosophy. You starred his Blocks conversation with Neal Brennan.",
+    "scored_at": "2026-12-10T06:11:06.517079+00:00"
   },
   "91721e4f5cac": {
-    "score": 42,
+    "score": 55,
     "category": "comedy",
     "filler": false,
-    "reason": "Foley appears, but at 218 minutes it blows past your two-hour cap.",
-    "scored_at": "2026-11-22T05:22:30.870000+00:00"
+    "reason": "H. Foley with Matt McCusker and Rick Glassman is a good comedy fit, but it runs over three and a half hours.",
+    "scored_at": "2026-12-10T06:11:06.517079+00:00"
   },
   "582347526816": {
     "score": 77,
@@ -4186,18 +4186,18 @@
     "scored_at": "2026-11-22T05:22:30.870000+00:00"
   },
   "f69d585061e4": {
-    "score": 82,
+    "score": 77,
     "category": "ai",
     "filler": false,
-    "reason": "Ethan Mollick on AI and work and his new book; a strong fit with your top AI theme.",
-    "scored_at": "2026-12-01T06:43:16.856747+00:00"
+    "reason": "Ethan Mollick on AI and work and his new book, a practical angle on your strongest theme.",
+    "scored_at": "2026-12-10T06:11:06.517079+00:00"
   },
   "f7379c47a390": {
-    "score": 78,
+    "score": 70,
     "category": "ai",
     "filler": false,
-    "reason": "Mollick on AI gatekeeping and what leaders should do; practical AI-and-work strategy from a leading expert.",
-    "scored_at": "2026-12-01T06:43:16.856747+00:00"
+    "reason": "Mollick again on AI gatekeepers and what leaders should do. It overlaps with his other interview but is still useful.",
+    "scored_at": "2026-12-10T06:11:06.517079+00:00"
   },
   "c64e83bcf271": {
     "score": 50,
@@ -5565,11 +5565,11 @@
     "scored_at": "2026-12-08T05:28:48.159149+00:00"
   },
   "25f6e7a9fb06": {
-    "score": 85,
+    "score": 76,
     "category": "ai",
     "filler": false,
-    "reason": "Nate Soares on AI extinction risk; strong fit with your AI-risk interest and Diary of a CEO favorites.",
-    "scored_at": "2026-11-30T11:29:10.817696+00:00"
+    "reason": "Nate Soares makes the case for AI extinction risk. It runs a bit over two hours, but the topic is a core one.",
+    "scored_at": "2026-12-10T06:11:06.517079+00:00"
   },
   "4692d87c39e1": {
     "score": 82,
@@ -5817,46 +5817,46 @@
     "scored_at": "2026-12-02T06:33:12.621763+00:00"
   },
   "a74bca318ac7": {
-    "score": 52,
+    "score": 38,
     "category": "news",
     "filler": false,
-    "reason": "Daily headline roundup, though the Jensen Huang testimony is a big AI story; thin on depth.",
-    "scored_at": "2026-12-02T12:35:10.860144+00:00"
+    "reason": "A daily headline roundup. The Jensen Huang hearing is relevant, but you'd get more depth elsewhere.",
+    "scored_at": "2026-12-10T06:11:06.517079+00:00"
   },
   "840aeb84bc01": {
-    "score": 82,
+    "score": 74,
     "category": "ai",
     "filler": false,
-    "reason": "Chris McGuire breaks down the Jensen Huang hearings, which fits your AI, China and chips interest.",
-    "scored_at": "2026-12-02T12:35:10.860144+00:00"
+    "reason": "Chris McGuire on the Jensen Huang hearings and AI chip policy, following your interest in the Jensen story.",
+    "scored_at": "2026-12-10T06:11:06.517079+00:00"
   },
   "6916c8bd12d7": {
-    "score": 55,
+    "score": 50,
     "category": "business",
     "filler": false,
-    "reason": "Short, well-told story on Buffett's famous index fund bet, though it sits at the edge of your topics.",
-    "scored_at": "2026-12-02T12:35:10.860144+00:00"
+    "reason": "A short, well-told look at Buffett's famous index fund bet. Light but enjoyable.",
+    "scored_at": "2026-12-10T06:11:06.517079+00:00"
   },
   "17033e2a3bb4": {
-    "score": 38,
+    "score": 45,
     "category": "big_ideas",
     "filler": false,
-    "reason": "Brian Greene is a great guest, but physics is outside your interests and it runs two hours.",
-    "scored_at": "2026-12-02T12:35:10.860144+00:00"
+    "reason": "Brian Greene is a deep expert, but this is physics and runs two hours.",
+    "scored_at": "2026-12-10T06:11:06.517079+00:00"
   },
   "32bd35250330": {
-    "score": 60,
+    "score": 45,
     "category": "news",
     "filler": false,
-    "reason": "Economist take on Buffett's death plus Kim Jong Un in China; solid but broad.",
-    "scored_at": "2026-12-02T12:35:10.860144+00:00"
+    "reason": "A Buffett obituary with some China and North Korea news. It's decent, but the headlines are thin.",
+    "scored_at": "2026-12-10T06:11:06.517079+00:00"
   },
   "821ab8344dd9": {
-    "score": 72,
+    "score": 68,
     "category": "business",
     "filler": false,
-    "reason": "Nick Bloom, a Stanford economist, on AI, remote work and entry-level jobs; short and on your AI-and-work theme.",
-    "scored_at": "2026-12-02T12:35:10.860144+00:00"
+    "reason": "Galloway and Stanford's Nick Bloom on whether AI or remote work is hurting entry-level jobs.",
+    "scored_at": "2026-12-10T06:11:06.517079+00:00"
   },
   "eb24a533b930": {
     "score": 58,
@@ -7089,5 +7089,110 @@
     "filler": false,
     "reason": "Another Sam Tallent hangout; fun but not top-tier for you.",
     "scored_at": "2026-12-09T11:59:14.229190+00:00"
+  },
+  "536e2e50f62f": {
+    "score": 62,
+    "category": "history",
+    "filler": false,
+    "reason": "Part 2 of a strong Watergate narrative from two great storytellers, a good fit for your occasional history slot.",
+    "scored_at": "2026-12-10T06:11:06.517079+00:00"
+  },
+  "45f47612b2d5": {
+    "score": 48,
+    "category": "geopolitics",
+    "filler": false,
+    "reason": "The AI catastrophe segment is relevant, but most of this episode is UK education politics.",
+    "scored_at": "2026-12-10T06:11:06.517079+00:00"
+  },
+  "8a4352c6913f": {
+    "score": 60,
+    "category": "geopolitics",
+    "filler": false,
+    "reason": "Gordon Corera interviews the UK's Chief of Defence Intelligence on war preparedness, a solid great-power angle.",
+    "scored_at": "2026-12-10T06:11:06.517079+00:00"
+  },
+  "f3c369aea1f4": {
+    "score": 38,
+    "category": "business",
+    "filler": false,
+    "reason": "Stock-picking chatter on Lululemon and homebuilders; only the Lilly weight-loss drug segment touches your interests.",
+    "scored_at": "2026-12-10T06:11:06.517079+00:00"
+  },
+  "bdf51eb228c8": {
+    "score": 68,
+    "category": "sports",
+    "filler": false,
+    "reason": "A WSJ investigation into fake college football offers, covering the fraud and business side of sports in 20 minutes.",
+    "scored_at": "2026-12-10T06:11:06.517079+00:00"
+  },
+  "168f46646e3b": {
+    "score": 66,
+    "category": "geopolitics",
+    "filler": false,
+    "reason": "Rory and Alastair on whether Europe can hold off Putin without the US, plus the Middle East.",
+    "scored_at": "2026-12-10T06:11:06.517079+00:00"
+  },
+  "10314d99b0a2": {
+    "score": 84,
+    "category": "systems",
+    "filler": false,
+    "reason": "Patrick McKenzie with Jason Cox on how fire truck rules shaped American cities, the Complex Systems style you asked for.",
+    "scored_at": "2026-12-10T06:11:06.517079+00:00"
+  },
+  "87100afd7a8a": {
+    "score": 66,
+    "category": "ai",
+    "filler": false,
+    "reason": "A panel on Sam Altman's three AI regulation endgames, squarely on AI companies and risk.",
+    "scored_at": "2026-12-10T06:11:06.517079+00:00"
+  },
+  "8d188e69066f": {
+    "score": 80,
+    "category": "comedy",
+    "filler": false,
+    "reason": "An Are You Garbage episode with Brendan Sagalow, a Stavvy's World regular, so a likely laugh.",
+    "scored_at": "2026-12-10T06:11:06.517079+00:00"
+  },
+  "648f64f8cefa": {
+    "score": 57,
+    "category": "business",
+    "filler": false,
+    "reason": "Buffett's ideas in his own words, a good short business-thinking listen.",
+    "scored_at": "2026-12-10T06:11:06.517079+00:00"
+  },
+  "e8693506bd19": {
+    "score": 50,
+    "category": "comedy",
+    "filler": false,
+    "reason": "Loose comedy hangout. It's not one of your core comedians, but it's a fine chore listen.",
+    "scored_at": "2026-12-10T06:11:06.517079+00:00"
+  },
+  "dc0c6a8a42f7": {
+    "score": 33,
+    "category": "sports",
+    "filler": false,
+    "reason": "A boxing rivalry sit-down. Mostly celebrity sports talk, not the business or corruption side.",
+    "scored_at": "2026-12-10T06:11:06.517079+00:00"
+  },
+  "80fc137c90db": {
+    "score": 42,
+    "category": "other",
+    "filler": false,
+    "reason": "Self-help on making your own luck. It's long and only loosely connected to your interests.",
+    "scored_at": "2026-12-10T06:11:06.517079+00:00"
+  },
+  "fa38cca6fef6": {
+    "score": 42,
+    "category": "healthcare",
+    "filler": false,
+    "reason": "Zeke Emanuel on AI in healthcare is only one segment of a long general talk radio show.",
+    "scored_at": "2026-12-10T06:11:06.517079+00:00"
+  },
+  "93e04b0cd3dd": {
+    "score": 50,
+    "category": "healthcare",
+    "filler": false,
+    "reason": "Zeke Emanuel is a sharp voice, but this one is about longevity and diet, not health policy.",
+    "scored_at": "2026-12-10T06:11:06.517079+00:00"
   }
 }
