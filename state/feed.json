@@ -1,29 +1,6 @@
 {
   "items": [
     {
-      "id": "3392446692a8",
-      "show": "Stavvy's World",
-      "title": "Bonus #208 - Kushgiving w/ George Civeris and Liza Treyger [PATREON PREVIEW]",
-      "audio_url": "https://dts.podtrac.com/redirect.mp3/stitcher.simplecastaudio.com/277e9722-3dd2-44dc-b189-37dfd9736e71/episodes/ad27bdd7-1a77-4429-a586-3adfee68b3f7/audio/128/default.mp3?aid=rss_feed&awCollectionId=277e9722-3dd2-44dc-b189-37dfd9736e71&awEpisodeId=ad27bdd7-1a77-4429-a586-3adfee68b3f7&feed=Fa0PP4fl",
-      "audio_type": "audio/mpeg",
-      "published": "2026-11-26T11:00:00+00:00",
-      "minutes": 6,
-      "description": "Patreon preview. Unlock full episode at https://www.patreon.com/stavvysworld After Thanksgiving dinner, comes Kushgiving loud. George Civeris and Liza Treyger join the pod to chop it up with Stav like they're cousins in the basement hanging out after the family dinner, discussing topics like Ben Affleck's extremely divorced tattoos, the weight of immigrant upbringings, getting too old for drugs, and oh, so much poignantly-ass more. George, Liza and Stav help callers including a woman who's wondering if she should adopt her nephew to teach his deadbeat mom a lesson, and a man who's not sure if ",
-      "link": "https://siriusxm.com",
-      "guid": "a6a87b7b-3b44-49ff-af3b-2790ee26651f",
-      "image": "https://image.simplecastcdn.com/images/4c14138e-3e80-4101-a475-f4f13d910023/b9f921c4-057f-41fc-98cb-638e760ad6cf/3000x3000/sxm-cover-stavvys-world-3000x3000-final.jpg?aid=rss_feed",
-      "source": "core",
-      "score": 86,
-      "category": "comedy",
-      "reason": "Core Stavvy's World bonus with George Civeris and Liza Treyger, a short Patreon preview that is auto-sent.",
-      "buzz": null,
-      "buzz_note": null,
-      "explore_term": null,
-      "explore_reason": null,
-      "added_at": "2026-11-26T11:18:57.920890+00:00",
-      "kind": "regular"
-    },
-    {
       "id": "c9fce8e3fb9f",
       "show": "The Journal.",
       "title": "Why Anthropic’s IPO Didn’t Stop the Tech Selloff",
@@ -344,6 +321,29 @@
       "explore_reason": null,
       "added_at": "2026-12-09T06:00:26.302242+00:00",
       "kind": "discovery"
+    },
+    {
+      "id": "cf6911a970bd",
+      "show": "Club Random with Bill Maher",
+      "title": "Sam Harris | Club Random with Bill Maher",
+      "audio_url": "https://pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/433/claritaspod.com/measure/traffic.megaphone.fm/STU9009631027.mp3?updated=1772965041",
+      "audio_type": "audio/mpeg",
+      "published": "2026-03-09T07:00:00+00:00",
+      "minutes": 110,
+      "description": "Bill Maher and Sam Harris go head-to-head on some of the most explosive issues of the moment — and neither pulls punches. Maher defends his dinner with Donald Trump while Harris pushes back hard, sparking a debate that expands into the left’s blind spots, sex differences in sports, media narratives, and the influence of Joe Rogan and podcast culture. Then the conversation turns personal. Harris reflects on nearly losing his home in the Los Angeles fires, while Maher explains why anxiety spirals might actually be a meditation alarm. Along the way they touch on geopolitics, Tucker Carlson, Iran,",
+      "link": "",
+      "guid": "60f244ec-8d56-11f0-88e5-d7067c69175c",
+      "image": "https://megaphone.imgix.net/podcasts/7541140c-272b-11ee-9263-0f01d10dd322/image/e9a2b4505ada7d36325d91b885691512.jpg?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
+      "source": "seed",
+      "score": 91,
+      "category": "big_ideas",
+      "reason": "Sam Harris and Bill Maher go head to head; a Club Random episode you starred.",
+      "buzz": null,
+      "buzz_note": null,
+      "explore_term": null,
+      "explore_reason": null,
+      "added_at": "2026-12-10T11:59:48.972148+00:00",
+      "kind": "discovery"
     }
   ],
   "history": [
@@ -545,7 +545,7 @@
       "minutes": 6,
       "kind": "regular",
       "added_at": "2026-11-26T11:18:57.920890+00:00",
-      "removed_at": null,
+      "removed_at": "2026-12-10T11:59:48.972148+00:00",
       "explore_term": null,
       "rule_key": "Stavvy's World|3392446692a8"
     },
@@ -730,6 +730,19 @@
       "minutes": 82,
       "kind": "discovery",
       "added_at": "2026-12-09T06:00:26.302242+00:00",
+      "removed_at": null,
+      "explore_term": null
+    },
+    {
+      "id": "cf6911a970bd",
+      "show": "Club Random with Bill Maher",
+      "title": "Sam Harris | Club Random with Bill Maher",
+      "source": "seed",
+      "category": "big_ideas",
+      "score": 91,
+      "minutes": 110,
+      "kind": "discovery",
+      "added_at": "2026-12-10T11:59:48.972148+00:00",
       "removed_at": null,
       "explore_term": null
     }
