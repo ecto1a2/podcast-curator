@@ -142,7 +142,7 @@
         "tier": 2,
         "reason": "Listener requested: finance, fraud, infrastructure experts, Tyler Cowen style",
         "added": "2026-12-09T06:00:26.302242+00:00",
-        "hits": 0,
+        "hits": 1,
         "kept": false
       },
       {
@@ -391,6 +391,11 @@
       "url": "https://feeds.megaphone.fm/RINTP3108857801",
       "checked": "2026-12-04T05:35:23.606391+00:00",
       "matched": "\"The Cognitive Revolution\""
+    },
+    "Complex Systems with Patrick McKenzie": {
+      "url": "https://feeds.transistor.fm/complex-systems-with-patrick-mckenzie-patio11",
+      "checked": "2026-12-11T06:02:39.574835+00:00",
+      "matched": "Complex Systems with Patrick McKenzie (patio11)"
     }
   },
   "seed_cache": {
@@ -855,13 +860,6 @@
   },
   "health": [
     {
-      "date": "2026-11-26T05:29:50.933212+00:00",
-      "claude_ok": true,
-      "sent": 1,
-      "failed_feeds": [],
-      "problem": null
-    },
-    {
       "date": "2026-11-26T11:18:57.920890+00:00",
       "claude_ok": true,
       "sent": 1,
@@ -1079,6 +1077,13 @@
       "sent": 1,
       "failed_feeds": [],
       "problem": null
+    },
+    {
+      "date": "2026-12-11T06:02:39.574835+00:00",
+      "claude_ok": true,
+      "sent": 1,
+      "failed_feeds": [],
+      "problem": null
     }
   ],
   "feedback": [
@@ -1134,18 +1139,14 @@
     ]
   },
   "last_run": {
-    "at": "2026-12-10T11:59:48.972148+00:00",
+    "at": "2026-12-11T06:02:39.574835+00:00",
     "dry_run": false,
-    "candidates": 399,
-    "scored": 129,
+    "candidates": 449,
+    "scored": 92,
     "changes": [
-      "sent (best available, score 91): Club Random with Bill Maher / Sam Harris | Club Random with Bill Maher"
+      "sent (exploring Complex Systems with Patrick McKenzie, score 80): Complex Systems with Patrick McKenzie (patio11) / Why SoftBank paid me 17 yen to skip the air conditioning"
     ],
-    "errors": [
-      "buzz scan skipped: no JSON found in model reply",
-      "starred episode not found yet: The Ezra Klein Show / Michael Pollan's Journey to the Borderlands of Consciousness",
-      "starred episode not found yet: The Ezra Klein Show / Something That Traditional Economics"
-    ]
+    "errors": []
   },
   "checkin_meta": {
     "2": {

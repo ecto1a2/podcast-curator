@@ -1,29 +1,6 @@
 {
   "items": [
     {
-      "id": "c9fce8e3fb9f",
-      "show": "The Journal.",
-      "title": "Why Anthropic’s IPO Didn’t Stop the Tech Selloff",
-      "audio_url": "https://pdst.fm/e/traffic.megaphone.fm/WSJ5057656439.mp3",
-      "audio_type": "audio/mpeg",
-      "published": "2026-11-20T21:47:00+00:00",
-      "minutes": 21,
-      "description": "Anthropic made its much-anticipated debut on the stock market yesterday. The company’s initial public offering was the largest ever, making the company one of the world’s most valuable. But as WSJ’s Peter Rudegeair explains, investors are worried about pressures on other stocks in the AI and tech sectors, leading to a huge sell off that’s raining on the Anthropic parade. Ryan Knutson hosts. Further Listening: - The Biggest Loser of the Midterms? Data Centers - Is AI Running Out of Money to Borrow? Sign up for WSJ’s free What’s News newsletter. Learn more about your ad choices. Visit megaphone.",
-      "link": "",
-      "guid": "3a87686a-e52e-11f1-b54f-3b9fc17986dc",
-      "image": "https://megaphone-images.spotifycdn.com/podcasts/b84f9932-8174-11e9-bbd8-7f261513f0c9/image/d84a4f4d55158df9d14f6f2d4b219a28.jpg?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
-      "source": "subscribed",
-      "score": 93,
-      "category": "ai",
-      "reason": "Anthropic's record IPO and the AI selloff, covered by The Journal, which you've starred on Anthropic before.",
-      "buzz": null,
-      "buzz_note": null,
-      "explore_term": null,
-      "explore_reason": null,
-      "added_at": "2026-11-27T05:31:27.633507+00:00",
-      "kind": "discovery"
-    },
-    {
       "id": "82a82b01d7fc",
       "show": "Whiskey Ginger with Andrew Santino",
       "title": "Kevin Ryan & H. Foley Are American Garbage | Whiskey Ginger",
@@ -344,6 +321,29 @@
       "explore_reason": null,
       "added_at": "2026-12-10T11:59:48.972148+00:00",
       "kind": "discovery"
+    },
+    {
+      "id": "c8516149ff7d",
+      "show": "Complex Systems with Patrick McKenzie (patio11)",
+      "title": "Why SoftBank paid me 17 yen to skip the air conditioning",
+      "audio_url": "https://pscrb.fm/rss/p/prfx.byspotify.com/e/media.transistor.fm/68bae943/8a4ccfeb.mp3",
+      "audio_type": "audio/mpeg",
+      "published": "2026-10-29T00:00:00-07:00",
+      "minutes": 27,
+      "description": "Patrick McKenzie (patio11) reads his 2022 Bits about Money essay “Markets in power,” prompted by a SoftBank push notification asking him to cut his air conditioner use between 5 and 8 PM, and updated for the era of AI data centers. He walks through why electricity has to be consumed almost the moment it is generated, how base load, intermediate, and peaker plants divide up a day’s demand, and how virtual power plants turn software and contracts into the economic equivalent of a peaker plant. The new commentary covers CoreWeave’s start as a GPU host for Ethereum miners, why ERCOT paid a Bitcoin",
+      "link": "https://www.complexsystemspodcast.com/why-softbank-paid-me-17-yen-to-skip-the-air-conditioning/",
+      "guid": "f411a976-53b0-4994-a677-9b00cb15b3db",
+      "image": "https://img.transistorcdn.com/vZaqNgECXL6BcKx4AlPfsQjVo6rBusEjqScKbj6r3Y0/rs:fill:0:0:1/w:1400/h:1400/q:60/mb:500000/aHR0cHM6Ly9pbWct/dXBsb2FkLXByb2R1/Y3Rpb24udHJhbnNp/c3Rvci5mbS83OWRk/NmE4YmExOTA1Njhl/M2E4NTk1MGE4YmMx/ZmQxMS5wbmc.jpg",
+      "source": "explore",
+      "score": 80,
+      "category": "systems",
+      "reason": "Patrick McKenzie explains how power markets and virtual power plants work, with an AI data center angle. It's the infrastructure topic you asked for, in a short 27 minutes.",
+      "buzz": null,
+      "buzz_note": null,
+      "explore_term": "Complex Systems with Patrick McKenzie",
+      "explore_reason": "Listener requested: finance, fraud, infrastructure experts, Tyler Cowen style",
+      "added_at": "2026-12-11T06:02:39.574835+00:00",
+      "kind": "discovery"
     }
   ],
   "history": [
@@ -559,7 +559,7 @@
       "minutes": 21,
       "kind": "discovery",
       "added_at": "2026-11-27T05:31:27.633507+00:00",
-      "removed_at": null,
+      "removed_at": "2026-12-11T06:02:39.574835+00:00",
       "explore_term": null
     },
     {
@@ -745,6 +745,19 @@
       "added_at": "2026-12-10T11:59:48.972148+00:00",
       "removed_at": null,
       "explore_term": null
+    },
+    {
+      "id": "c8516149ff7d",
+      "show": "Complex Systems with Patrick McKenzie (patio11)",
+      "title": "Why SoftBank paid me 17 yen to skip the air conditioning",
+      "source": "explore",
+      "category": "systems",
+      "score": 80,
+      "minutes": 27,
+      "kind": "discovery",
+      "added_at": "2026-12-11T06:02:39.574835+00:00",
+      "removed_at": null,
+      "explore_term": "Complex Systems with Patrick McKenzie"
     }
   ]
 }

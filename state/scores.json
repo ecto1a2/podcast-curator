@@ -1050,11 +1050,11 @@
     "scored_at": "2026-12-10T11:59:48.972148+00:00"
   },
   "ae1a373720f0": {
-    "score": 66,
+    "score": 62,
     "category": "big_ideas",
     "filler": false,
-    "reason": "Robert Greene on near-death and meaning, a thoughtful conversation on death and purpose.",
-    "scored_at": "2026-12-03T06:52:33.357182+00:00"
+    "reason": "Robert Greene on a near-death stroke and finding meaning fits your death and meaning interests.",
+    "scored_at": "2026-12-11T06:02:39.574835+00:00"
   },
   "e66b851260be": {
     "score": 62,
@@ -1183,11 +1183,11 @@
     "scored_at": "2026-12-10T11:59:48.972148+00:00"
   },
   "4b34a9a7c7dc": {
-    "score": 72,
-    "category": "business",
+    "score": 73,
+    "category": "systems",
     "filler": false,
-    "reason": "Jon McNeill on how Musk solves problems, a first-principles operator story in Knowledge Project style.",
-    "scored_at": "2026-12-03T12:41:08.728157+00:00"
+    "reason": "Prof. John Morley's 'partner run' theory explains how a big law firm collapsed, a good Odd Lots systems story.",
+    "scored_at": "2026-12-11T06:02:39.574835+00:00"
   },
   "ec7467e583ec": {
     "score": 40,
@@ -1799,74 +1799,74 @@
     "scored_at": "2026-11-19T10:25:12.507568+00:00"
   },
   "0801352e7a99": {
-    "score": 50,
+    "score": 40,
     "category": "news",
     "filler": false,
-    "reason": "Robert Reich on Democratic strategy is mostly domestic politics, and it's Prof G again.",
-    "scored_at": "2026-12-03T12:41:08.728157+00:00"
+    "reason": "Robert Reich on Democratic strategy is mostly domestic politics, which is only a loose fit for your interests.",
+    "scored_at": "2026-12-11T06:02:39.574835+00:00"
   },
   "7aac002d5264": {
-    "score": 88,
+    "score": 86,
     "category": "ai",
     "filler": false,
-    "reason": "Odd Lots on the Anthropic IPO, Nvidia and AI buildout financing, with sharp specialist analysis.",
-    "scored_at": "2026-12-03T12:41:08.728157+00:00"
+    "reason": "Odd Lots, which you asked for, digs into AI financing, the Anthropic IPO and Nvidia's shaky moment.",
+    "scored_at": "2026-12-11T06:02:39.574835+00:00"
   },
   "ebcc2a53f4cf": {
     "score": 78,
     "category": "healthcare",
     "filler": false,
-    "reason": "Martin Gaynor on the Sutter Health lawsuits and hospital consolidation, directly relevant to health system strategy.",
-    "scored_at": "2026-12-03T12:41:08.728157+00:00"
+    "reason": "Martin Gaynor and other experts assess whether the Sutter Health suits curbed hospital consolidation pricing, directly relevant to health system strategy.",
+    "scored_at": "2026-12-11T06:02:39.574835+00:00"
   },
   "692f7d931154": {
-    "score": 45,
+    "score": 33,
     "category": "news",
     "filler": false,
-    "reason": "Bernie Sanders on American democracy; a big guest but domestic politics isn't your focus.",
-    "scored_at": "2026-12-04T05:35:23.606391+00:00"
+    "reason": "Bernie Sanders on US domestic politics is outside your core topics, and it runs 90 minutes.",
+    "scored_at": "2026-12-11T06:02:39.574835+00:00"
   },
   "cbd3c482e68b": {
-    "score": 66,
+    "score": 68,
     "category": "geopolitics",
     "filler": false,
-    "reason": "Xi, Putin and Trump meeting at APEC, a short and relevant take on great-power strategy.",
-    "scored_at": "2026-12-03T12:41:08.728157+00:00"
+    "reason": "A short Economist take on Xi, Putin and Trump meeting in Shenzhen, good for great-power strategy.",
+    "scored_at": "2026-12-11T06:02:39.574835+00:00"
   },
   "b764874dbe43": {
-    "score": 68,
+    "score": 71,
     "category": "ai",
     "filler": false,
-    "reason": "Nvidia after Huang, covering export controls and the AI aftershocks, in a short format.",
-    "scored_at": "2026-12-03T12:41:08.728157+00:00"
+    "reason": "Short and sharp on Nvidia after Huang, with export controls and the wider AI industry implications.",
+    "scored_at": "2026-12-11T06:02:39.574835+00:00"
   },
   "b4294600e18a": {
     "score": 55,
     "category": "geopolitics",
     "filler": false,
-    "reason": "Economist's short daily on a NATO offer to Ukraine and US politics; decent but a headline roundup.",
-    "scored_at": "2026-12-04T05:35:23.606391+00:00"
+    "reason": "The Economist's 24 minutes on the NATO offer to Ukraine and the push to settle the war.",
+    "scored_at": "2026-12-11T06:02:39.574835+00:00"
   },
   "115e42134200": {
+    "score": 36,
+    "category": "news",
+    "filler": false,
+    "reason": "Spy and honeypot tabloid angle on Jensen Huang, and at 124 minutes it is over your cap.",
+    "scored_at": "2026-12-11T06:02:39.574835+00:00"
+  },
+  "08a0368dd095": {
+    "score": 70,
+    "category": "ai",
+    "filler": false,
+    "reason": "A quick look at how Nvidia survives its CEO transition and what it means for AI chips.",
+    "scored_at": "2026-12-11T06:02:39.574835+00:00"
+  },
+  "e2528787bd64": {
     "score": 50,
     "category": "geopolitics",
     "filler": false,
-    "reason": "Nvidia's Jensen Huang and a Chinese spy angle, but it's a long honeypot story from a spy-tales format.",
-    "scored_at": "2026-12-04T05:35:23.606391+00:00"
-  },
-  "08a0368dd095": {
-    "score": 58,
-    "category": "ai",
-    "filler": false,
-    "reason": "Short take on Nvidia's leadership transition, partly overlapping with other Nvidia episodes.",
-    "scored_at": "2026-12-03T12:41:08.728157+00:00"
-  },
-  "e2528787bd64": {
-    "score": 58,
-    "category": "geopolitics",
-    "filler": false,
-    "reason": "How China's emissions fell, plus Bukele's cross-border gangbusting; a short Economist listen on China.",
-    "scored_at": "2026-12-04T05:35:23.606391+00:00"
+    "reason": "China's falling emissions with a short Economist briefing, only partly on your core topics.",
+    "scored_at": "2026-12-11T06:02:39.574835+00:00"
   },
   "b45d3f11aa0e": {
     "score": 33,
@@ -1879,29 +1879,29 @@
     "score": 40,
     "category": "news",
     "filler": false,
-    "reason": "Republicans reeling after the midterms; a daily roundup that's mostly US politics.",
-    "scored_at": "2026-12-04T05:35:23.606391+00:00"
+    "reason": "Post-midterm Republican soul-searching is a headline roundup, with little beyond US politics.",
+    "scored_at": "2026-12-11T06:02:39.574835+00:00"
   },
   "3766acfd9442": {
-    "score": 78,
+    "score": 76,
     "category": "business",
     "filler": false,
-    "reason": "Former Tesla president Jon McNeill on how Elon Musk solves problems; first-principles operator insight from a Knowledge Project guest.",
-    "scored_at": "2026-12-04T05:35:23.606391+00:00"
+    "reason": "Former Tesla president Jon McNeill on how Musk solves problems and moves fast, a strong operator interview.",
+    "scored_at": "2026-12-11T06:02:39.574835+00:00"
   },
   "1186d3774a5f": {
-    "score": 68,
+    "score": 55,
     "category": "ai",
     "filler": false,
-    "reason": "Jensen Huang's alleged Chinese spy liaison and the effect on the AI boom; a short Economist take.",
-    "scored_at": "2026-12-04T05:35:23.606391+00:00"
+    "reason": "Covers the Huang spy story and Nvidia's board, though it leans gossipy.",
+    "scored_at": "2026-12-11T06:02:39.574835+00:00"
   },
   "119b85427bcc": {
-    "score": 55,
+    "score": 56,
     "category": "geopolitics",
     "filler": false,
-    "reason": "Eisenkot's bid to unseat Netanyahu, plus Russia's air war; short Middle East briefing.",
-    "scored_at": "2026-12-04T05:35:23.606391+00:00"
+    "reason": "Anshel Pfeffer on Eisenkot's chance of becoming Israel's next prime minister, solid Middle East context.",
+    "scored_at": "2026-12-11T06:02:39.574835+00:00"
   },
   "6e7502c80077": {
     "score": 45,
@@ -1918,11 +1918,11 @@
     "scored_at": "2026-12-03T12:41:08.728157+00:00"
   },
   "f76ea9c03bc4": {
-    "score": 80,
+    "score": 66,
     "category": "geopolitics",
     "filler": false,
-    "reason": "Robert Pape is a deep expert on political violence and the Iran war. It fits your Diary of a CEO stars on geopolitics.",
-    "scored_at": "2026-12-03T12:41:08.728157+00:00"
+    "reason": "Robert Pape brings 30 years of political violence research to the Iran escalation, a real expert voice.",
+    "scored_at": "2026-12-11T06:02:39.574835+00:00"
   },
   "a3877caa7a51": {
     "score": 38,
@@ -1932,11 +1932,11 @@
     "scored_at": "2026-12-03T12:41:08.728157+00:00"
   },
   "c0b602365c89": {
-    "score": 55,
+    "score": 62,
     "category": "business",
     "filler": false,
-    "reason": "Deep business dive on K.C. Irving's empire building. Strategy-rich, but it runs over two hours.",
-    "scored_at": "2026-12-03T12:41:08.728157+00:00"
+    "reason": "K.C. Irving's story of competing against bigger rivals is a good business deep dive, though over two hours.",
+    "scored_at": "2026-12-11T06:02:39.574835+00:00"
   },
   "99a75ff73f8f": {
     "score": 42,
@@ -1967,11 +1967,11 @@
     "scored_at": "2026-11-26T11:18:57.920890+00:00"
   },
   "114127a95b5d": {
-    "score": 66,
+    "score": 70,
     "category": "healthcare",
     "filler": false,
-    "reason": "Medicaid work requirements outreach is directly relevant health policy for a health system strategist, with expert guests.",
-    "scored_at": "2026-12-03T12:41:08.728157+00:00"
+    "reason": "A concise look at how states are rolling out Medicaid work requirements, with health policy experts.",
+    "scored_at": "2026-12-11T06:02:39.574835+00:00"
   },
   "ed0f449323a3": {
     "score": 98,
@@ -1981,11 +1981,11 @@
     "scored_at": "2026-11-19T10:25:12.507568+00:00"
   },
   "40bf828fad7c": {
-    "score": 30,
+    "score": 52,
     "category": "comedy",
     "filler": false,
-    "reason": "A raunchy comedy podcast with guests outside your favorite comedians. Not a strong fit.",
-    "scored_at": "2026-12-03T12:41:08.728157+00:00"
+    "reason": "Comedy chaos with Luis J. Gomez and Colum Tyrrell, but none of your core comedians.",
+    "scored_at": "2026-12-11T06:02:39.574835+00:00"
   },
   "c1cdc704dc21": {
     "score": 50,
@@ -2009,18 +2009,18 @@
     "scored_at": "2026-11-19T10:25:12.507568+00:00"
   },
   "40e99de7f51c": {
-    "score": 35,
+    "score": 33,
     "category": "cooking",
     "filler": true,
-    "reason": "A rerun coffee episode with James Hoffmann. It's pleasant but not new content.",
-    "scored_at": "2026-12-03T12:41:08.728157+00:00"
+    "reason": "A rerun of a James Hoffmann coffee episode with no new content.",
+    "scored_at": "2026-12-11T06:02:39.574835+00:00"
   },
   "d361ad0906ea": {
-    "score": 72,
+    "score": 62,
     "category": "business",
     "filler": false,
-    "reason": "Ken Chenault on leading through crisis and defining reality. It's a short, high-quality operator interview.",
-    "scored_at": "2026-12-03T12:41:08.728157+00:00"
+    "reason": "Former Amex CEO Kenneth Chenault on leading through crisis is a solid operator conversation.",
+    "scored_at": "2026-12-11T06:02:39.574835+00:00"
   },
   "8eebdc8fdf57": {
     "score": 88,
@@ -2030,18 +2030,18 @@
     "scored_at": "2026-11-26T11:18:57.920890+00:00"
   },
   "46be77c182de": {
-    "score": 50,
+    "score": 45,
     "category": "big_ideas",
     "filler": false,
-    "reason": "Steven Kotler on flow and peak performance. It's decent, but not core to your interests.",
-    "scored_at": "2026-12-03T12:41:08.728157+00:00"
+    "reason": "Steven Kotler on flow is decent, but self-improvement is only a loose match for you.",
+    "scored_at": "2026-12-11T06:02:39.574835+00:00"
   },
   "c5bb0397f606": {
-    "score": 58,
+    "score": 46,
     "category": "big_ideas",
     "filler": false,
-    "reason": "James Marriott on the decline of reading and post-literate society. It's an interesting big-ideas topic.",
-    "scored_at": "2026-12-03T12:41:08.728157+00:00"
+    "reason": "James Marriott on the decline of reading is an interesting idea, but only a moderate fit.",
+    "scored_at": "2026-12-11T06:02:39.574835+00:00"
   },
   "f89ebccdd893": {
     "score": 38,
@@ -2051,11 +2051,11 @@
     "scored_at": "2026-11-19T10:25:12.507568+00:00"
   },
   "7deeb6fd79d9": {
-    "score": 25,
+    "score": 22,
     "category": "news",
     "filler": false,
-    "reason": "A partisan political podcast on campaign-trail news, not a major event explained.",
-    "scored_at": "2026-12-03T12:41:08.728157+00:00"
+    "reason": "Partisan political banter and a campaign-trail news roundup, not your focus.",
+    "scored_at": "2026-12-11T06:02:39.574835+00:00"
   },
   "e96352daad64": {
     "score": 50,
@@ -3227,11 +3227,11 @@
     "scored_at": "2026-12-06T05:27:38.017221+00:00"
   },
   "cca5e7b96f7f": {
-    "score": 80,
+    "score": 82,
     "category": "ai",
     "filler": false,
-    "reason": "Economist's quick take on Anthropic's record IPO and the OpenAI rivalry; short and on your core AI theme.",
-    "scored_at": "2026-12-04T05:35:23.606391+00:00"
+    "reason": "A tight 23 minutes on Anthropic's record IPO and what it means for OpenAI, close to your Journal favorite.",
+    "scored_at": "2026-12-11T06:02:39.574835+00:00"
   },
   "0298ba99a129": {
     "score": 58,
@@ -4382,11 +4382,11 @@
     "scored_at": "2026-11-23T05:39:21.957298+00:00"
   },
   "2e5052156670": {
-    "score": 58,
+    "score": 56,
     "category": "comedy",
     "filler": false,
-    "reason": "Tim Dillon riffing on Anthropic, Elon and doomsday prep; in Nick Mullen's circle, funny with some AI hook.",
-    "scored_at": "2026-12-02T06:33:12.621763+00:00"
+    "reason": "Tim Dillon riffing on Anthropic and Elon, in the Nick Mullen comedy circle.",
+    "scored_at": "2026-12-11T06:02:39.574835+00:00"
   },
   "3d9633cf25db": {
     "score": 88,
@@ -4480,11 +4480,11 @@
     "scored_at": "2026-12-08T05:28:48.159149+00:00"
   },
   "748017364967": {
-    "score": 58,
+    "score": 45,
     "category": "systems",
     "filler": false,
-    "reason": "Cal Newport and Ben Meer on systems over goals; relevant but more personal productivity than systems thinking.",
-    "scored_at": "2026-12-02T06:33:12.621763+00:00"
+    "reason": "Ben Meer on systems over goals, but it's productivity self-help and not real systems thinking.",
+    "scored_at": "2026-12-11T06:02:39.574835+00:00"
   },
   "22335a0f90d2": {
     "score": 72,
@@ -4987,29 +4987,29 @@
     "score": 40,
     "category": "news",
     "filler": false,
-    "reason": "Spain election and toys, a general news roundup that is a bit dated.",
-    "scored_at": "2026-12-03T12:41:08.728157+00:00"
+    "reason": "Spain's election and a toymaker; a short roundup, not a big event for you.",
+    "scored_at": "2026-12-11T06:02:39.574835+00:00"
   },
   "e6d3418f28ea": {
     "score": 78,
     "category": "business",
     "filler": false,
-    "reason": "Marc Levinson on how UPS created modern logistics, a supply-chain deep dive from an author-expert.",
-    "scored_at": "2026-12-03T12:41:08.728157+00:00"
+    "reason": "Marc Levinson on how UPS built modern logistics is a deep-expert supply chain history on Odd Lots, a show you wanted.",
+    "scored_at": "2026-12-11T06:02:39.574835+00:00"
   },
   "6daed3821f32": {
-    "score": 62,
+    "score": 72,
     "category": "healthcare",
     "filler": false,
-    "reason": "Rural health care crisis and emerging solutions, relevant to health system strategy.",
-    "scored_at": "2026-12-03T12:41:08.728157+00:00"
+    "reason": "Rural health care crisis and solutions, relevant to health system strategy.",
+    "scored_at": "2026-12-11T06:02:39.574835+00:00"
   },
   "a38c686dc068": {
-    "score": 40,
+    "score": 48,
     "category": "other",
     "filler": false,
-    "reason": "Ethical hacker on personal privacy, only tangentially connected to your interests and long.",
-    "scored_at": "2026-12-03T12:41:08.728157+00:00"
+    "reason": "Ethical hacker Ryan Montgomery on privacy echoes your Moxie interest, but it's a long, consumer-security episode.",
+    "scored_at": "2026-12-11T06:02:39.574835+00:00"
   },
   "cbd3c482e68b_dup_guard": {
     "score": 0,
@@ -5068,18 +5068,18 @@
     "scored_at": "2026-12-04T05:35:23.606391+00:00"
   },
   "36b2d423d5e4": {
-    "score": 30,
+    "score": 25,
     "category": "cooking",
-    "filler": false,
-    "reason": "Turkey Confidential with Kenji López-Alt is fun, but it's a stale Thanksgiving special at nearly two hours.",
-    "scored_at": "2026-12-04T05:35:23.606391+00:00"
+    "filler": true,
+    "reason": "A Thanksgiving holiday special that's now stale, and long.",
+    "scored_at": "2026-12-11T06:02:39.574835+00:00"
   },
   "ae84201006a5": {
-    "score": 42,
+    "score": 50,
     "category": "comedy",
     "filler": false,
-    "reason": "Pete Holmes with Neal Brennan is solid, but you passed on the last I Wish I Knew episode.",
-    "scored_at": "2026-12-04T05:35:23.606391+00:00"
+    "reason": "Pete Holmes with Neal Brennan is in your comedy lane, but you passed on the last I Wish I Knew.",
+    "scored_at": "2026-12-11T06:02:39.574835+00:00"
   },
   "51ececa706c2": {
     "score": 82,
@@ -5743,15 +5743,15 @@
     "score": 8,
     "category": "other",
     "filler": false,
-    "reason": "Spiritual self-help about energy and alignment; off your topics.",
-    "scored_at": "2026-12-02T06:33:12.621763+00:00"
+    "reason": "Wellness and spirituality talk about nervous-system alignment, which is outside your topics.",
+    "scored_at": "2026-12-11T06:02:39.574835+00:00"
   },
   "17872af20949": {
-    "score": 22,
+    "score": 14,
     "category": "other",
     "filler": false,
-    "reason": "Generic self-improvement advice with little depth or expert guests.",
-    "scored_at": "2026-12-02T06:33:12.621763+00:00"
+    "reason": "Generic self-improvement advice with no tie to your interests.",
+    "scored_at": "2026-12-11T06:02:39.574835+00:00"
   },
   "a432da5d39c0": {
     "score": 50,
@@ -5761,18 +5761,18 @@
     "scored_at": "2026-12-02T06:33:12.621763+00:00"
   },
   "db3bb1b6bc1c": {
-    "score": 82,
+    "score": 86,
     "category": "ai",
     "filler": false,
-    "reason": "Cal Newport on the overlooked concern behind Anthropic's IPO; AI companies and work, in your lead theme.",
-    "scored_at": "2026-12-02T06:33:12.621763+00:00"
+    "reason": "Cal Newport, whose AI conversation you starred, on the overlooked lesson in Anthropic's IPO.",
+    "scored_at": "2026-12-11T06:02:39.574835+00:00"
   },
   "770a0c6f3e6a": {
-    "score": 15,
+    "score": 10,
     "category": "other",
     "filler": false,
-    "reason": "Generic habit-building tips; weak fit.",
-    "scored_at": "2026-12-02T06:33:12.621763+00:00"
+    "reason": "Habit-building self-help, off your topics.",
+    "scored_at": "2026-12-11T06:02:39.574835+00:00"
   },
   "f0e64937e214": {
     "score": 40,
@@ -5957,11 +5957,11 @@
     "scored_at": "2026-12-10T11:59:48.972148+00:00"
   },
   "e768127ad750": {
-    "score": 30,
+    "score": 35,
     "category": "news",
     "filler": false,
-    "reason": "A daily headline roundup, and nothing here is a major event explained in depth.",
-    "scored_at": "2026-12-03T12:41:08.728157+00:00"
+    "reason": "A daily headline roundup with a Jensen Huang hearing item; thin for you.",
+    "scored_at": "2026-12-11T06:02:39.574835+00:00"
   },
   "6eedcb44a09d": {
     "score": 88,
@@ -5971,18 +5971,18 @@
     "scored_at": "2026-12-03T12:41:08.728157+00:00"
   },
   "5a57ccaaf029": {
-    "score": 66,
+    "score": 80,
     "category": "sports",
     "filler": false,
-    "reason": "Pablo Torre on the business side of sports: MLB salary-cap stakes, private equity, billionaire owners.",
-    "scored_at": "2026-12-03T12:41:08.728157+00:00"
+    "reason": "Pablo Torre on private equity and the business of baseball is exactly the sports angle you like.",
+    "scored_at": "2026-12-11T06:02:39.574835+00:00"
   },
   "7acbb940c8a4": {
     "score": 58,
     "category": "business",
     "filler": false,
-    "reason": "Robert Armstrong of the FT on Buffett's legacy plus Jensen Huang hearings, though you said less Prof G.",
-    "scored_at": "2026-12-03T12:41:08.728157+00:00"
+    "reason": "Robert Armstrong on Buffett is solid, but you've said you get enough markets.",
+    "scored_at": "2026-12-11T06:02:39.574835+00:00"
   },
   "b7b2f7013367": {
     "score": 93,
@@ -5999,25 +5999,25 @@
     "scored_at": "2026-12-03T12:41:08.728157+00:00"
   },
   "f775c91dfd1e": {
-    "score": 58,
-    "category": "business",
+    "score": 70,
+    "category": "ai",
     "filler": false,
-    "reason": "HCLTech's CEO on halving headcount while doubling revenue with AI, a useful AI-and-work angle.",
-    "scored_at": "2026-12-03T12:41:08.728157+00:00"
+    "reason": "HCLTech's CEO on doubling revenue with half the people is a concrete AI-and-work story, and it's short.",
+    "scored_at": "2026-12-11T06:02:39.574835+00:00"
   },
   "610fa64ac9ef": {
-    "score": 55,
+    "score": 58,
     "category": "geopolitics",
     "filler": false,
-    "reason": "Short Economist episode on Kazakhstan's AI push, with a geopolitical angle.",
-    "scored_at": "2026-12-03T12:41:08.728157+00:00"
+    "reason": "Kazakhstan's AI push is a quick, well-made Economist piece with some geopolitical interest.",
+    "scored_at": "2026-12-11T06:02:39.574835+00:00"
   },
   "607d6a3399b6": {
-    "score": 60,
-    "category": "geopolitics",
+    "score": 55,
+    "category": "news",
     "filler": false,
-    "reason": "Anne Applebaum is a strong guest, though the midterms politics only loosely fits your interests.",
-    "scored_at": "2026-12-03T12:41:08.728157+00:00"
+    "reason": "Anne Applebaum is a strong guest, but this is midterms politics, only loosely tied to your topics.",
+    "scored_at": "2026-12-11T06:02:39.574835+00:00"
   },
   "b93ed4dbf7ab": {
     "score": 94,
@@ -6027,11 +6027,11 @@
     "scored_at": "2026-12-03T12:41:08.728157+00:00"
   },
   "05dba1e2abe9": {
-    "score": 38,
+    "score": 28,
     "category": "cooking",
     "filler": true,
-    "reason": "Stanley Tucci archive rerun, more celebrity food chat than cooking.",
-    "scored_at": "2026-12-03T12:41:08.728157+00:00"
+    "reason": "A rerun from the archives with Stanley Tucci; celebrity-leaning food chat.",
+    "scored_at": "2026-12-11T06:02:39.574835+00:00"
   },
   "4b34a9a7c7dd": {
     "score": 0,
@@ -6049,38 +6049,38 @@
   },
   "771a8bb5d7ac": {
     "score": 18,
-    "category": "news",
+    "category": "other",
     "filler": false,
-    "reason": "UK education policy short; off your topics and too thin to justify a slot.",
-    "scored_at": "2026-12-04T05:35:23.606391+00:00"
+    "reason": "UK education policy segment; off-topic for you.",
+    "scored_at": "2026-12-11T06:02:39.574835+00:00"
   },
   "cfaca4b0776d": {
-    "score": 50,
+    "score": 38,
     "category": "big_ideas",
     "filler": false,
-    "reason": "Sidney Nagel is a deep expert, but soft matter physics sits outside your core interests.",
-    "scored_at": "2026-12-04T05:35:23.606391+00:00"
+    "reason": "Sidney Nagel is an unusually deep expert, but soft matter physics is outside your interests.",
+    "scored_at": "2026-12-11T06:02:39.574835+00:00"
   },
   "cdb7276f0f50": {
-    "score": 38,
+    "score": 45,
     "category": "business",
     "filler": false,
-    "reason": "Retail stock-picking show; the post-quantum crypto angle is interesting but the episode is shallow for you.",
-    "scored_at": "2026-12-04T05:35:23.606391+00:00"
+    "reason": "Covers the AI-versus-encryption crypto scare, but mostly retail investing talk.",
+    "scored_at": "2026-12-11T06:02:39.574835+00:00"
   },
   "ca6fa42a50c2": {
     "score": 66,
-    "category": "business",
+    "category": "geopolitics",
     "filler": false,
-    "reason": "Army modernization with drones and AI, with the Army CTO; solid Journal reporting, a short listen.",
-    "scored_at": "2026-12-04T05:35:23.606391+00:00"
+    "reason": "The Army's drone and AI modernization push, reported by The Journal in a short episode.",
+    "scored_at": "2026-12-11T06:02:39.574835+00:00"
   },
   "6a804671af54": {
-    "score": 72,
+    "score": 66,
     "category": "healthcare",
     "filler": false,
-    "reason": "KFF panel on GOP health agenda and the ultra-processed food definition; directly relevant to health policy strategy.",
-    "scored_at": "2026-12-04T05:35:23.606391+00:00"
+    "reason": "The GOP health agenda and the ultra-processed food definition, from a show you value.",
+    "scored_at": "2026-12-11T06:02:39.574835+00:00"
   },
   "46b5b992f04e": {
     "score": 30,
@@ -6090,25 +6090,25 @@
     "scored_at": "2026-12-04T05:35:23.606391+00:00"
   },
   "cfc459f61341": {
-    "score": 80,
+    "score": 83,
     "category": "ai",
     "filler": false,
-    "reason": "Zvi Mowshowitz on superintelligence preparedness and AI risk; a deep expert on your strong AI theme.",
-    "scored_at": "2026-12-04T05:35:23.606391+00:00"
+    "reason": "Zvi Mowshowitz gives a sharp, deep take on ASI preparedness and AI risk.",
+    "scored_at": "2026-12-11T06:02:39.574835+00:00"
   },
   "6f11aa779e19": {
-    "score": 74,
+    "score": 72,
     "category": "ai",
     "filler": false,
-    "reason": "Lovable's CTO on $600M ARR and AI-built apps; strong AI business strategy and AI-and-work angle.",
-    "scored_at": "2026-12-04T05:35:23.606391+00:00"
+    "reason": "Lovable's CTO on a $600M ARR AI business and how non-technical people build with it.",
+    "scored_at": "2026-12-11T06:02:39.574835+00:00"
   },
   "c845d7ba1ebe": {
-    "score": 62,
+    "score": 58,
     "category": "ai",
     "filler": false,
-    "reason": "Intelligence explosion and legal frameworks for AI agents with Tom Davidson; on-topic but a long multi-guest format.",
-    "scored_at": "2026-12-04T05:35:23.606391+00:00"
+    "reason": "Covers Christiano's warning and the intelligence explosion with Tom Davidson, but it runs 132 minutes.",
+    "scored_at": "2026-12-11T06:02:39.574835+00:00"
   },
   "103ec9ec5cb9": {
     "score": 42,
@@ -6125,53 +6125,53 @@
     "scored_at": "2026-12-04T05:35:23.606391+00:00"
   },
   "5109420fe3ba": {
-    "score": 66,
-    "category": "ai",
-    "filler": false,
-    "reason": "Nathan Labenz's Bletchley keynote on AI risk, alignment faking and power-seeking models; a concise AI risk overview.",
-    "scored_at": "2026-12-04T05:35:23.606391+00:00"
-  },
-  "c0a4c4077ba7": {
-    "score": 58,
-    "category": "ai",
-    "filler": false,
-    "reason": "Cisco's Vijoy Pandey on multi-agent protocols; relevant to enterprise AI but fairly technical for a non-coder.",
-    "scored_at": "2026-12-04T05:35:23.606391+00:00"
-  },
-  "d67bf16199b0": {
     "score": 68,
     "category": "ai",
     "filler": false,
-    "reason": "Deep AI-researcher interview on interpretability with Goodfire's Curt Tigges; Dwarkesh-style depth, though technical and nearly two hours.",
-    "scored_at": "2026-12-04T05:35:23.606391+00:00"
+    "reason": "Nathan Labenz's keynote on AI optimism and power-seeking risk, at a manageable 45 minutes.",
+    "scored_at": "2026-12-11T06:02:39.574835+00:00"
+  },
+  "c0a4c4077ba7": {
+    "score": 55,
+    "category": "ai",
+    "filler": false,
+    "reason": "Cisco's Vijoy Pandey on multi-agent AI protocols, a bit technical but useful for AI strategy.",
+    "scored_at": "2026-12-11T06:02:39.574835+00:00"
+  },
+  "d67bf16199b0": {
+    "score": 46,
+    "category": "ai",
+    "filler": false,
+    "reason": "Goodfire's Curt Tigges on interpretability, too technical and long for a non-coder.",
+    "scored_at": "2026-12-11T06:02:39.574835+00:00"
   },
   "b9f7f876bd2f": {
-    "score": 66,
+    "score": 57,
     "category": "ai",
     "filler": false,
-    "reason": "Roundup on AI acceleration, agents trading on election bets, GPU markets, and AI-native VC with Bryan Bischof.",
-    "scored_at": "2026-12-04T05:35:23.606391+00:00"
+    "reason": "Covers AI acceleration and agent economics, but it's a loose multi-guest roundup.",
+    "scored_at": "2026-12-11T06:02:39.574835+00:00"
   },
   "fb94c9a36663": {
-    "score": 72,
+    "score": 60,
     "category": "ai",
     "filler": false,
-    "reason": "Sentinel Bio's Joshua Monrad on AI biosecurity risk and agent monitoring; strong fit for your AI risk interest.",
-    "scored_at": "2026-12-04T05:35:23.606391+00:00"
+    "reason": "Sentinel Bio's Joshua Monrad on AI biosecurity risk and agent monitoring, solid AI-risk content but long.",
+    "scored_at": "2026-12-11T06:02:39.574835+00:00"
   },
   "7fc10122db08": {
-    "score": 62,
+    "score": 54,
     "category": "ai",
     "filler": false,
-    "reason": "Multi-guest AI roundup with Arena's Anastasios Angelopoulos on model deception and the agent economy; useful but scattered.",
-    "scored_at": "2026-12-04T05:35:23.606391+00:00"
+    "reason": "A multi-guest AI roundup on model deception and the agent economy, with moderate fit.",
+    "scored_at": "2026-12-11T06:02:39.574835+00:00"
   },
   "aa6792a7517d": {
-    "score": 82,
+    "score": 78,
     "category": "ai",
     "filler": false,
-    "reason": "RAND's Joel Predd and colleagues on America's superintelligence strategy; blends AI risk with great-power strategy you follow.",
-    "scored_at": "2026-12-04T05:35:23.606391+00:00"
+    "reason": "RAND's Joel Predd and colleagues lay out seven strategies for the US on the path to superintelligence. It covers AI risk and geopolitics, but it's long at 111 minutes.",
+    "scored_at": "2026-12-11T06:02:39.574835+00:00"
   },
   "5dd010ba81e3": {
     "score": 66,
@@ -7271,5 +7271,229 @@
     "filler": true,
     "reason": "Mislabeled aggregator show with a template description, not a real Kokotajlo interview. Skip it and look for the Rogan original.",
     "scored_at": "2026-12-10T11:59:48.972148+00:00"
+  },
+  "0261c9ad8921": {
+    "score": 22,
+    "category": "other",
+    "filler": false,
+    "reason": "Gen Z work and education politics from a UK angle; short, but not your core topics.",
+    "scored_at": "2026-12-11T06:02:39.574835+00:00"
+  },
+  "8c57bd8d71e6": {
+    "score": 42,
+    "category": "other",
+    "filler": false,
+    "reason": "A mystery-style engine failure story; well reported, but it's aviation engineering with little pull toward your core interests.",
+    "scored_at": "2026-12-11T06:02:39.574835+00:00"
+  },
+  "5e521901afc2": {
+    "score": 52,
+    "category": "business",
+    "filler": false,
+    "reason": "Broadcom's AI earnings and strategy; useful business angle, but stock-picking show and you get enough markets.",
+    "scored_at": "2026-12-11T06:02:39.574835+00:00"
+  },
+  "1dbec119ad79": {
+    "score": 74,
+    "category": "healthcare",
+    "filler": false,
+    "reason": "Wyden backing Medicare for All is major health policy news, covered by a show you've starred.",
+    "scored_at": "2026-12-11T06:02:39.574835+00:00"
+  },
+  "4eb1ac3ee91c": {
+    "score": 50,
+    "category": "ai",
+    "filler": false,
+    "reason": "AI and cryptography from first principles is relevant to your Moxie interest, but 155 minutes is too long.",
+    "scored_at": "2026-12-11T06:02:39.574835+00:00"
+  },
+  "ff740bc86ffa": {
+    "score": 25,
+    "category": "news",
+    "filler": false,
+    "reason": "Stephen A. Smith on politics and sports is a general newsmaker interview and not a strong fit.",
+    "scored_at": "2026-12-11T06:02:39.574835+00:00"
+  },
+  "51ea0f4f6c02": {
+    "score": 95,
+    "category": "ai",
+    "filler": false,
+    "reason": "Noah Feldman explains Anthropic's Long-Term Benefit Trust on Decoder, squarely in your AI company and governance wheelhouse.",
+    "scored_at": "2026-12-11T06:02:39.574835+00:00"
+  },
+  "0fca49441a49": {
+    "score": 38,
+    "category": "other",
+    "filler": true,
+    "reason": "A short James Clear clip recycled from an earlier episode; self-help and low on new content.",
+    "scored_at": "2026-12-11T06:02:39.574835+00:00"
+  },
+  "1b534f86b9ec": {
+    "score": 15,
+    "category": "sports",
+    "filler": false,
+    "reason": "Boxing rivalry face-off; not your topic.",
+    "scored_at": "2026-12-11T06:02:39.574835+00:00"
+  },
+  "e7b852e11229": {
+    "score": 45,
+    "category": "big_ideas",
+    "filler": false,
+    "reason": "Tina Seelig on engineering luck is decent, but it leans self-help and runs long.",
+    "scored_at": "2026-12-11T06:02:39.574835+00:00"
+  },
+  "66d2211fc632": {
+    "score": 62,
+    "category": "business",
+    "filler": false,
+    "reason": "Bing Gordon on EA, gaming, and venture is a sharp operator interview on Odd Lots.",
+    "scored_at": "2026-12-11T06:02:39.574835+00:00"
+  },
+  "ffb3c7289c43": {
+    "score": 75,
+    "category": "ai",
+    "filler": false,
+    "reason": "Cal Newport, a favorite of yours, on student pushback against AI in a quick 14 minutes.",
+    "scored_at": "2026-12-11T06:02:39.574835+00:00"
+  },
+  "8fea49b27bdc": {
+    "score": 32,
+    "category": "other",
+    "filler": true,
+    "reason": "A third-party book summary of a Cal Newport book, not original content.",
+    "scored_at": "2026-12-11T06:02:39.574835+00:00"
+  },
+  "52fabd1c021f": {
+    "score": 12,
+    "category": "other",
+    "filler": false,
+    "reason": "Spirit communication mentorship content is well outside your interests.",
+    "scored_at": "2026-12-11T06:02:39.574835+00:00"
+  },
+  "515e9e06418d": {
+    "score": 22,
+    "category": "other",
+    "filler": false,
+    "reason": "Generic self-improvement talk about mental limits, with little depth for you.",
+    "scored_at": "2026-12-11T06:02:39.574835+00:00"
+  },
+  "c1bc3c88a8ac": {
+    "score": 58,
+    "category": "ai",
+    "filler": false,
+    "reason": "On-topic AI frontier risk and strategy roundup, but over two hours and a loose panel format.",
+    "scored_at": "2026-12-11T06:02:39.574835+00:00"
+  },
+  "bee644ecf5b2": {
+    "score": 25,
+    "category": "news",
+    "filler": false,
+    "reason": "A snarky recap show about Vivek Ramaswamy's Club Random episode, not the real Club Random.",
+    "scored_at": "2026-12-11T06:02:39.574835+00:00"
+  },
+  "af1e5da97529": {
+    "score": 14,
+    "category": "news",
+    "filler": false,
+    "reason": "A recap-and-snark show about a Bill Maher episode, with little substance for you.",
+    "scored_at": "2026-12-11T06:02:39.574835+00:00"
+  },
+  "b8bb836f0d0c": {
+    "score": 24,
+    "category": "news",
+    "filler": false,
+    "reason": "A short Real Time Overtime with no strong draw.",
+    "scored_at": "2026-12-11T06:02:39.574835+00:00"
+  },
+  "5ba76c5d9cef": {
+    "score": 28,
+    "category": "news",
+    "filler": false,
+    "reason": "A standard Real Time panel episode, with no tie to your lead topics.",
+    "scored_at": "2026-12-11T06:02:39.574835+00:00"
+  },
+  "aafe3aed8863": {
+    "score": 12,
+    "category": "news",
+    "filler": false,
+    "reason": "A long Real Time recap and rant, off your topics.",
+    "scored_at": "2026-12-11T06:02:39.574835+00:00"
+  },
+  "25c6de0ac047": {
+    "score": 64,
+    "category": "geopolitics",
+    "filler": false,
+    "reason": "A short, specific explainer on new chip export rules, closing the remote-compute loophole in US-China AI strategy.",
+    "scored_at": "2026-12-11T06:02:39.574835+00:00"
+  },
+  "28879a6b1b09": {
+    "score": 48,
+    "category": "geopolitics",
+    "filler": false,
+    "reason": "A quick briefing on China AI competition and H200 controls, though it's thin.",
+    "scored_at": "2026-12-11T06:02:39.574835+00:00"
+  },
+  "fb0a064c454a": {
+    "score": 32,
+    "category": "geopolitics",
+    "filler": true,
+    "reason": "A two-minute flash brief on APEC and chip controls, too thin to be worth a slot.",
+    "scored_at": "2026-12-11T06:02:39.574835+00:00"
+  },
+  "76bee2d76ba0": {
+    "score": 20,
+    "category": "news",
+    "filler": false,
+    "reason": "A short Real Time Overtime with no strong draw.",
+    "scored_at": "2026-12-11T06:02:39.574835+00:00"
+  },
+  "91d72221037e": {
+    "score": 25,
+    "category": "news",
+    "filler": false,
+    "reason": "A standard Real Time panel episode, with no tie to your lead topics.",
+    "scored_at": "2026-12-11T06:02:39.574835+00:00"
+  },
+  "f72598f2459f": {
+    "score": 66,
+    "category": "business",
+    "filler": false,
+    "reason": "Patrick McKenzie explains financial leverage and liquidation in 22 minutes, a short, sharp listen for chores.",
+    "scored_at": "2026-12-11T06:02:39.574835+00:00"
+  },
+  "a1816adadc92": {
+    "score": 24,
+    "category": "news",
+    "filler": false,
+    "reason": "A standard Real Time panel episode, with no tie to your lead topics.",
+    "scored_at": "2026-12-11T06:02:39.574835+00:00"
+  },
+  "61bb93c27814": {
+    "score": 94,
+    "category": "ai",
+    "filler": false,
+    "reason": "Patrick McKenzie and Zvi Mowshowitz read Anthropic's S-1, combining AI business strategy with Tyler-style depth.",
+    "scored_at": "2026-12-11T06:02:39.574835+00:00"
+  },
+  "01b27fb70086": {
+    "score": 20,
+    "category": "news",
+    "filler": false,
+    "reason": "A standard Real Time panel episode, with no tie to your lead topics.",
+    "scored_at": "2026-12-11T06:02:39.574835+00:00"
+  },
+  "c8516149ff7d": {
+    "score": 80,
+    "category": "systems",
+    "filler": false,
+    "reason": "Patrick McKenzie explains how power markets and virtual power plants work, with an AI data center angle. It's the infrastructure topic you asked for, in a short 27 minutes.",
+    "scored_at": "2026-12-11T06:02:39.574835+00:00"
+  },
+  "4245432ed3df": {
+    "score": 30,
+    "category": "news",
+    "filler": false,
+    "reason": "Weekly political panel with Karoline Leavitt, Andy Beshear and Steve Hilton. It's a headline roundup and not the Maher-style ideas conversation you starred.",
+    "scored_at": "2026-12-11T06:02:39.574835+00:00"
   }
 }
