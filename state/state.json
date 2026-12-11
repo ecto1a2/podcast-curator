@@ -860,13 +860,6 @@
   },
   "health": [
     {
-      "date": "2026-11-26T11:18:57.920890+00:00",
-      "claude_ok": true,
-      "sent": 1,
-      "failed_feeds": [],
-      "problem": null
-    },
-    {
       "date": "2026-11-27T05:31:27.633507+00:00",
       "claude_ok": true,
       "sent": 1,
@@ -1084,6 +1077,13 @@
       "sent": 1,
       "failed_feeds": [],
       "problem": null
+    },
+    {
+      "date": "2026-12-11T11:52:32.578423+00:00",
+      "claude_ok": true,
+      "sent": 0,
+      "failed_feeds": [],
+      "problem": null
     }
   ],
   "feedback": [
@@ -1139,13 +1139,11 @@
     ]
   },
   "last_run": {
-    "at": "2026-12-11T06:02:39.574835+00:00",
+    "at": "2026-12-11T11:52:32.578423+00:00",
     "dry_run": false,
-    "candidates": 449,
-    "scored": 92,
-    "changes": [
-      "sent (exploring Complex Systems with Patrick McKenzie, score 80): Complex Systems with Patrick McKenzie (patio11) / Why SoftBank paid me 17 yen to skip the air conditioning"
-    ],
+    "candidates": 453,
+    "scored": 43,
+    "changes": [],
     "errors": []
   },
   "checkin_meta": {
