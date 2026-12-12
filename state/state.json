@@ -860,15 +860,6 @@
   },
   "health": [
     {
-      "date": "2026-11-27T05:31:27.633507+00:00",
-      "claude_ok": true,
-      "sent": 1,
-      "failed_feeds": [
-        "Nonzero with Robert Wright"
-      ],
-      "problem": null
-    },
-    {
       "date": "2026-11-27T11:14:17.812523+00:00",
       "claude_ok": true,
       "sent": 0,
@@ -1084,6 +1075,13 @@
       "sent": 0,
       "failed_feeds": [],
       "problem": null
+    },
+    {
+      "date": "2026-12-12T05:57:53.723999+00:00",
+      "claude_ok": true,
+      "sent": 1,
+      "failed_feeds": [],
+      "problem": null
     }
   ],
   "feedback": [
@@ -1139,11 +1137,13 @@
     ]
   },
   "last_run": {
-    "at": "2026-12-11T11:52:32.578423+00:00",
+    "at": "2026-12-12T05:57:53.723999+00:00",
     "dry_run": false,
-    "candidates": 453,
-    "scored": 43,
-    "changes": [],
+    "candidates": 439,
+    "scored": 34,
+    "changes": [
+      "sent (best available, score 95): Decoder with Nilay Patel / Meet the man who designed Anthropic’s wild corporate structure"
+    ],
     "errors": []
   },
   "checkin_meta": {
