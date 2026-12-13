@@ -860,13 +860,6 @@
   },
   "health": [
     {
-      "date": "2026-11-28T11:10:34.624160+00:00",
-      "claude_ok": true,
-      "sent": 0,
-      "failed_feeds": [],
-      "problem": null
-    },
-    {
       "date": "2026-11-29T05:28:15.633032+00:00",
       "claude_ok": true,
       "sent": 1,
@@ -1080,6 +1073,13 @@
       "sent": 1,
       "failed_feeds": [],
       "problem": null
+    },
+    {
+      "date": "2026-12-13T11:40:59.459010+00:00",
+      "claude_ok": true,
+      "sent": 0,
+      "failed_feeds": [],
+      "problem": null
     }
   ],
   "feedback": [
@@ -1135,13 +1135,11 @@
     ]
   },
   "last_run": {
-    "at": "2026-12-13T06:33:53.545200+00:00",
+    "at": "2026-12-13T11:40:59.459010+00:00",
     "dry_run": false,
-    "candidates": 393,
-    "scored": 8,
-    "changes": [
-      "sent (best available, score 90): Conversations with Tyler / Cass Sunstein on Liberalism and Rights in the Age of AI"
-    ],
+    "candidates": 390,
+    "scored": 12,
+    "changes": [],
     "errors": []
   },
   "checkin_meta": {

@@ -4039,25 +4039,25 @@
     "scored_at": "2026-11-22T05:22:30.870000+00:00"
   },
   "ec09073a4230": {
-    "score": 78,
+    "score": 80,
     "category": "comedy",
     "filler": false,
-    "reason": "Kevin Ryan and H. Foley answering Patreon questions; the core Are You Garbage format you love.",
-    "scored_at": "2026-12-06T11:13:14.770869+00:00"
+    "reason": "Kevin Ryan and H. Foley answer Patreon questions in the Are You Garbage? format you love.",
+    "scored_at": "2026-12-13T11:40:59.459010+00:00"
   },
   "35e1bd56c10c": {
     "score": 66,
     "category": "comedy",
     "filler": false,
-    "reason": "Guest-led AYG episode with Crystal Marie Denha; fun, but a lesser-known guest than your favorites.",
-    "scored_at": "2026-12-06T11:13:14.770869+00:00"
+    "reason": "Crystal Marie Denha is a solid comic on Are You Garbage, though not one of your core favorites.",
+    "scored_at": "2026-12-13T11:40:59.459010+00:00"
   },
   "f18f37720db1": {
-    "score": 77,
+    "score": 79,
     "category": "comedy",
     "filler": false,
-    "reason": "Kevin Ryan and H. Foley in their family Q&A format; reliably funny.",
-    "scored_at": "2026-12-06T11:13:14.770869+00:00"
+    "reason": "Another Kevin Ryan and H. Foley family episode, reliably funny and in your sweet spot.",
+    "scored_at": "2026-12-13T11:40:59.459010+00:00"
   },
   "adc9a297511a": {
     "score": 60,
@@ -4070,22 +4070,22 @@
     "score": 82,
     "category": "comedy",
     "filler": false,
-    "reason": "Sam Tallent is a Stavvy's World regular you've enjoyed; he should be great with Kevin and H.",
-    "scored_at": "2026-12-06T11:13:14.770869+00:00"
+    "reason": "Sam Tallent is a comic you already enjoyed on Stavvy's World, here with a long, funny hang.",
+    "scored_at": "2026-12-13T11:40:59.459010+00:00"
   },
   "4dab91529f0d": {
-    "score": 66,
+    "score": 67,
     "category": "comedy",
     "filler": false,
-    "reason": "Colum Tyrrell on AYG; a solid comedian hang from the Whiskey Ginger circle.",
-    "scored_at": "2026-12-06T11:13:14.770869+00:00"
+    "reason": "Colum Tyrrell is a Whiskey Ginger and Kill Tony regular, so this should be a fun, loose hang.",
+    "scored_at": "2026-12-13T11:40:59.459010+00:00"
   },
   "59e87aaae5b3": {
-    "score": 76,
+    "score": 78,
     "category": "comedy",
     "filler": false,
-    "reason": "Another Kevin Ryan and H. Foley family episode; dependable laughs.",
-    "scored_at": "2026-12-06T11:13:14.770869+00:00"
+    "reason": "A Kevin Ryan and H. Foley family episode with their usual chaotic banter.",
+    "scored_at": "2026-12-13T11:40:59.459010+00:00"
   },
   "4dcaf50e0292": {
     "score": 75,
@@ -4228,11 +4228,11 @@
     "scored_at": "2026-11-29T11:11:49.389624+00:00"
   },
   "21802ca578b9": {
-    "score": 25,
+    "score": 15,
     "category": "news",
     "filler": false,
-    "reason": "Partisan focus-group politics, off your topics.",
-    "scored_at": "2026-12-06T11:13:14.770869+00:00"
+    "reason": "Focus groups with Trump voters are partisan political analysis, which is not a topic you follow.",
+    "scored_at": "2026-12-13T11:40:59.459010+00:00"
   },
   "07d57f4fb0a6": {
     "score": 35,
@@ -6461,25 +6461,25 @@
     "scored_at": "2026-12-06T05:27:38.017221+00:00"
   },
   "2dc6d8f26438": {
-    "score": 66,
+    "score": 58,
     "category": "business",
     "filler": false,
-    "reason": "Danny Meyer is a first-rate operator; hiring and hospitality lessons transfer to health systems, though restaurants aren't a core topic.",
-    "scored_at": "2026-12-06T11:13:14.770869+00:00"
+    "reason": "Danny Meyer is a sharp operator on hospitality and company building, though restaurants sit at the edge of your interests.",
+    "scored_at": "2026-12-13T11:40:59.459010+00:00"
   },
   "93495b241b51": {
     "score": 22,
     "category": "news",
     "filler": false,
-    "reason": "Corporal punishment in schools is a human-interest story outside your core topics.",
-    "scored_at": "2026-12-06T11:13:14.770869+00:00"
+    "reason": "A story about corporal punishment in schools, which falls outside your core topics.",
+    "scored_at": "2026-12-13T11:40:59.459010+00:00"
   },
   "89aa2e3c8c3d": {
-    "score": 40,
+    "score": 30,
     "category": "news",
     "filler": false,
-    "reason": "David Shor is a sharp guest, but this is mostly partisan US politics with a short AI segment.",
-    "scored_at": "2026-12-06T11:13:14.770869+00:00"
+    "reason": "Democratic electoral strategy with David Shor is mostly partisan politics, outside your topics, though it briefly touches AI.",
+    "scored_at": "2026-12-13T11:40:59.459010+00:00"
   },
   "62ad58a2b800": {
     "score": 82,
@@ -7712,5 +7712,19 @@
     "filler": false,
     "reason": "Ethan Mollick on AI and work, trust, and practical use is short and fits your lead AI theme.",
     "scored_at": "2026-12-13T06:33:53.545200+00:00"
+  },
+  "8ecc224fe8b6": {
+    "score": 45,
+    "category": "news",
+    "filler": false,
+    "reason": "NPR's data-driven reporting on undercounted heat deaths is solid and short, but only loosely tied to your core interests.",
+    "scored_at": "2026-12-13T11:40:59.459010+00:00"
+  },
+  "01bad5c27b76": {
+    "score": 66,
+    "category": "ai",
+    "filler": false,
+    "reason": "Kevin Roose on Nvidia, Chinese chip access and Trump's AI policy fits your AI and China interests, despite the partisan show.",
+    "scored_at": "2026-12-13T11:40:59.459010+00:00"
   }
 }
