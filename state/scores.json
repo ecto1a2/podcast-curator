@@ -2156,11 +2156,11 @@
     "scored_at": "2026-11-26T11:18:57.920890+00:00"
   },
   "1549a782903c": {
-    "score": 72,
+    "score": 66,
     "category": "ai",
     "filler": false,
-    "reason": "Freakonomics on AI's effect on human creativity and work. It's relevant to your AI and work interest.",
-    "scored_at": "2026-12-03T12:41:08.728157+00:00"
+    "reason": "Freakonomics with Ethan Mollick and Kevin Kelly on AI and creativity. Solid on AI and work, though broad.",
+    "scored_at": "2026-12-13T06:33:53.545200+00:00"
   },
   "a1475af656e8": {
     "score": 25,
@@ -2275,11 +2275,11 @@
     "scored_at": "2026-11-26T11:18:57.920890+00:00"
   },
   "126356fc0302": {
-    "score": 72,
+    "score": 66,
     "category": "comedy",
     "filler": false,
-    "reason": "Sam Morril, one of your favorite comics, in a loose, funny TigerBelly hangout.",
-    "scored_at": "2026-12-01T06:43:16.856747+00:00"
+    "reason": "Sam Morril is one of your core comedians, and this is a loose, funny hang on TigerBelly.",
+    "scored_at": "2026-12-13T06:33:53.545200+00:00"
   },
   "d2ef8647ceec": {
     "score": 55,
@@ -6391,11 +6391,11 @@
     "scored_at": "2026-12-12T05:57:53.723999+00:00"
   },
   "8f31cb115c6c": {
-    "score": 58,
+    "score": 50,
     "category": "ai",
     "filler": false,
-    "reason": "The AI 2027 team updates its intelligence-explosion forecast. Strong on AI risk, but a 3-hour article reading.",
-    "scored_at": "2026-12-05T05:27:10.036990+00:00"
+    "reason": "The AI 2027 authors on the intelligence explosion fit your AI risk interest, but it's a 3-hour article reading over your cap.",
+    "scored_at": "2026-12-13T06:33:53.545200+00:00"
   },
   "892e7fa8e463": {
     "score": 78,
@@ -6427,17 +6427,17 @@
   },
   "dfe991a8b642": {
     "score": 15,
-    "category": "business",
+    "category": "other",
     "filler": false,
-    "reason": "Personal finance tax and retirement numbers; not a topic you follow.",
-    "scored_at": "2026-12-06T05:27:38.017221+00:00"
+    "reason": "Annual IRA and tax-bracket numbers are personal finance housekeeping, well outside your topics.",
+    "scored_at": "2026-12-13T06:33:53.545200+00:00"
   },
   "7a4dd3c3e287": {
-    "score": 35,
+    "score": 38,
     "category": "news",
     "filler": false,
-    "reason": "Daily headline roundup with no major explained event; skip unless you want a quick catch-up.",
-    "scored_at": "2026-12-06T05:27:38.017221+00:00"
+    "reason": "A daily headline roundup. The Nvidia and Medicaid items are touched only briefly, so skip it unless you want a quick catch-up.",
+    "scored_at": "2026-12-13T06:33:53.545200+00:00"
   },
   "79dfb629e518": {
     "score": 82,
@@ -7691,5 +7691,26 @@
     "filler": false,
     "reason": "A Scott Galloway essay read aloud with no guest, and you want less Prof G.",
     "scored_at": "2026-12-12T11:29:22.835106+00:00"
+  },
+  "eca12dfc0186": {
+    "score": 42,
+    "category": "business",
+    "filler": false,
+    "reason": "Market history with Kiplinger's David Milstead is decent, but it's retail investing and only loosely tied to your strategy interests.",
+    "scored_at": "2026-12-13T06:33:53.545200+00:00"
+  },
+  "4a76ac55da87": {
+    "score": 38,
+    "category": "news",
+    "filler": false,
+    "reason": "A daily headline roundup with no major event, and you've said you only want big events explained well.",
+    "scored_at": "2026-12-13T06:33:53.545200+00:00"
+  },
+  "a0ae4067c7a9": {
+    "score": 80,
+    "category": "ai",
+    "filler": false,
+    "reason": "Ethan Mollick on AI and work, trust, and practical use is short and fits your lead AI theme.",
+    "scored_at": "2026-12-13T06:33:53.545200+00:00"
   }
 }
