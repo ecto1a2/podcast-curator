@@ -1,29 +1,6 @@
 {
   "items": [
     {
-      "id": "272386f67322",
-      "show": "Dwarkesh Podcast",
-      "title": "What Robert Caro learned about power after studying it for 50 years",
-      "audio_url": "https://api.substack.com/feed/podcast/222791845/56a1d43c065b8f432a85b78b449d6b1f.mp3",
-      "audio_type": "audio/mpeg",
-      "published": "2026-10-30T16:56:02Z",
-      "minutes": 61,
-      "description": "The Robert Caro interview. Watch on YouTube; read the transcript. Sponsors * Antithesis lets you run thorough simulation tests on every PR your coding agents ship. That’s because Antithesis is FAST. On a recent project, it packed fifteen hours of simulation into each fifteen-minute run: every change could be tested in thousands of hostile worlds before being merged. Every minute your software spends in Antithesis is one of the unluckiest hours it will ever experience. Learn more at antithesis.com/dwarkesh * WorkOS’s Airlock is a judgment layer that sits between your agents and your most import",
-      "link": "https://podcasts.apple.com/us/podcast/what-robert-caro-learned-about-power-after-studying/id1516093381?i=1000798931746&uo=4",
-      "guid": "substack:post:222791845",
-      "image": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/19/84/37/1984374b-aaa3-b39d-aed5-e5be2b4e9496/mza_17517413369674090626.jpg/600x600bb.jpg",
-      "source": "buzz",
-      "score": 86,
-      "category": "big_ideas",
-      "reason": "Dwarkesh interviews Robert Caro on power, a deep-expert conversation in the Tyler Cowen mold.",
-      "buzz": true,
-      "buzz_note": "Early-to-mid November (exact date not confirmed). A deep-expert interview on how power works, from one of the great narrative historians. It fits both the narrative-history slot and the Conversations with Tyler style.",
-      "explore_term": null,
-      "explore_reason": null,
-      "added_at": "2026-11-30T05:42:46.889495+00:00",
-      "kind": "discovery"
-    },
-    {
       "id": "4830c9ba0557",
       "show": "Pardon My Take",
       "title": "NFL Week 12, Fastest 2 Minutes, Every Game From Thanksgiving Through Sunday, Aaron Rodgers Burned It All Down Plus Who's Back Of The Week",
@@ -344,6 +321,29 @@
       "explore_reason": null,
       "added_at": "2026-12-13T06:33:53.545200+00:00",
       "kind": "discovery"
+    },
+    {
+      "id": "ec7d6445d440",
+      "show": "Ground Truths",
+      "title": "Ethan Mollick on AI: Where Are We Now and Where Are We Headed",
+      "audio_url": "https://api.substack.com/feed/podcast/223811643/3d1791b6006d2989edfa21faadf8f21f.mp3",
+      "audio_type": "audio/mpeg",
+      "published": "2026-11-10T22:29:34Z",
+      "minutes": 56,
+      "description": "Ethan Mollick is an Associate Professor at Wharton, University of Pennsylvania, head of their Generative AI Lab, and author of the new book CO-EXISTENCE, just released, and on the NY Times bestseller list right away. His prior book CO-INTELLIGENCE was also huge hit, NYT bestseller. He writes ONE USEFUL THING on Substack, which is one of the most insightful and popular series of essays on AI on the platform. Let me highlight that Ethan evaluates all of the new models independently and is not funded by any of the AI companies, which puts him in a singular or rarified group of experts. Here are s",
+      "link": "https://podcasts.apple.com/us/podcast/ethan-mollick-on-ai-where-are-we-now-and-where-are-we-headed/id1728526108?i=1000801080685&uo=4",
+      "guid": "substack:post:223811643",
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/44/0d/8d/440d8ddf-03a2-5b08-f7c6-11907f2e9732/mza_12289963176262846584.jpg/600x600bb.jpg",
+      "source": "explore",
+      "score": 86,
+      "category": "ai",
+      "reason": "Wharton's Ethan Mollick on where AI stands and where it's heading, a top AI-and-work guest.",
+      "buzz": null,
+      "buzz_note": null,
+      "explore_term": "Eric Topol",
+      "explore_reason": "AI in healthcare, strong fit with Heart of Healthcare",
+      "added_at": "2026-12-14T06:24:56.632085+00:00",
+      "kind": "discovery"
     }
   ],
   "history": [
@@ -598,7 +598,7 @@
       "minutes": 61,
       "kind": "discovery",
       "added_at": "2026-11-30T05:42:46.889495+00:00",
-      "removed_at": null,
+      "removed_at": "2026-12-14T06:24:56.632085+00:00",
       "explore_term": null
     },
     {
@@ -784,6 +784,19 @@
       "added_at": "2026-12-13T06:33:53.545200+00:00",
       "removed_at": null,
       "explore_term": null
+    },
+    {
+      "id": "ec7d6445d440",
+      "show": "Ground Truths",
+      "title": "Ethan Mollick on AI: Where Are We Now and Where Are We Headed",
+      "source": "explore",
+      "category": "ai",
+      "score": 86,
+      "minutes": 56,
+      "kind": "discovery",
+      "added_at": "2026-12-14T06:24:56.632085+00:00",
+      "removed_at": null,
+      "explore_term": "Eric Topol"
     }
   ]
 }
