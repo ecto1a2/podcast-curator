@@ -860,13 +860,6 @@
   },
   "health": [
     {
-      "date": "2026-11-29T11:11:49.389624+00:00",
-      "claude_ok": true,
-      "sent": 0,
-      "failed_feeds": [],
-      "problem": null
-    },
-    {
       "date": "2026-11-30T05:42:46.889495+00:00",
       "claude_ok": true,
       "sent": 1,
@@ -1080,6 +1073,13 @@
       "sent": 1,
       "failed_feeds": [],
       "problem": null
+    },
+    {
+      "date": "2026-12-14T12:10:38.058808+00:00",
+      "claude_ok": true,
+      "sent": 0,
+      "failed_feeds": [],
+      "problem": null
     }
   ],
   "feedback": [
@@ -1135,13 +1135,11 @@
     ]
   },
   "last_run": {
-    "at": "2026-12-14T06:24:56.632085+00:00",
+    "at": "2026-12-14T12:10:38.058808+00:00",
     "dry_run": false,
-    "candidates": 451,
-    "scored": 37,
-    "changes": [
-      "sent (exploring Eric Topol, score 86): Ground Truths / Ethan Mollick on AI: Where Are We Now and Where Are We Headed"
-    ],
+    "candidates": 444,
+    "scored": 27,
+    "changes": [],
     "errors": []
   },
   "checkin_meta": {

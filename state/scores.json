@@ -2954,11 +2954,11 @@
     "scored_at": "2026-12-07T05:42:52.675525+00:00"
   },
   "3aa55679c9b4": {
-    "score": 30,
+    "score": 50,
     "category": "big_ideas",
     "filler": true,
-    "reason": "Eckhart Tolle re-release from 2023; no new content.",
-    "scored_at": "2026-12-05T05:27:10.036990+00:00"
+    "reason": "Eckhart Tolle on consciousness, but a re-release from 2023.",
+    "scored_at": "2026-12-14T12:10:38.058808+00:00"
   },
   "9141a577948f": {
     "score": 10,
@@ -6559,53 +6559,53 @@
     "scored_at": "2026-12-14T06:24:56.632085+00:00"
   },
   "e5043ada99e3": {
-    "score": 45,
+    "score": 40,
     "category": "news",
     "filler": false,
-    "reason": "Daily headline roundup; the Eisenkot item is notable but this is a brief news digest.",
-    "scored_at": "2026-12-07T11:28:13.355423+00:00"
+    "reason": "Daily news roundup that is a week old; Eisenkot's coalition is the only notable item.",
+    "scored_at": "2026-12-14T12:10:38.058808+00:00"
   },
   "28e3a38386a6": {
-    "score": 55,
+    "score": 40,
     "category": "healthcare",
     "filler": false,
-    "reason": "Short, practical look at health system influencer strategy, though it is only half the conversation.",
-    "scored_at": "2026-12-07T11:28:13.355423+00:00"
+    "reason": "Short and health-system related, but influencer recruiting is a narrow topic and only half a conversation.",
+    "scored_at": "2026-12-14T12:10:38.058808+00:00"
   },
   "5bbf631e3085": {
-    "score": 60,
+    "score": 58,
     "category": "big_ideas",
     "filler": false,
-    "reason": "Maria Ressa on tech power and democracy; a thoughtful Gray Area conversation, though it is not core AI.",
-    "scored_at": "2026-12-07T11:28:13.355423+00:00"
+    "reason": "Nobel laureate Maria Ressa on tech power is interesting, but it is a Gray Area rerun on a borderline topic.",
+    "scored_at": "2026-12-14T12:10:38.058808+00:00"
   },
   "f45a26ce6b49": {
-    "score": 52,
+    "score": 55,
     "category": "business",
     "filler": false,
-    "reason": "Nvidia and Jensen Huang's Congress testimony fits your AI interest, but you wanted less Prof G markets.",
-    "scored_at": "2026-12-07T11:28:13.355423+00:00"
+    "reason": "Jensen Huang's congressional testimony is relevant, but you wanted less Prof G and already followed Nvidia.",
+    "scored_at": "2026-12-14T12:10:38.058808+00:00"
   },
   "3c1ef7f09e86": {
-    "score": 30,
+    "score": 28,
     "category": "other",
     "filler": false,
-    "reason": "Happiness and consumer psychology of ownership; not a topic you follow.",
-    "scored_at": "2026-12-07T11:28:13.355423+00:00"
+    "reason": "Holiday psychology about possessions is off your core topics.",
+    "scored_at": "2026-12-14T12:10:38.058808+00:00"
   },
   "957153e58aec": {
     "score": 76,
     "category": "healthcare",
     "filler": false,
-    "reason": "Year-end digital health review on healthcare AI, exits and trust; directly in your strategy lane, like your Heart of Healthcare stars.",
-    "scored_at": "2026-12-07T11:28:13.355423+00:00"
+    "reason": "Year-end digital health review on AI enthusiasm, exits and public trust, squarely your field.",
+    "scored_at": "2026-12-14T12:10:38.058808+00:00"
   },
   "27abc413f753": {
     "score": 80,
     "category": "systems",
     "filler": false,
-    "reason": "Patrick McKenzie on ATM infrastructure, the Complex Systems style you asked for. A deep money-plumbing dive.",
-    "scored_at": "2026-12-07T11:28:13.355423+00:00"
+    "reason": "Patrick McKenzie on ATM infrastructure, the finance-plumbing deep dive you asked for.",
+    "scored_at": "2026-12-14T12:10:38.058808+00:00"
   },
   "c4b6729f2542": {
     "score": 80,
@@ -6622,46 +6622,46 @@
     "scored_at": "2026-12-07T11:28:13.355423+00:00"
   },
   "3e61167093f3": {
-    "score": 66,
+    "score": 70,
     "category": "ai",
     "filler": false,
-    "reason": "Short Economist take on whether AI has cracked bitcoin; ties to your recent crypto and security interest.",
-    "scored_at": "2026-12-07T11:28:13.355423+00:00"
+    "reason": "Short Economist explainer on AI breaking encryption and what it means for bitcoin.",
+    "scored_at": "2026-12-14T12:10:38.058808+00:00"
   },
   "5be59247cc26": {
-    "score": 50,
+    "score": 42,
     "category": "business",
     "filler": false,
-    "reason": "Jobs market and Jensen Huang commentary, but you wanted less Prof G and this is Q&A format.",
-    "scored_at": "2026-12-07T11:28:13.355423+00:00"
+    "reason": "Listener Q&A with a Jensen Huang segment; jobs topics are mostly generic.",
+    "scored_at": "2026-12-14T12:10:38.058808+00:00"
   },
   "0d57fcb6b311": {
-    "score": 35,
+    "score": 30,
     "category": "comedy",
     "filler": false,
-    "reason": "Bad Friends is a comedy show but not on your named list; low-ish fit.",
-    "scored_at": "2026-12-07T11:28:13.355423+00:00"
+    "reason": "Bad Friends is comedy, but not from the comedians you follow.",
+    "scored_at": "2026-12-14T12:10:38.058808+00:00"
   },
   "032db0fa230d": {
-    "score": 84,
+    "score": 82,
     "category": "ai",
     "filler": false,
-    "reason": "Odd Lots on AI-driven post-quantum cryptography risk; follows your Moxie Marlinspike interest and Odd Lots request.",
-    "scored_at": "2026-12-07T11:28:13.355423+00:00"
+    "reason": "Odd Lots on AI finding crypto vulnerabilities and the NSA's post-quantum warning, systems-level and timely.",
+    "scored_at": "2026-12-14T12:10:38.058808+00:00"
   },
   "0876f296ff57": {
-    "score": 42,
-    "category": "other",
+    "score": 45,
+    "category": "comedy",
     "filler": false,
-    "reason": "Linda Perry is a music and personal-story guest; Club Random is a favorite but the topic is off your list.",
-    "scored_at": "2026-12-07T11:28:13.355423+00:00"
+    "reason": "Linda Perry's personal story on Club Random is long and the topic is a weak fit.",
+    "scored_at": "2026-12-14T12:10:38.058808+00:00"
   },
   "dfa7baf1cdb4": {
     "score": 38,
     "category": "other",
     "filler": false,
-    "reason": "Luck and love-life habits is self-help territory, and it runs long.",
-    "scored_at": "2026-12-07T11:28:13.355423+00:00"
+    "reason": "Luck and love-life habits is self-help, off-topic and long.",
+    "scored_at": "2026-12-14T12:10:38.058808+00:00"
   },
   "918e19561b70": {
     "score": 78,
@@ -7831,5 +7831,96 @@
     "filler": false,
     "reason": "A snarky recap of Club Random with Boy George, which is celebrity-adjacent, and it isn't the starred show itself.",
     "scored_at": "2026-12-14T06:24:56.632085+00:00"
+  },
+  "3d9c94607b0a": {
+    "score": 45,
+    "category": "news",
+    "filler": false,
+    "reason": "Daily headline roundup; touches G20, China trade truce and AI chip exports, but not a major explained event.",
+    "scored_at": "2026-12-14T12:10:38.058808+00:00"
+  },
+  "ca4a14926702": {
+    "score": 66,
+    "category": "healthcare",
+    "filler": false,
+    "reason": "Quick year-in-review of healthcare AI, mergers and ACA changes, useful for a health system strategist.",
+    "scored_at": "2026-12-14T12:10:38.058808+00:00"
+  },
+  "256d2fa91d40": {
+    "score": 72,
+    "category": "ai",
+    "filler": false,
+    "reason": "Nilay Patel interviews Stack Overflow's CEO on how AI agents are reshaping a company, in your Decoder lane.",
+    "scored_at": "2026-12-14T12:10:38.058808+00:00"
+  },
+  "a0346b3dd43e": {
+    "score": 62,
+    "category": "business",
+    "filler": false,
+    "reason": "OpenAI valuation and Altman's future are on-topic, but you asked for less Prof G markets.",
+    "scored_at": "2026-12-14T12:10:38.058808+00:00"
+  },
+  "72b628f9b9a6": {
+    "score": 30,
+    "category": "other",
+    "filler": false,
+    "reason": "Holiday happiness tips are off your core topics.",
+    "scored_at": "2026-12-14T12:10:38.058808+00:00"
+  },
+  "5a7773a9cb86": {
+    "score": 78,
+    "category": "healthcare",
+    "filler": false,
+    "reason": "WHOOP's Dr. Ami Bhatt, a cardiologist and ex-FDA advisor, on wearables entering Medicare clinical care.",
+    "scored_at": "2026-12-14T12:10:38.058808+00:00"
+  },
+  "2ecb87c2018c": {
+    "score": 66,
+    "category": "big_ideas",
+    "filler": false,
+    "reason": "Mark Solms on the neuroscience of consciousness fits your interest, though it is part two of a book discussion.",
+    "scored_at": "2026-12-14T12:10:38.058808+00:00"
+  },
+  "d78ee31da1bd": {
+    "score": 20,
+    "category": "healthcare",
+    "filler": true,
+    "reason": "A 2018 rerun of STAT's Readout Loud, too dated to be useful.",
+    "scored_at": "2026-12-14T12:10:38.058808+00:00"
+  },
+  "c3767a42bf97": {
+    "score": 42,
+    "category": "news",
+    "filler": false,
+    "reason": "French election and Africa music are mostly off-topic for you.",
+    "scored_at": "2026-12-14T12:10:38.058808+00:00"
+  },
+  "cb66eef73582": {
+    "score": 42,
+    "category": "other",
+    "filler": false,
+    "reason": "Q&A on adulting and getting fired, not your topics, and you wanted less Prof G.",
+    "scored_at": "2026-12-14T12:10:38.058808+00:00"
+  },
+  "74c597e222d1": {
+    "score": 30,
+    "category": "comedy",
+    "filler": false,
+    "reason": "Bad Friends is comedy, but not from the comedians you follow.",
+    "scored_at": "2026-12-14T12:10:38.058808+00:00"
+  },
+  "c0f6cb79f5e0": {
+    "score": 84,
+    "category": "ai",
+    "filler": false,
+    "reason": "Lina Khan on how to regulate AI, short and sharp, from Odd Lots, a show you asked for.",
+    "scored_at": "2026-12-14T12:10:38.058808+00:00"
+  },
+  "42c61631d529": {
+    "score": 62,
+    "category": "comedy",
+    "filler": false,
+    "reason": "Bill Maher and Kid Rock on faith and redemption, a ideas-driven Club Random conversation.",
+    "scored_at": "2026-12-14T12:10:38.058808+00:00"
   }
 }
