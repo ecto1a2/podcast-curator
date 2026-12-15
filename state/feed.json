@@ -298,6 +298,29 @@
       "explore_reason": "AI in healthcare, strong fit with Heart of Healthcare",
       "added_at": "2026-12-14T06:24:56.632085+00:00",
       "kind": "discovery"
+    },
+    {
+      "id": "ffa1b973a59b",
+      "show": "The Readout Loud",
+      "title": "424: Novartis CEO Vas Narasimhan on AI and the pharma giant's future",
+      "audio_url": "https://traffic.megaphone.fm/TTSAA4919188792.mp3",
+      "audio_type": "audio/mpeg",
+      "published": "2026-12-11T13:30:00+00:00",
+      "minutes": 31,
+      "description": "On this week’s episode of \"The Readout LOUD\": an in-depth conversation with Novartis CEO Vas Narasimhan, discussing the ways in which the Swiss pharma giant is leveraging AI to both accelerate drug development and make the R&D process more productive. Novartis also has built up a broad pipeline of drugs, ranging from rare disease to autoimmune therapies. But it’s faced some setbacks with several drug candidates, including the failure of a closely watched cardiovascular study. Narasimhan spoke extensively with us about how much of the AI hype is real, and how the company is navigating its recen",
+      "link": "",
+      "guid": "e5a7ad80-f506-11f1-a09a-2fda18173000",
+      "image": "https://megaphone-images.spotifycdn.com/podcasts/2700b5c2-6d26-11ee-87eb-1f9099431c15/image/517bb4949d560305bb39448edbb32d7a.jpg?max-w=3000&max-h=3000&fit=crop&auto=format,compress",
+      "source": "explore",
+      "score": 85,
+      "category": "healthcare",
+      "reason": "Novartis CEO Vas Narasimhan on using AI in drug development is a healthcare, AI and operator fit, and short.",
+      "buzz": null,
+      "buzz_note": null,
+      "explore_term": "The Readout Loud",
+      "explore_reason": "STAT's weekly health policy and biotech show, which you requested",
+      "added_at": "2026-12-15T06:06:37.683443+00:00",
+      "kind": "discovery"
     }
   ],
   "history": [
@@ -751,6 +774,19 @@
       "added_at": "2026-12-14T06:24:56.632085+00:00",
       "removed_at": null,
       "explore_term": "Eric Topol"
+    },
+    {
+      "id": "ffa1b973a59b",
+      "show": "The Readout Loud",
+      "title": "424: Novartis CEO Vas Narasimhan on AI and the pharma giant's future",
+      "source": "explore",
+      "category": "healthcare",
+      "score": 85,
+      "minutes": 31,
+      "kind": "discovery",
+      "added_at": "2026-12-15T06:06:37.683443+00:00",
+      "removed_at": null,
+      "explore_term": "The Readout Loud"
     }
   ]
 }

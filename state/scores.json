@@ -2905,11 +2905,11 @@
     "scored_at": "2026-11-19T10:25:12.507568+00:00"
   },
   "253c8378dc8e": {
-    "score": 68,
+    "score": 76,
     "category": "comedy",
     "filler": false,
-    "reason": "Michael Che with Trevor Noah on SNL and comedy culture; good but long at over two hours.",
-    "scored_at": "2026-12-06T05:27:38.017221+00:00"
+    "reason": "Michael Che in a long, loose conversation with Trevor Noah about SNL and comedy culture.",
+    "scored_at": "2026-12-15T06:06:37.683443+00:00"
   },
   "3274ced32952": {
     "score": 22,
@@ -3017,11 +3017,11 @@
     "scored_at": "2026-12-07T05:42:52.675525+00:00"
   },
   "7e1d6f656f92": {
-    "score": 50,
+    "score": 68,
     "category": "comedy",
     "filler": false,
-    "reason": "Michael Che interviewed by Hasan on SNL and comedy culture; political bent, less comedic.",
-    "scored_at": "2026-12-06T05:27:38.017221+00:00"
+    "reason": "Michael Che on SNL writing and comedy culture, in a political interview format rather than comedy banter.",
+    "scored_at": "2026-12-15T06:06:37.683443+00:00"
   },
   "f46efe8f58f3": {
     "score": 66,
@@ -3031,11 +3031,11 @@
     "scored_at": "2026-12-14T06:24:56.632085+00:00"
   },
   "b69493eb4514": {
-    "score": 55,
+    "score": 66,
     "category": "comedy",
     "filler": false,
-    "reason": "Michael Che radio interview on his special and SNL; standard promo run, still decent.",
-    "scored_at": "2026-12-06T05:27:38.017221+00:00"
+    "reason": "Michael Che on standup versus SNL and earning audience trust, a short, quick listen.",
+    "scored_at": "2026-12-15T06:06:37.683443+00:00"
   },
   "a783c82bd4a1": {
     "score": 66,
@@ -3220,11 +3220,11 @@
     "scored_at": "2026-12-14T06:24:56.632085+00:00"
   },
   "b5d3f99e8213": {
-    "score": 86,
+    "score": 93,
     "category": "comedy",
     "filler": false,
-    "reason": "Michael Che with Sam Morril and Mark Normand; three of your favorite comedians in a loose, funny hang.",
-    "scored_at": "2026-12-06T05:27:38.017221+00:00"
+    "reason": "Michael Che with Mark Normand and Sam Morril, two of your favorites. SNL stories and joke swaps.",
+    "scored_at": "2026-12-15T06:06:37.683443+00:00"
   },
   "cca5e7b96f7f": {
     "score": 82,
@@ -3416,25 +3416,25 @@
     "scored_at": "2026-11-27T11:14:17.812523+00:00"
   },
   "ea0a058c2f04": {
-    "score": 80,
+    "score": 76,
     "category": "healthcare",
     "filler": false,
-    "reason": "John Halamka of Mayo Clinic Platform on real-world data and AI governance; strong health system strategy expert.",
-    "scored_at": "2026-12-06T05:27:38.017221+00:00"
+    "reason": "Mayo Clinic Platform's John Halamka on what health data can and can't answer; deep expertise for your health strategy work.",
+    "scored_at": "2026-12-15T06:06:37.683443+00:00"
   },
   "4738fda2cad3": {
-    "score": 58,
-    "category": "ai",
+    "score": 55,
+    "category": "systems",
     "filler": false,
-    "reason": "Short AI strategy and systems take on power and ROI, but it reads like a generated deep-dive.",
-    "scored_at": "2026-12-06T05:27:38.017221+00:00"
+    "reason": "A short systems view of AI's power and ROI problems, but a generic AI-summary feel.",
+    "scored_at": "2026-12-15T06:06:37.683443+00:00"
   },
   "0f47f141220b": {
-    "score": 66,
+    "score": 68,
     "category": "healthcare",
     "filler": false,
-    "reason": "AWS's Dan Sheeran on AI for healthcare and life sciences; relevant, though more vendor-flavored.",
-    "scored_at": "2026-12-06T05:27:38.017221+00:00"
+    "reason": "AWS's Dan Sheeran on AI in healthcare and life sciences, short and squarely on your strategy turf.",
+    "scored_at": "2026-12-15T06:06:37.683443+00:00"
   },
   "59c0849c21e7": {
     "score": 45,
@@ -3493,18 +3493,18 @@
     "scored_at": "2026-11-20T10:25:22.363901+00:00"
   },
   "f7d4e5459036": {
-    "score": 50,
+    "score": 55,
     "category": "systems",
     "filler": true,
-    "reason": "Systems thinking on-topic, but this is a replay and a generic creativity-show take.",
-    "scored_at": "2026-11-20T10:25:22.363901+00:00"
+    "reason": "Systems thinking fits your interests, but this is a replay with a softer, design-thinking angle.",
+    "scored_at": "2026-12-15T06:06:37.683443+00:00"
   },
   "aff324b2cdf6": {
-    "score": 60,
+    "score": 52,
     "category": "geopolitics",
     "filler": false,
-    "reason": "Short explainer on China's two-speed economy and export pressures; useful but dated.",
-    "scored_at": "2026-12-06T05:27:38.017221+00:00"
+    "reason": "Short take on China's two-speed economy, relevant but a light daily-news treatment.",
+    "scored_at": "2026-12-15T06:06:37.683443+00:00"
   },
   "0f207e529ce2": {
     "score": 84,
@@ -3857,11 +3857,11 @@
     "scored_at": "2026-11-21T10:07:44.700155+00:00"
   },
   "14b45c7d2501": {
-    "score": 78,
+    "score": 80,
     "category": "comedy",
     "filler": false,
-    "reason": "Mark Normand and Keith Robinson on New York comedy in Bert Kreischer's kitchen.",
-    "scored_at": "2026-11-30T05:42:46.889495+00:00"
+    "reason": "Mark Normand in Tom Segura-style kitchen hangout with Keith Robinson; New York comedy history and Patrice O'Neal talk.",
+    "scored_at": "2026-12-15T06:06:37.683443+00:00"
   },
   "12192696ee32": {
     "score": 30,
@@ -3913,18 +3913,18 @@
     "scored_at": "2026-12-09T06:00:26.302242+00:00"
   },
   "6568afdbba65": {
-    "score": 88,
-    "category": "ai",
-    "filler": false,
-    "reason": "Dylan Patel of SemiAnalysis on Jensen's exit, chip export policy and China; you liked the previous emergency pod.",
-    "scored_at": "2026-12-06T11:13:14.770869+00:00"
-  },
-  "57f47073da16": {
-    "score": 90,
+    "score": 82,
     "category": "geopolitics",
     "filler": false,
-    "reason": "Chris McGuire on Nvidia chips flowing to China via Singapore; ChinaTalk fits your AI and China interests.",
-    "scored_at": "2026-12-07T05:42:52.675525+00:00"
+    "reason": "Jordan Schneider and SemiAnalysis on Jensen's exit and chip export policy, a ChinaTalk topic you liked.",
+    "scored_at": "2026-12-15T06:06:37.683443+00:00"
+  },
+  "57f47073da16": {
+    "score": 80,
+    "category": "geopolitics",
+    "filler": false,
+    "reason": "CFR's Chris McGuire on Nvidia, chips and China export loopholes; sharp, specific expertise in a short episode.",
+    "scored_at": "2026-12-15T06:06:37.683443+00:00"
   },
   "0172956dca41": {
     "score": 55,
@@ -4249,11 +4249,11 @@
     "scored_at": "2026-11-30T05:42:46.889495+00:00"
   },
   "72702b08ab52": {
-    "score": 80,
+    "score": 79,
     "category": "comedy",
     "filler": false,
-    "reason": "Sam Tallent and Adam Ray with Mark Normand and Sam Morril; reliably funny.",
-    "scored_at": "2026-12-07T05:42:52.675525+00:00"
+    "reason": "Sam Tallent, whom you liked on Stavvy's World, joins Mark Normand and Sam Morril.",
+    "scored_at": "2026-12-15T06:06:37.683443+00:00"
   },
   "545a87f2d91f": {
     "score": 48,
@@ -4438,46 +4438,46 @@
     "scored_at": "2026-11-30T11:29:10.817696+00:00"
   },
   "e81544e2a97d": {
-    "score": 66,
+    "score": 68,
     "category": "ai",
     "filler": false,
-    "reason": "AI apparently cracking the Riemann hypothesis, plus what it means for mathematics, from The Economist.",
-    "scored_at": "2026-12-08T05:28:48.159149+00:00"
+    "reason": "AI apparently cracking the Riemann hypothesis, explained concisely by the Economist in a short slot.",
+    "scored_at": "2026-12-15T06:06:37.683443+00:00"
   },
   "29d62b1b0490": {
-    "score": 66,
+    "score": 68,
     "category": "ai",
     "filler": false,
-    "reason": "A compact Scott Galloway take on whether AI creates more jobs than it destroys.",
-    "scored_at": "2026-12-08T05:28:48.159149+00:00"
+    "reason": "Scott Galloway on whether AI creates more jobs than it destroys; short and on your AI-and-work theme.",
+    "scored_at": "2026-12-15T06:06:37.683443+00:00"
   },
   "e8a1f8e317c6": {
-    "score": 30,
+    "score": 55,
     "category": "comedy",
     "filler": false,
-    "reason": "Bad Friends holiday hangout with no tie to your interests.",
-    "scored_at": "2026-12-08T05:28:48.159149+00:00"
+    "reason": "Bad Friends Friendsgiving with Andrew Santino; casual hang comedy, not much depth.",
+    "scored_at": "2026-12-15T06:06:37.683443+00:00"
   },
   "447ef6b71442": {
-    "score": 86,
+    "score": 84,
     "category": "ai",
     "filler": false,
-    "reason": "Afra Wang on Chinese AI enthusiasm and what it means for China's economy, mixing AI and China.",
-    "scored_at": "2026-12-08T05:28:48.159149+00:00"
+    "reason": "Afra Wang on China's AI enthusiasm and vibecoders; combines AI, China and the economy on Odd Lots.",
+    "scored_at": "2026-12-15T06:06:37.683443+00:00"
   },
   "0fbd3206fb1f": {
-    "score": 50,
+    "score": 58,
     "category": "comedy",
     "filler": false,
-    "reason": "Ann Wilson on Club Random is mostly rock and music talk, so it's a weaker fit.",
-    "scored_at": "2026-12-08T05:28:48.159149+00:00"
+    "reason": "Bill Maher and Ann Wilson on rock and music nerdery; a fun format, but a music guest.",
+    "scored_at": "2026-12-15T06:06:37.683443+00:00"
   },
   "6d8a51be2c86": {
-    "score": 74,
+    "score": 76,
     "category": "business",
     "filler": false,
-    "reason": "Steve Eisman on whether the AI boom ends in a crash, with real market depth.",
-    "scored_at": "2026-12-08T05:28:48.159149+00:00"
+    "reason": "Steve Eisman on the AI boom, bubbles and the next financial crisis; a sharp, specialized guest.",
+    "scored_at": "2026-12-15T06:06:37.683443+00:00"
   },
   "748017364967": {
     "score": 45,
@@ -5208,11 +5208,11 @@
     "scored_at": "2026-12-06T05:27:38.017221+00:00"
   },
   "4227ac2ee4e4": {
-    "score": 80,
-    "category": "geopolitics",
+    "score": 71,
+    "category": "history",
     "filler": false,
-    "reason": "Historian Tonio Andrade on why China lost the gunpowder age; strong great-power history and ChinaTalk fit.",
-    "scored_at": "2026-12-06T05:27:38.017221+00:00"
+    "reason": "Historian Tonio Andrade on why China lost the Gunpowder Age; deep expertise and great-power themes.",
+    "scored_at": "2026-12-15T06:06:37.683443+00:00"
   },
   "71a9727df73e": {
     "score": 45,
@@ -5537,32 +5537,32 @@
     "scored_at": "2026-11-30T11:29:10.817696+00:00"
   },
   "101fcff83884": {
-    "score": 35,
+    "score": 45,
     "category": "news",
     "filler": false,
-    "reason": "A well-made Economist briefing on Spain's election, but regional news.",
-    "scored_at": "2026-12-08T05:28:48.159149+00:00"
+    "reason": "A regular Economist news roundup on Spain's election, not a major event explained in depth.",
+    "scored_at": "2026-12-15T06:06:37.683443+00:00"
   },
   "19171a031c2c": {
-    "score": 30,
+    "score": 62,
     "category": "comedy",
     "filler": false,
-    "reason": "Bad Friends banter about Bobby Lee and GTA, and you passed on Bobby Lee before.",
-    "scored_at": "2026-12-08T05:28:48.159149+00:00"
+    "reason": "Andrew Santino and Bobby Lee riffing on GTA VI; loose, but Santino is a favorite.",
+    "scored_at": "2026-12-15T06:06:37.683443+00:00"
   },
   "a5b935adee90": {
-    "score": 79,
+    "score": 82,
     "category": "geopolitics",
     "filler": false,
-    "reason": "Louis-Vincent Gave on US-China relations after Nvidia's CEO fight, squarely in Odd Lots territory you asked for.",
-    "scored_at": "2026-12-08T05:28:48.159149+00:00"
+    "reason": "Louis-Vincent Gave on US-China relations after Jensen Huang's reinstatement; Odd Lots, which you asked for, with a sharp guest.",
+    "scored_at": "2026-12-15T06:06:37.683443+00:00"
   },
   "37fb25e40930": {
-    "score": 82,
+    "score": 80,
     "category": "comedy",
     "filler": false,
-    "reason": "Jim Norton on Club Random, a comedian-driven ideas conversation in the vein of your starred episodes.",
-    "scored_at": "2026-12-08T05:28:48.159149+00:00"
+    "reason": "Jim Norton with Bill Maher on Club Random, comedians talking ideas, the format you've starred.",
+    "scored_at": "2026-12-15T06:06:37.683443+00:00"
   },
   "25f6e7a9fb06": {
     "score": 76,
@@ -6440,25 +6440,25 @@
     "scored_at": "2026-12-13T06:33:53.545200+00:00"
   },
   "79dfb629e518": {
-    "score": 82,
+    "score": 80,
     "category": "business",
     "filler": false,
-    "reason": "JPMorgan's Michael Cembalest on AI-fueled debt and crash risk; deep expert, strong AI-business fit, but long.",
-    "scored_at": "2026-12-06T05:27:38.017221+00:00"
+    "reason": "JPMorgan's Michael Cembalest on the debt behind the AI boom and crash risk; a strong, specific guest.",
+    "scored_at": "2026-12-15T06:06:37.683443+00:00"
   },
   "53119cbd430f": {
-    "score": 62,
+    "score": 70,
     "category": "comedy",
     "filler": false,
-    "reason": "Michael Che on music he loves; lighter and off-ideas, but a favorite comedian in a relaxed chat.",
-    "scored_at": "2026-12-06T05:27:38.017221+00:00"
+    "reason": "Michael Che, whom you've starred, on music and Stevie Wonder in a relaxed conversation.",
+    "scored_at": "2026-12-15T06:06:37.683443+00:00"
   },
   "548d449055cc": {
-    "score": 66,
+    "score": 76,
     "category": "comedy",
     "filler": false,
-    "reason": "Michael Che on SNL and stand-up with Chris Distefano; solid but mostly promo-style comedy chat.",
-    "scored_at": "2026-12-06T05:27:38.017221+00:00"
+    "reason": "Michael Che on SNL, his career and growing up in New York; a favorite comedian in a long, candid talk.",
+    "scored_at": "2026-12-15T06:06:37.683443+00:00"
   },
   "2dc6d8f26438": {
     "score": 58,
@@ -6482,11 +6482,11 @@
     "scored_at": "2026-12-13T11:40:59.459010+00:00"
   },
   "62ad58a2b800": {
-    "score": 82,
+    "score": 70,
     "category": "geopolitics",
     "filler": false,
-    "reason": "Covers Jensen's testimony, AI hacking and national security with Jordan Schneider; fits your AI and China interests.",
-    "scored_at": "2026-12-06T11:13:14.770869+00:00"
+    "reason": "WarTalk on AI-driven hacking and the Nvidia fight over chips, with Jordan Schneider's ChinaTalk crew.",
+    "scored_at": "2026-12-15T06:06:37.683443+00:00"
   },
   "d3f32f7ef993": {
     "score": 72,
@@ -6671,39 +6671,39 @@
     "scored_at": "2026-12-07T11:28:13.355423+00:00"
   },
   "574df0fc0905": {
-    "score": 55,
-    "category": "business",
-    "filler": false,
-    "reason": "Covers CoreWeave's funding and the AI infrastructure debt squeeze, a useful business angle, though a lighter show.",
-    "scored_at": "2026-12-08T05:28:48.159149+00:00"
-  },
-  "7bc3075aabeb": {
-    "score": 76,
+    "score": 62,
     "category": "ai",
     "filler": false,
-    "reason": "A short, sharp Journal explainer on AI threatening encryption and bitcoin, in a show you've starred.",
-    "scored_at": "2026-12-08T05:28:48.159149+00:00"
+    "reason": "CoreWeave's funding and the AI infrastructure debt squeeze; relevant to AI business, though a stock-picking format.",
+    "scored_at": "2026-12-15T06:06:37.683443+00:00"
+  },
+  "7bc3075aabeb": {
+    "score": 74,
+    "category": "ai",
+    "filler": false,
+    "reason": "Short, timely look at whether AI could break encryption and crypto, in the vein of your Moxie Marlinspike pick.",
+    "scored_at": "2026-12-15T06:06:37.683443+00:00"
   },
   "97b78883a283": {
-    "score": 42,
+    "score": 38,
     "category": "comedy",
     "filler": false,
-    "reason": "Fun comedy hangout, but not with comedians from your core list.",
-    "scored_at": "2026-12-08T05:28:48.159149+00:00"
+    "reason": "Bert and Tom banter outside your favorite comedians, with gambling stories and not much substance.",
+    "scored_at": "2026-12-15T06:06:37.683443+00:00"
   },
   "e93878ffc49c": {
-    "score": 35,
+    "score": 70,
     "category": "comedy",
     "filler": false,
-    "reason": "Raucous comedy hangout, but not from your list of comedians.",
-    "scored_at": "2026-12-08T05:28:48.159149+00:00"
+    "reason": "Mark Normand and Joe List doing their usual loose Tuesday hang.",
+    "scored_at": "2026-12-15T06:06:37.683443+00:00"
   },
   "85693a5d855b": {
     "score": 55,
     "category": "business",
     "filler": false,
-    "reason": "Forecasting and profitability frameworks on KPI Fireside, though aimed at agencies rather than systems thinking.",
-    "scored_at": "2026-12-08T05:28:48.159149+00:00"
+    "reason": "Marcel Petitpas's profitability forecasting framework; useful, but narrowly about agencies and service businesses.",
+    "scored_at": "2026-12-15T06:06:37.683443+00:00"
   },
   "eb4a8a835428": {
     "score": 58,
@@ -7922,5 +7922,96 @@
     "filler": false,
     "reason": "Bill Maher and Kid Rock on faith and redemption, a ideas-driven Club Random conversation.",
     "scored_at": "2026-12-14T12:10:38.058808+00:00"
+  },
+  "4b3a020c65c5": {
+    "score": 66,
+    "category": "ai",
+    "filler": false,
+    "reason": "Anthropic's post-IPO lockup expiry, covered by Motley Fool's team; a fit for your AI-companies interest, if a light take.",
+    "scored_at": "2026-12-15T06:06:37.683443+00:00"
+  },
+  "49afef7ac967": {
+    "score": 60,
+    "category": "business",
+    "filler": false,
+    "reason": "Kyla Scanlon gives a sharp economic explainer on Gen Z and the future of work, in a short slot.",
+    "scored_at": "2026-12-15T06:06:37.683443+00:00"
+  },
+  "e9ca1924754c": {
+    "score": 40,
+    "category": "comedy",
+    "filler": false,
+    "reason": "Big comedy show, but not one of your core comedians and a fairly goofy topic.",
+    "scored_at": "2026-12-15T06:06:37.683443+00:00"
+  },
+  "21ece42ac8f3": {
+    "score": 74,
+    "category": "comedy",
+    "filler": false,
+    "reason": "Mark Normand and Joe List riff on the Dane Cook documentary, right in your comedian wheelhouse.",
+    "scored_at": "2026-12-15T06:06:37.683443+00:00"
+  },
+  "59596aea63c8": {
+    "score": 66,
+    "category": "systems",
+    "filler": false,
+    "reason": "KPI Fireside on what constrains growth, a constraints angle close to your starred Theory of Constraints episode.",
+    "scored_at": "2026-12-15T06:06:37.683443+00:00"
+  },
+  "d3325173f526": {
+    "score": 82,
+    "category": "business",
+    "filler": false,
+    "reason": "Ron Johnson on building the Apple Store with Steve Jobs; an operator with unusual depth, on a show you've starred.",
+    "scored_at": "2026-12-15T06:06:37.683443+00:00"
+  },
+  "dd21da3367f1": {
+    "score": 66,
+    "category": "comedy",
+    "filler": false,
+    "reason": "Mark Normand's short All Over The Road, a Patreon-led episode; quick comedy for chores.",
+    "scored_at": "2026-12-15T06:06:37.683443+00:00"
+  },
+  "a1b87f30965b": {
+    "score": 52,
+    "category": "geopolitics",
+    "filler": false,
+    "reason": "A summary of Dan Wang's Breakneck; the topic is right, but a book digest is thinner than hearing Wang himself.",
+    "scored_at": "2026-12-15T06:06:37.683443+00:00"
+  },
+  "4150d681604b": {
+    "score": 74,
+    "category": "healthcare",
+    "filler": false,
+    "reason": "Health lawyer Kathy Roe on state healthcare AI regulation and liability; directly on your AI-in-healthcare work.",
+    "scored_at": "2026-12-15T06:06:37.683443+00:00"
+  },
+  "a206abe6d8f9": {
+    "score": 70,
+    "category": "ai",
+    "filler": false,
+    "reason": "Covers Dario Amodei as TIME's Person of the Year and the superintelligence race; a fit for Anthropic interest, if hype-leaning.",
+    "scored_at": "2026-12-15T06:06:37.683443+00:00"
+  },
+  "66189eb016f2": {
+    "score": 12,
+    "category": "business",
+    "filler": false,
+    "reason": "Generic leadership advice on hard conversations; nothing on AI or health systems despite the explore tag.",
+    "scored_at": "2026-12-15T06:06:37.683443+00:00"
+  },
+  "152cc66701b5": {
+    "score": 84,
+    "category": "geopolitics",
+    "filler": false,
+    "reason": "Colin Kahl on how AI and cheap drones reshape war, with Jordan Schneider's sharp ChinaTalk crew.",
+    "scored_at": "2026-12-15T06:06:37.683443+00:00"
+  },
+  "0ecd4a3e07c4": {
+    "score": 55,
+    "category": "comedy",
+    "filler": false,
+    "reason": "Sam Tallent's Chubby Behemoth, from the Stavvy's World circle. Fun but a looser, lower-priority comedy hang.",
+    "scored_at": "2026-12-15T06:06:37.683443+00:00"
   }
 }
