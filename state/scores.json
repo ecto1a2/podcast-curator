@@ -4508,11 +4508,11 @@
     "scored_at": "2026-12-01T06:43:16.856747+00:00"
   },
   "79da4a51929c": {
-    "score": 30,
+    "score": 45,
     "category": "comedy",
     "filler": false,
-    "reason": "Tuesdays with Stories is comedy, but not your comedians and mostly banter.",
-    "scored_at": "2026-12-08T11:22:23.101390+00:00"
+    "reason": "Comedy hangout show; not one of your listed comedians.",
+    "scored_at": "2026-12-15T11:57:06.003237+00:00"
   },
   "beb8d9e227a1": {
     "score": 80,
@@ -4522,18 +4522,18 @@
     "scored_at": "2026-12-01T06:43:16.856747+00:00"
   },
   "ba17ab15dfb7": {
-    "score": 60,
+    "score": 62,
     "category": "business",
-    "filler": false,
-    "reason": "Adam Grant on Nvidia and accountability is a short, sharp preview, though only a preview.",
-    "scored_at": "2026-12-08T11:22:23.101390+00:00"
+    "filler": true,
+    "reason": "A preview clip of a later full episode; Adam Grant on Nvidia accountability, but short and partial.",
+    "scored_at": "2026-12-15T11:57:06.003237+00:00"
   },
   "abdec3fbe54b": {
-    "score": 74,
+    "score": 79,
     "category": "ai",
     "filler": false,
-    "reason": "Evan Lunt on building an AI Center of Excellence at a global firm. Practical AI-and-work strategy.",
-    "scored_at": "2026-12-08T11:22:23.101390+00:00"
+    "reason": "Evan Lunt on building an AI Center of Excellence at a global manufacturer; practical AI-and-work strategy for you.",
+    "scored_at": "2026-12-15T11:57:06.003237+00:00"
   },
   "8d7f18f80f78": {
     "score": 72,
@@ -4557,11 +4557,11 @@
     "scored_at": "2026-11-24T02:55:50.323005+00:00"
   },
   "aaf5d00b6cbf": {
-    "score": 55,
+    "score": 66,
     "category": "geopolitics",
     "filler": false,
-    "reason": "Hoover mailbag with a Jensen Huang return segment. It's broad and less focused than you like.",
-    "scored_at": "2026-12-08T11:22:23.101390+00:00"
+    "reason": "Hoover's GoodFellows mailbag touching Jensen Huang's return and wartime resilience; informed hosts, but a loose format.",
+    "scored_at": "2026-12-15T11:57:06.003237+00:00"
   },
   "808440d33aa6": {
     "score": 42,
@@ -5600,25 +5600,25 @@
     "scored_at": "2026-12-08T11:22:23.101390+00:00"
   },
   "f38eb3f9aa6a": {
-    "score": 35,
+    "score": 52,
     "category": "comedy",
     "filler": false,
-    "reason": "Live comedy with Sal Vulcano and Jim Norton, but the audio is poor and they're not your comedians.",
-    "scored_at": "2026-12-08T11:22:23.101390+00:00"
+    "reason": "Live comedy show with Sal Vulcano and Jim Norton; the audio is flawed and the hosts aren't on your list.",
+    "scored_at": "2026-12-15T11:57:06.003237+00:00"
   },
   "9f4820123633": {
-    "score": 72,
+    "score": 78,
     "category": "systems",
     "filler": false,
-    "reason": "Séamus Maguire on finding facts before root cause matches your starred KPI Fireside and better-questions interest.",
-    "scored_at": "2026-12-08T11:22:23.101390+00:00"
+    "reason": "Séamus Maguire on finding facts before fixing problems; matches your starred KPI Fireside and asking-better-questions interests.",
+    "scored_at": "2026-12-15T11:57:06.003237+00:00"
   },
   "27f37b23dde0": {
-    "score": 45,
+    "score": 60,
     "category": "business",
     "filler": false,
-    "reason": "Listener Q&A on big tech and GLP-1s. You said you get enough Prof G and markets.",
-    "scored_at": "2026-12-08T11:22:23.101390+00:00"
+    "reason": "Q&A on Big Tech stocks and GLP-1s' economic effect; short, but you've asked for less Prof G.",
+    "scored_at": "2026-12-15T11:57:06.003237+00:00"
   },
   "2d805545ecf4": {
     "score": 30,
@@ -6762,25 +6762,25 @@
     "scored_at": "2026-12-08T05:28:48.159149+00:00"
   },
   "ded737d5261d": {
-    "score": 30,
+    "score": 35,
     "category": "news",
     "filler": false,
-    "reason": "Daily headline roundup with no major event explained in depth, so it's a skip this week.",
-    "scored_at": "2026-12-08T11:22:23.101390+00:00"
+    "reason": "Daily headline roundup on domestic politics, which you don't want unless something major happened.",
+    "scored_at": "2026-12-15T11:57:06.003237+00:00"
   },
   "ff3e6d841115": {
-    "score": 80,
+    "score": 84,
     "category": "business",
     "filler": false,
-    "reason": "Lina Khan on the Nvidia scandal, private equity in youth sports and power, with Pablo Torre's sharp angle.",
-    "scored_at": "2026-12-08T11:22:23.101390+00:00"
+    "reason": "Lina Khan on the Nvidia fallout, private equity in youth sports and capitalism; sharp, business-and-sports-corruption angle.",
+    "scored_at": "2026-12-15T11:57:06.003237+00:00"
   },
   "d6007997f61e": {
-    "score": 66,
+    "score": 70,
     "category": "business",
     "filler": false,
-    "reason": "Ed Zitron on Nvidia's late filing fits your AI interest, but you're getting plenty of markets content.",
-    "scored_at": "2026-12-08T11:22:23.101390+00:00"
+    "reason": "Ed Zitron on Nvidia's delayed filing and AI bubble risk; relevant, though you've asked for less Prof G.",
+    "scored_at": "2026-12-15T11:57:06.003237+00:00"
   },
   "a18f27125a1c": {
     "score": 78,
@@ -6790,39 +6790,39 @@
     "scored_at": "2026-12-08T11:22:23.101390+00:00"
   },
   "876174b80407": {
-    "score": 25,
+    "score": 30,
     "category": "other",
     "filler": false,
-    "reason": "Fitness trends roundup is off your topics.",
-    "scored_at": "2026-12-08T11:22:23.101390+00:00"
+    "reason": "Fitness-trend grab bag; not a topic you follow.",
+    "scored_at": "2026-12-15T11:57:06.003237+00:00"
   },
   "8f3f75a7ab75": {
-    "score": 28,
+    "score": 25,
     "category": "news",
     "filler": false,
-    "reason": "Partisan political chatter and a daily news roundup, not a major event explained.",
-    "scored_at": "2026-12-08T11:22:23.101390+00:00"
+    "reason": "Partisan political commentary about AOC and Schumer; not a fit.",
+    "scored_at": "2026-12-15T11:57:06.003237+00:00"
   },
   "de187e149068": {
-    "score": 80,
+    "score": 82,
     "category": "geopolitics",
     "filler": false,
-    "reason": "Short Economist episode on China's manufacturing dominance, plus Anthropic's IPO fallout. Good for a chore.",
-    "scored_at": "2026-12-08T11:22:23.101390+00:00"
+    "reason": "Economist on how democracies can out-make China, plus Anthropic's IPO windfall; fits your China and AI interests.",
+    "scored_at": "2026-12-15T11:57:06.003237+00:00"
   },
   "d321d1e39188": {
     "score": 74,
     "category": "big_ideas",
     "filler": false,
-    "reason": "Ross Douthat is a sharp guest on Trump, birth rates and who controls AI.",
-    "scored_at": "2026-12-08T11:22:23.101390+00:00"
+    "reason": "Ross Douthat on Trump's remaking of the right, birth rates and who controls AI; a thoughtful guest.",
+    "scored_at": "2026-12-15T11:57:06.003237+00:00"
   },
   "0946b01b4442": {
-    "score": 58,
+    "score": 40,
     "category": "parenting",
     "filler": false,
-    "reason": "Dr. Becky with Mark Rober on kids and resilience. Fits your occasional parenting slot.",
-    "scored_at": "2026-12-08T11:22:23.101390+00:00"
+    "reason": "Mark Rober with Dr. Becky on creativity and risk; fun, but only loosely tied to your interests.",
+    "scored_at": "2026-12-15T11:57:06.003237+00:00"
   },
   "1311bc3a10fe": {
     "score": 55,
@@ -8013,5 +8013,68 @@
     "filler": false,
     "reason": "Sam Tallent's Chubby Behemoth, from the Stavvy's World circle. Fun but a looser, lower-priority comedy hang.",
     "scored_at": "2026-12-15T06:06:37.683443+00:00"
+  },
+  "6bbe0ad44574": {
+    "score": 55,
+    "category": "news",
+    "filler": false,
+    "reason": "Short daily roundup, but the Trump-Xi G20 meeting touches your China interest; otherwise a headline digest.",
+    "scored_at": "2026-12-15T11:57:06.003237+00:00"
+  },
+  "1a18af6e030f": {
+    "score": 72,
+    "category": "sports",
+    "filler": false,
+    "reason": "Pablo Torre with David Letterman on sports media and locker-room culture; a strong guest on a show you like.",
+    "scored_at": "2026-12-15T11:57:06.003237+00:00"
+  },
+  "39967ced7dab": {
+    "score": 80,
+    "category": "geopolitics",
+    "filler": false,
+    "reason": "Ian Bremmer on 2027 geopolitical risks and the G20, plus the Nvidia 10-Q legal angle.",
+    "scored_at": "2026-12-15T11:57:06.003237+00:00"
+  },
+  "414e34622c6c": {
+    "score": 22,
+    "category": "other",
+    "filler": false,
+    "reason": "Reading-habits self-help; outside your core topics.",
+    "scored_at": "2026-12-15T11:57:06.003237+00:00"
+  },
+  "431043cf6cf7": {
+    "score": 25,
+    "category": "news",
+    "filler": false,
+    "reason": "Partisan 2028 political chatter, not a big event explained well.",
+    "scored_at": "2026-12-15T11:57:06.003237+00:00"
+  },
+  "7a4ee1223efc": {
+    "score": 66,
+    "category": "geopolitics",
+    "filler": false,
+    "reason": "Economist briefing on an October 7th inquiry and Israel's new government; solid Middle East context in a short slot.",
+    "scored_at": "2026-12-15T11:57:06.003237+00:00"
+  },
+  "8475f5708516": {
+    "score": 38,
+    "category": "parenting",
+    "filler": false,
+    "reason": "Divorce lawyer James Sexton on marriage; relationship-themed but light and not a strong fit.",
+    "scored_at": "2026-12-15T11:57:06.003237+00:00"
+  },
+  "c46773ab67a7": {
+    "score": 42,
+    "category": "parenting",
+    "filler": false,
+    "reason": "Dr. Becky is a favorite, but this one with Heather Gay centers on 'good girl' upbringing, so less relevant.",
+    "scored_at": "2026-12-15T11:57:06.003237+00:00"
+  },
+  "7bf9121d829b": {
+    "score": 28,
+    "category": "history",
+    "filler": false,
+    "reason": "Historical Jesus evidence; off your topics and at 137 minutes it runs past your cap.",
+    "scored_at": "2026-12-15T11:57:06.003237+00:00"
   }
 }
