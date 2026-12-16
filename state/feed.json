@@ -298,6 +298,29 @@
       "explore_reason": "STAT's weekly health policy and biotech show, which you requested",
       "added_at": "2026-12-15T06:06:37.683443+00:00",
       "kind": "discovery"
+    },
+    {
+      "id": "ed1441cf357b",
+      "show": "Pablo Torre Finds Out",
+      "title": "Tiger, Phil, Trump and the $7 Billion Saudi Fail: A Scandalous Golf Autopsy, with Alan Shipnuck",
+      "audio_url": "https://sphinx.acast.com/p/open/s/68b1d0ea993d10acb9c3fe4f/e/6b19b6162956584e9c1a1e29/media.mp3",
+      "audio_type": "audio/mpeg",
+      "published": "2026-12-10T10:00:00+00:00",
+      "minutes": 36,
+      "description": "LIV Golf is dead, but the stench remains: What do bankruptcy filings reveal about a sportswashing vanity project that collided with Donald Trump, the Iran war and a worldwide country club full of egos? Have we reached the end game for Tiger Woods? And will we ever see Phil Mickelson play again? • \"LIV Long and Prosper: Dispatches from the End of an Era\" (Alan Shipnuck) • Read Alan Shipnuck's books: \"Rory\" + \"Phil\" + \"LIV and Let Die\" Previously on PTFO: • It's the End of LIV Golf as We Knew It (and Trump Feels Fine) • Uncovering Phil Mickelson's Misconduct Allegations (Pablo Torre Finds Out is",
+      "link": "https://shows.acast.com/pablo-torre-finds-out/episodes/tiger-phil-trump-and-the-7-billion-saudi-fail-a-scandalous-g",
+      "guid": "6b19b6162956584e9c1a1e29",
+      "image": "https://assets.pippa.io/shows/68b1d0ea993d10acb9c3fe4f/1796847139132-499ca5e6-fbf2-4b01-a716-f8beb0ceb289.jpeg",
+      "source": "subscribed",
+      "score": 88,
+      "category": "sports",
+      "reason": "Alan Shipnuck on LIV Golf's collapse and Saudi sportswashing, the business and corruption side of sports in 36 minutes.",
+      "buzz": null,
+      "buzz_note": null,
+      "explore_term": null,
+      "explore_reason": null,
+      "added_at": "2026-12-16T11:08:18.811859+00:00",
+      "kind": "discovery"
     }
   ],
   "history": [
@@ -764,6 +787,19 @@
       "added_at": "2026-12-15T06:06:37.683443+00:00",
       "removed_at": null,
       "explore_term": "The Readout Loud"
+    },
+    {
+      "id": "ed1441cf357b",
+      "show": "Pablo Torre Finds Out",
+      "title": "Tiger, Phil, Trump and the $7 Billion Saudi Fail: A Scandalous Golf Autopsy, with Alan Shipnuck",
+      "source": "subscribed",
+      "category": "sports",
+      "score": 88,
+      "minutes": 36,
+      "kind": "discovery",
+      "added_at": "2026-12-16T11:08:18.811859+00:00",
+      "removed_at": null,
+      "explore_term": null
     }
   ]
 }

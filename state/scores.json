@@ -4599,53 +4599,53 @@
     "scored_at": "2026-12-01T12:35:18.526676+00:00"
   },
   "ea1b0e971aba": {
+    "score": 50,
+    "category": "news",
+    "filler": false,
+    "reason": "Jensen's return is covered, but this episode is dated and you've had plenty of that story.",
+    "scored_at": "2026-12-16T11:08:18.811859+00:00"
+  },
+  "52596c256731": {
+    "score": 78,
+    "category": "business",
+    "filler": false,
+    "reason": "Bing Gordon on Bezos's board and early Amazon Prime; a deep operator interview on a show you love.",
+    "scored_at": "2026-12-16T11:08:18.811859+00:00"
+  },
+  "0528a456c4db": {
+    "score": 22,
+    "category": "other",
+    "filler": false,
+    "reason": "Elf movie-making chat is pop culture off your topics.",
+    "scored_at": "2026-12-16T11:08:18.811859+00:00"
+  },
+  "2baa1ee07ee3": {
     "score": 35,
     "category": "news",
     "filler": false,
-    "reason": "Older Economist daily briefing on Huang's return, now stale.",
-    "scored_at": "2026-12-09T06:00:26.302242+00:00"
-  },
-  "52596c256731": {
-    "score": 62,
-    "category": "business",
-    "filler": false,
-    "reason": "Bing Gordon on early Amazon board meetings and Bezos, a strong operator conversation.",
-    "scored_at": "2026-12-09T06:00:26.302242+00:00"
-  },
-  "0528a456c4db": {
-    "score": 15,
-    "category": "other",
-    "filler": false,
-    "reason": "Christmas movie nostalgia about Elf, off your topics.",
-    "scored_at": "2026-12-09T06:00:26.302242+00:00"
-  },
-  "2baa1ee07ee3": {
-    "score": 22,
-    "category": "news",
-    "filler": false,
-    "reason": "Long partisan politics podcast, only partly touching Nvidia.",
-    "scored_at": "2026-12-09T06:00:26.302242+00:00"
+    "reason": "Long partisan politics podcast; you've already seen plenty on Nvidia's Jensen Huang story.",
+    "scored_at": "2026-12-16T11:08:18.811859+00:00"
   },
   "5dab9aeeb8d7": {
     "score": 50,
     "category": "big_ideas",
     "filler": false,
-    "reason": "Daniel Cox on the gender divide and young men's isolation, loosely tied to your interest in men and boys.",
-    "scored_at": "2026-12-09T06:00:26.302242+00:00"
+    "reason": "Daniel Cox on young men and dating is interesting, but only loosely tied to your core topics.",
+    "scored_at": "2026-12-16T11:08:18.811859+00:00"
   },
   "c983acb8f931": {
-    "score": 68,
+    "score": 72,
     "category": "business",
     "filler": false,
-    "reason": "Odd Lots on Huang's return and the AI trade, tight specialist market analysis.",
-    "scored_at": "2026-12-09T06:00:26.302242+00:00"
+    "reason": "Odd Lots on Jensen Huang's return and the AI trade; strong on markets, though somewhat dated.",
+    "scored_at": "2026-12-16T11:08:18.811859+00:00"
   },
   "a0bb620d13c4": {
-    "score": 38,
+    "score": 42,
     "category": "parenting",
     "filler": false,
-    "reason": "Holiday listener Q&A with Dr. Becky, a lightweight episode.",
-    "scored_at": "2026-12-09T06:00:26.302242+00:00"
+    "reason": "Short holiday Q&A from Dr. Becky; useful but low priority for parenting.",
+    "scored_at": "2026-12-16T11:08:18.811859+00:00"
   },
   "94701a0e8a3e": {
     "score": 88,
@@ -5656,53 +5656,53 @@
     "scored_at": "2026-12-09T06:00:26.302242+00:00"
   },
   "e4505c7b81d6": {
-    "score": 60,
+    "score": 66,
     "category": "systems",
     "filler": false,
-    "reason": "Stanford's Nir Halevy on diagnosing and fixing hierarchies, a useful systems-thinking lens on organizations.",
-    "scored_at": "2026-12-09T06:00:26.302242+00:00"
+    "reason": "Stanford's Nir Halevy on diagnosing and fixing hierarchies; a systems-thinking angle in a short HBR episode.",
+    "scored_at": "2026-12-16T11:08:18.811859+00:00"
   },
   "9ab563ab970f": {
-    "score": 50,
+    "score": 58,
     "category": "business",
     "filler": false,
-    "reason": "David Ogilvy's persuasion lessons, a decent business episode on the Knowledge Project, but not core.",
-    "scored_at": "2026-12-09T06:00:26.302242+00:00"
+    "reason": "Ogilvy persuasion lessons on a show you like, but the topic is only loosely on interest.",
+    "scored_at": "2026-12-16T11:08:18.811859+00:00"
   },
   "4f16a3a11dc7": {
-    "score": 42,
+    "score": 52,
     "category": "parenting",
     "filler": false,
-    "reason": "Systems and habits for family life, but a generic self-help take.",
-    "scored_at": "2026-12-09T06:00:26.302242+00:00"
+    "reason": "Family systems and habits blends systems thinking with parenting, though the show is less your style.",
+    "scored_at": "2026-12-16T11:08:18.811859+00:00"
   },
   "9845462f3c29": {
-    "score": 22,
+    "score": 35,
     "category": "news",
     "filler": false,
-    "reason": "Partisan 2028 politics chatter, not a topic you follow.",
-    "scored_at": "2026-12-09T06:00:26.302242+00:00"
+    "reason": "Partisan 2028 politics chatter; the Jensen Huang mention doesn't carry the episode.",
+    "scored_at": "2026-12-16T11:08:18.811859+00:00"
   },
   "8934be7d5610": {
-    "score": 55,
-    "category": "news",
-    "filler": false,
-    "reason": "Short Economist briefing on Jensen Huang facing Congress over chip smuggling and national security.",
-    "scored_at": "2026-12-09T06:00:26.302242+00:00"
-  },
-  "a9c2f7e96c68": {
-    "score": 62,
+    "score": 68,
     "category": "ai",
     "filler": false,
-    "reason": "Adam Grant on AI and cheating, plus what Huang's return means at Nvidia.",
-    "scored_at": "2026-12-09T06:00:26.302242+00:00"
+    "reason": "Quick Economist briefing on Jensen Huang facing Congress over chip smuggling; relevant to AI and China.",
+    "scored_at": "2026-12-16T11:08:18.811859+00:00"
+  },
+  "a9c2f7e96c68": {
+    "score": 66,
+    "category": "ai",
+    "filler": false,
+    "reason": "Adam Grant on AI and cheating plus Jensen's return; a strong guest on AI and work.",
+    "scored_at": "2026-12-16T11:08:18.811859+00:00"
   },
   "a2b4ad6b39f9": {
-    "score": 55,
+    "score": 56,
     "category": "parenting",
     "filler": false,
-    "reason": "Jonathan Haidt with Dr. Becky on phone-based childhood, though it's a revisit.",
-    "scored_at": "2026-12-09T06:00:26.302242+00:00"
+    "reason": "Jonathan Haidt with Dr. Becky is a strong pairing, but it's a revisit and parenting is occasional.",
+    "scored_at": "2026-12-16T11:08:18.811859+00:00"
   },
   "4bd2cda95998": {
     "score": 72,
@@ -6842,8 +6842,8 @@
     "score": 55,
     "category": "history",
     "filler": false,
-    "reason": "Strong narrative history with Andrew Preston on Vietnam, though history is only an occasional interest.",
-    "scored_at": "2026-12-09T06:00:26.302242+00:00"
+    "reason": "Narrative history of Vietnam with Andrew Preston is strong, but history is only an occasional topic.",
+    "scored_at": "2026-12-16T11:08:18.811859+00:00"
   },
   "6dd593fe9a5e": {
     "score": 50,
@@ -6856,22 +6856,22 @@
     "score": 45,
     "category": "business",
     "filler": false,
-    "reason": "SpaceX/Tesla merger and AI safety talk, but a retail-investing show with little depth.",
-    "scored_at": "2026-12-09T06:00:26.302242+00:00"
+    "reason": "Stock-picking show touching SpaceX/Tesla and AI safety; light depth compared with your usual picks.",
+    "scored_at": "2026-12-16T11:08:18.811859+00:00"
   },
   "269ad8a923b2": {
-    "score": 52,
+    "score": 58,
     "category": "business",
     "filler": false,
-    "reason": "Short, well-reported corporate fight over Wendy's between Peltz and its CEO, a solid company story.",
-    "scored_at": "2026-12-09T06:00:26.302242+00:00"
+    "reason": "Short, tight WSJ company story on the Peltz-Wendy's fight; good business fit but not an AI topic.",
+    "scored_at": "2026-12-16T11:08:18.811859+00:00"
   },
   "d169c90a6353": {
-    "score": 84,
+    "score": 85,
     "category": "business",
     "filler": false,
-    "reason": "Morris Chang on building TSMC, the chip company at the center of AI and China.",
-    "scored_at": "2026-12-09T06:00:26.302242+00:00"
+    "reason": "TSMC founder Morris Chang on building the company AI and great-power strategy depend on; rare, deep interview.",
+    "scored_at": "2026-12-16T11:08:18.811859+00:00"
   },
   "f0ae8f3b0a27": {
     "score": 58,
@@ -6923,11 +6923,11 @@
     "scored_at": "2026-12-09T06:00:26.302242+00:00"
   },
   "e7b073cb494b": {
-    "score": 60,
+    "score": 66,
     "category": "comedy",
     "filler": false,
-    "reason": "Sam Tallent's own show; he's a Stavvy's World regular you enjoy, though not one of your core comedians.",
-    "scored_at": "2026-12-09T06:00:26.302242+00:00"
+    "reason": "Sam Tallent's comedy show, a guest you enjoyed on Stavvy's World; same comedy circle.",
+    "scored_at": "2026-12-16T11:08:18.811859+00:00"
   },
   "c0e0e8dbda7b": {
     "score": 58,
@@ -8202,5 +8202,75 @@
     "filler": false,
     "reason": "A Michael Lewis audiobook excerpt on DOGE and the US Institute of Peace showdown, a strong government story.",
     "scored_at": "2026-12-16T05:04:47.797561+00:00"
+  },
+  "d91262ae0d84": {
+    "score": 40,
+    "category": "news",
+    "filler": false,
+    "reason": "Daily headline roundup; includes a G20 AI-safeguards item, but it isn't a major event explained in depth.",
+    "scored_at": "2026-12-16T11:08:18.811859+00:00"
+  },
+  "740e82978b3f": {
+    "score": 80,
+    "category": "ai",
+    "filler": false,
+    "reason": "Paul Kedrosky on Nvidia's buy-now-pay-later financing and AI bubble signals fits your AI and markets interests.",
+    "scored_at": "2026-12-16T11:08:18.811859+00:00"
+  },
+  "2d95a9098494": {
+    "score": 42,
+    "category": "business",
+    "filler": false,
+    "reason": "Fun look at affiliate economics, but a consumer-shopping topic outside your core interests.",
+    "scored_at": "2026-12-16T11:08:18.811859+00:00"
+  },
+  "c0d507fecc67": {
+    "score": 45,
+    "category": "geopolitics",
+    "filler": false,
+    "reason": "G20, Ukraine and Israel politics with Goldsmith and Stewart, but it's a weekly news roundup.",
+    "scored_at": "2026-12-16T11:08:18.811859+00:00"
+  },
+  "8932faa4ae56": {
+    "score": 74,
+    "category": "geopolitics",
+    "filler": false,
+    "reason": "Economist's quick take on China's growth stall fits your China interest, following Meg Rithmire and Dan Wang.",
+    "scored_at": "2026-12-16T11:08:18.811859+00:00"
+  },
+  "6659a61d90bc": {
+    "score": 84,
+    "category": "ai",
+    "filler": false,
+    "reason": "Ex-NSA Rob Joyce on AI and cybersecurity; a deep expert on AI risk, like the Moxie episode you loved.",
+    "scored_at": "2026-12-16T11:08:18.811859+00:00"
+  },
+  "854c886e921f": {
+    "score": 28,
+    "category": "other",
+    "filler": true,
+    "reason": "Milk Street rerun from 2017, so no new content.",
+    "scored_at": "2026-12-16T11:08:18.811859+00:00"
+  },
+  "5e595ede7e90": {
+    "score": 55,
+    "category": "geopolitics",
+    "filler": false,
+    "reason": "AI export controls and China connect to your interests, but it's investor-oriented and shallow.",
+    "scored_at": "2026-12-16T11:08:18.811859+00:00"
+  },
+  "0fffc561d2d7": {
+    "score": 45,
+    "category": "ai",
+    "filler": false,
+    "reason": "Seven-minute tech recap with a Schneier crypto item and Anthropic news; thin but quick.",
+    "scored_at": "2026-12-16T11:08:18.811859+00:00"
+  },
+  "890312e4801c": {
+    "score": 30,
+    "category": "news",
+    "filler": false,
+    "reason": "Dated left-leaning news roundup with a Schneier segment; mostly off your topics.",
+    "scored_at": "2026-12-16T11:08:18.811859+00:00"
   }
 }
