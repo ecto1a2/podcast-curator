@@ -146,15 +146,6 @@
         "kept": false
       },
       {
-        "term": "Demis Hassabis",
-        "kind": "person",
-        "tier": 2,
-        "reason": "AI company leader; fits AI strategy and risk interest",
-        "added": "2026-12-09T06:00:26.302242+00:00",
-        "hits": 0,
-        "kept": false
-      },
-      {
         "term": "Tom Wainwright Narconomics",
         "kind": "person",
         "tier": 2,
@@ -191,15 +182,6 @@
         "kept": false
       },
       {
-        "term": "Bill Maher",
-        "kind": "person",
-        "tier": 2,
-        "reason": "Starred Club Random episode; comedian discussing ideas",
-        "added": "2026-12-09T06:00:26.302242+00:00",
-        "hits": 0,
-        "kept": false
-      },
-      {
         "term": "Sam Tallent",
         "kind": "person",
         "tier": 2,
@@ -207,13 +189,78 @@
         "added": "2026-12-09T06:00:26.302242+00:00",
         "hits": 0,
         "kept": false
+      },
+      {
+        "term": "Paul Christiano",
+        "kind": "person",
+        "tier": 2,
+        "reason": "Listener rated his Dwarkesh AI-risk interview very interesting",
+        "added": "2026-12-16T05:04:47.797561+00:00",
+        "hits": 0,
+        "kept": false
+      },
+      {
+        "term": "Isaac Kohane",
+        "kind": "person",
+        "tier": 2,
+        "reason": "Deep AI-in-medicine expert; fits healthcare AI interest and Topol circle",
+        "added": "2026-12-16T05:04:47.797561+00:00",
+        "hits": 0,
+        "kept": false
+      },
+      {
+        "term": "Bruce Schneier",
+        "kind": "person",
+        "tier": 2,
+        "reason": "Security and surveillance expert, like Moxie Marlinspike on Tyler",
+        "added": "2026-12-16T05:04:47.797561+00:00",
+        "hits": 0,
+        "kept": false
+      },
+      {
+        "term": "Michael Lewis",
+        "kind": "person",
+        "tier": 2,
+        "reason": "Government and systems storyteller; his Ground Truths episode was sent",
+        "added": "2026-12-16T05:04:47.797561+00:00",
+        "hits": 0,
+        "kept": false
+      },
+      {
+        "term": "Django Gold",
+        "kind": "person",
+        "tier": 2,
+        "reason": "Stavvy's World guest; listener loved that Patreon preview",
+        "added": "2026-12-16T05:04:47.797561+00:00",
+        "hits": 0,
+        "kept": false
+      },
+      {
+        "term": "Complexity podcast Santa Fe Institute",
+        "kind": "show",
+        "tier": 2,
+        "reason": "Systems thinking experts interviewed in depth, Tyler Cowen style",
+        "added": "2026-12-16T05:04:47.797561+00:00",
+        "hits": 0,
+        "kept": false
+      },
+      {
+        "term": "fentanyl precursor supply chain China",
+        "kind": "topic",
+        "tier": 3,
+        "reason": "Links drug trade economics to China and sanctions",
+        "added": "2026-12-16T05:04:47.797561+00:00",
+        "hits": 0,
+        "kept": false
       }
     ],
-    "last_run": "2026-12-09T06:00:26.302242+00:00",
+    "last_run": "2026-12-16T05:04:47.797561+00:00",
     "blocked": [
       "bobby lee",
       "dylan patel",
-      "nonzero with robert wright"
+      "nonzero with robert wright",
+      "demis hassabis",
+      "bill maher"
     ]
   },
   "feed_cache": {
@@ -860,13 +907,6 @@
   },
   "health": [
     {
-      "date": "2026-12-01T06:43:16.856747+00:00",
-      "claude_ok": true,
-      "sent": 1,
-      "failed_feeds": [],
-      "problem": null
-    },
-    {
       "date": "2026-12-01T12:35:18.526676+00:00",
       "claude_ok": true,
       "sent": 0,
@@ -1076,6 +1116,13 @@
       "sent": 0,
       "failed_feeds": [],
       "problem": null
+    },
+    {
+      "date": "2026-12-16T05:04:47.797561+00:00",
+      "claude_ok": true,
+      "sent": 0,
+      "failed_feeds": [],
+      "problem": null
     }
   ],
   "feedback": [
@@ -1121,6 +1168,34 @@
         "Conversations with Tyler: Dan Wang on What China and America Can Learn from Each Other"
       ],
       "comment": "Very interested in: We Might Be Drunk: Marc Maron w/ Mark Normand & Sam Morril - We Might Be Drunk Podcast; Conversations with Tyler: Dan Wang on What China and America Can Learn from Each Other. Somewhat interested in: Dwarkesh Podcast: What Robert Caro learned about power after studying it for 50 years; ChinaTalk: What's Broken About China's Economy + The Cost of Keeping China Out | Meg Rithmire; Tradeoffs: ‘We Can’t Afford All These Humans’: A Doctor's Take on AI in Health Care. Stop exploring: Dylan Patel; Nonzero with Robert Wright. Wants this new topic: Complex Systems with Patrick McKenzie: expert interviews on finance, fraud, and infrastructure, Tyler Cowen style.. Weekly volume: about right."
+    },
+    {
+      "comment_id": "body-6",
+      "date": "2026-12-16T05:04:47.797561+00:00",
+      "picks": [
+        "\"The Cognitive Revolution\": Spend the Lead on Safety: Biden AI Advisors Ben Buchanan & Tantum Collins on the Fate of the World",
+        "The Tim Dillon Show: Boomers, Waymos, and The Return of Jensen Huang",
+        "Whiskey Ginger with Andrew Santino: Sam Morril on Stand-Up, New York & His New Special | Whiskey Ginger",
+        "Club Random with Bill Maher: Sam Harris | Club Random with Bill Maher",
+        "Complex Systems with Patrick McKenzie (patio11): Why SoftBank paid me 17 yen to skip the air conditioning",
+        "Decoder with Nilay Patel: Meet the man who designed Anthropic’s wild corporate structure",
+        "Conversations with Tyler: Cass Sunstein on Liberalism and Rights in the Age of AI"
+      ],
+      "comment": "Very interested in: Whiskey Ginger with Andrew Santino: Sam Morril on Stand-Up, New York & His New Special | Whiskey Ginger. Somewhat interested in: The Tim Dillon Show: Boomers, Waymos, and The Return of Jensen Huang; Complex Systems with Patrick McKenzie (patio11): Why SoftBank paid me 17 yen to skip the air conditioning; Decoder with Nilay Patel: Meet the man who designed Anthropic’s wild corporate structure. Stop exploring: Demis Hassabis; Bill Maher. Wants this new topic: Mindscape with Sean Carroll: physicist-hosted expert interviews on consciousness, complexity, and big ideas.; The Cognitive Revolution: AI founders and researchers on business impact, healthcare uses, and risk.. Weekly volume: about right."
+    },
+    {
+      "comment_id": 7737341167,
+      "date": "2026-12-15T13:55:48Z",
+      "picks": [
+        "\"The Cognitive Revolution\": Spend the Lead on Safety: Biden AI Advisors Ben Buchanan & Tantum Collins on the Fate of the World",
+        "The Tim Dillon Show: Boomers, Waymos, and The Return of Jensen Huang",
+        "Whiskey Ginger with Andrew Santino: Sam Morril on Stand-Up, New York & His New Special | Whiskey Ginger",
+        "Club Random with Bill Maher: Sam Harris | Club Random with Bill Maher",
+        "Complex Systems with Patrick McKenzie (patio11): Why SoftBank paid me 17 yen to skip the air conditioning",
+        "Decoder with Nilay Patel: Meet the man who designed Anthropic’s wild corporate structure",
+        "Conversations with Tyler: Cass Sunstein on Liberalism and Rights in the Age of AI"
+      ],
+      "comment": "Tim Dillon: funny in small doses.\n\n---\n_Generated by [Claude Code](https://claude.ai/code)_"
     }
   ],
   "checkin_picks": {
@@ -1131,10 +1206,10 @@
     ]
   },
   "last_run": {
-    "at": "2026-12-15T11:57:06.003237+00:00",
+    "at": "2026-12-16T05:04:47.797561+00:00",
     "dry_run": false,
-    "candidates": 429,
-    "scored": 24,
+    "candidates": 406,
+    "scored": 29,
     "changes": [],
     "errors": []
   },
