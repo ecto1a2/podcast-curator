@@ -3003,11 +3003,11 @@
     "scored_at": "2026-11-27T05:31:27.633507+00:00"
   },
   "eb7b3adc3372": {
-    "score": 72,
+    "score": 76,
     "category": "ai",
     "filler": false,
-    "reason": "Cal Newport argues rogue AI is a design choice, a sharp counterpoint on AI risk.",
-    "scored_at": "2026-11-19T10:25:12.507568+00:00"
+    "reason": "Cal Newport argues rogue AI is a design choice, a sharp take on AI risk.",
+    "scored_at": "2026-12-17T05:08:15.071952+00:00"
   },
   "3baa039ae6a2": {
     "score": 70,
@@ -3241,11 +3241,11 @@
     "scored_at": "2026-11-27T11:14:17.812523+00:00"
   },
   "6799a207b219": {
-    "score": 45,
-    "category": "big_ideas",
+    "score": 42,
+    "category": "other",
     "filler": false,
-    "reason": "A short Cal Newport episode on tech and flourishing. It works as a chore-length listen but is only loosely on topic.",
-    "scored_at": "2026-12-08T05:28:48.159149+00:00"
+    "reason": "Cal Newport on his new book and flourishing in a tech world; short and only loosely relevant.",
+    "scored_at": "2026-12-17T05:08:15.071952+00:00"
   },
   "f7f22dd76b83": {
     "score": 70,
@@ -3479,11 +3479,11 @@
     "scored_at": "2026-11-20T10:25:22.363901+00:00"
   },
   "6e64c44f9340": {
-    "score": 88,
+    "score": 90,
     "category": "comedy",
     "filler": false,
-    "reason": "Stavros Halkias in a one-on-one with Maury Povich covering Shane Gillis, Cum Town and why he quit stand-up.",
-    "scored_at": "2026-11-20T10:25:22.363901+00:00"
+    "reason": "Stavros Halkias one-on-one with Maury Povich on Shane Gillis, Cum Town and his stand-up break.",
+    "scored_at": "2026-12-17T05:08:15.071952+00:00"
   },
   "b1799b4e3c10": {
     "score": 68,
@@ -3584,11 +3584,11 @@
     "scored_at": "2026-12-08T05:28:48.159149+00:00"
   },
   "5ffc56e9b573": {
-    "score": 70,
+    "score": 60,
     "category": "comedy",
     "filler": false,
-    "reason": "Tim Dillon on the Jensen Huang and NVIDIA situation and Chinese spies, an AI and China angle with comedy.",
-    "scored_at": "2026-12-08T05:28:48.159149+00:00"
+    "reason": "Tim Dillon riffs on Nvidia, Jensen Huang, Chinese spies and humanoids, which overlaps your AI and China interests.",
+    "scored_at": "2026-12-17T05:08:15.071952+00:00"
   },
   "ec7d6445d440": {
     "score": 86,
@@ -3598,18 +3598,18 @@
     "scored_at": "2026-12-08T05:28:48.159149+00:00"
   },
   "9c355867869d": {
-    "score": 60,
+    "score": 48,
     "category": "comedy",
     "filler": false,
-    "reason": "Tim Dillon on the midterms and data centers. It's topical comedy, but the politics are heavy.",
-    "scored_at": "2026-12-08T05:28:48.159149+00:00"
+    "reason": "Tim Dillon on the midterms and data centers; a bit dated, but with some AI-adjacent talk.",
+    "scored_at": "2026-12-17T05:08:15.071952+00:00"
   },
   "56f9c4879996": {
-    "score": 56,
+    "score": 42,
     "category": "comedy",
     "filler": false,
-    "reason": "Tim Dillon on Hegseth's doomsday plan and Musk's robots. It's decent comedy but mostly news riffing.",
-    "scored_at": "2026-12-08T05:28:48.159149+00:00"
+    "reason": "Tim Dillon's Halloween episode on Hegseth and Taco Bell; mostly rant.",
+    "scored_at": "2026-12-17T05:08:15.071952+00:00"
   },
   "fcae6afc5f5b": {
     "score": 58,
@@ -3622,15 +3622,15 @@
     "score": 42,
     "category": "comedy",
     "filler": true,
-    "reason": "A fan-favorite rerun of Tim Dillon on a bro-chat show, with no new content.",
-    "scored_at": "2026-12-08T05:28:48.159149+00:00"
+    "reason": "Tim Dillon on The Fighter & The Kid is a fan-favorite replay of loose banter.",
+    "scored_at": "2026-12-17T05:08:15.071952+00:00"
   },
   "a9e11198cba0": {
-    "score": 52,
+    "score": 42,
     "category": "comedy",
     "filler": false,
-    "reason": "An older Tim Dillon news-riff episode on Vivek, France and MAGA, so less timely.",
-    "scored_at": "2026-12-08T05:28:48.159149+00:00"
+    "reason": "Tim Dillon on French riots and Vivek; an older topical rant.",
+    "scored_at": "2026-12-17T05:08:15.071952+00:00"
   },
   "aff959d8bad9": {
     "score": 50,
@@ -4690,18 +4690,18 @@
     "scored_at": "2026-12-02T06:33:12.621763+00:00"
   },
   "b0c357c3b8c5": {
-    "score": 70,
+    "score": 78,
     "category": "ai",
     "filler": false,
-    "reason": "Dwarkesh answers objections to his recursive self-improvement essay; deep AI content, though a response format.",
-    "scored_at": "2026-12-09T11:59:14.229190+00:00"
+    "reason": "Dwarkesh answers objections to his recursive self-improvement essay; deep AI risk thinking.",
+    "scored_at": "2026-12-17T05:08:15.071952+00:00"
   },
   "534d7e483171": {
     "score": 40,
     "category": "business",
     "filler": false,
-    "reason": "Short marketing psychology episode, only loosely related to your interests.",
-    "scored_at": "2026-12-09T11:59:14.229190+00:00"
+    "reason": "Short marketing psychology piece from HBR; decision-making angle, but loosely related.",
+    "scored_at": "2026-12-17T05:08:15.071952+00:00"
   },
   "b9bc648617c0": {
     "score": 42,
@@ -5327,11 +5327,11 @@
     "scored_at": "2026-11-29T05:28:15.633032+00:00"
   },
   "e57e8bc2a36c": {
-    "score": 25,
+    "score": 12,
     "category": "other",
     "filler": false,
-    "reason": "A fringe, two-hour-plus talk on pyramids and entities, not the rigorous consciousness discussion you like.",
-    "scored_at": "2026-12-08T05:28:48.159149+00:00"
+    "reason": "Pyramids and entities at 139 minutes; fringe and over your length cap.",
+    "scored_at": "2026-12-17T05:08:15.071952+00:00"
   },
   "d6f4eb88bd80": {
     "score": 50,
@@ -5358,15 +5358,15 @@
     "score": 8,
     "category": "other",
     "filler": false,
-    "reason": "Manifestation and vibrational-frequency talk, which doesn't match anything you listen for.",
-    "scored_at": "2026-12-08T05:28:48.159149+00:00"
+    "reason": "Manifestation and vibrational frequency talk, which you'd skip.",
+    "scored_at": "2026-12-17T05:08:15.071952+00:00"
   },
   "72199112e075": {
     "score": 38,
     "category": "other",
     "filler": false,
-    "reason": "Cal Newport and Brad Stulberg on Noah Kahan and the deep life. It's pop-culture-driven and light on your core topics.",
-    "scored_at": "2026-12-08T05:28:48.159149+00:00"
+    "reason": "Cal Newport and Brad Stulberg on Noah Kahan; short, but the music angle is off-topic.",
+    "scored_at": "2026-12-17T05:08:15.071952+00:00"
   },
   "9227189373ef": {
     "score": 38,
@@ -5376,11 +5376,11 @@
     "scored_at": "2026-11-29T05:28:15.633032+00:00"
   },
   "3f1b11203651": {
-    "score": 62,
-    "category": "news",
+    "score": 60,
+    "category": "big_ideas",
     "filler": false,
-    "reason": "Sam Harris on the midterms and the Democrats. It runs 134 minutes, past your two-hour cap.",
-    "scored_at": "2026-12-08T05:28:48.159149+00:00"
+    "reason": "Sam Harris with Triggernometry on politics; strong guest, but 134 minutes runs past your cap.",
+    "scored_at": "2026-12-17T05:08:15.071952+00:00"
   },
   "b98fe82f066c": {
     "score": 71,
@@ -5733,11 +5733,11 @@
     "scored_at": "2026-12-09T11:59:14.229190+00:00"
   },
   "abd7bfa2d9b9": {
-    "score": 38,
+    "score": 45,
     "category": "comedy",
     "filler": false,
-    "reason": "Bobby Lee chaos episode; you passed on Bobby Lee recently and this isn't ideas-driven comedy.",
-    "scored_at": "2026-12-09T11:59:14.229190+00:00"
+    "reason": "Loose comedy hangout with Bobby Lee; you passed on Bobby Lee before.",
+    "scored_at": "2026-12-17T05:08:15.071952+00:00"
   },
   "36cc5bc7e3f6": {
     "score": 8,
@@ -6706,11 +6706,11 @@
     "scored_at": "2026-12-15T06:06:37.683443+00:00"
   },
   "eb4a8a835428": {
-    "score": 58,
-    "category": "ai",
+    "score": 42,
+    "category": "systems",
     "filler": false,
-    "reason": "Cal Newport on thinking on paper versus outsourcing it to chatbots, a thoughtful AI-and-work angle.",
-    "scored_at": "2026-12-08T05:28:48.159149+00:00"
+    "reason": "Cal Newport on brainstorming on paper; mildly relevant to thinking, but low-stakes.",
+    "scored_at": "2026-12-17T05:08:15.071952+00:00"
   },
   "1e2fe2135172": {
     "score": 30,
@@ -6720,11 +6720,11 @@
     "scored_at": "2026-12-08T05:28:48.159149+00:00"
   },
   "94606b12d8f6": {
-    "score": 22,
-    "category": "other",
-    "filler": true,
-    "reason": "A repackaged Sam Harris clip with sensational framing and a promotional angle.",
-    "scored_at": "2026-12-08T05:28:48.159149+00:00"
+    "score": 45,
+    "category": "big_ideas",
+    "filler": false,
+    "reason": "Short Sam Harris clip on Islam, packaged by a partisan channel; thin compared with a full conversation.",
+    "scored_at": "2026-12-17T05:08:15.071952+00:00"
   },
   "82dec434d026": {
     "score": 20,
@@ -6734,32 +6734,32 @@
     "scored_at": "2026-12-08T05:28:48.159149+00:00"
   },
   "cc18b0e24197": {
-    "score": 22,
+    "score": 15,
     "category": "other",
     "filler": false,
-    "reason": "Generic morning-routine advice that doesn't match your interests.",
-    "scored_at": "2026-12-08T05:28:48.159149+00:00"
+    "reason": "Generic morning-routine self-help, outside your interests.",
+    "scored_at": "2026-12-17T05:08:15.071952+00:00"
   },
   "a3c56f14e117": {
-    "score": 35,
+    "score": 30,
     "category": "business",
     "filler": false,
-    "reason": "Oren Klaff on persuasion and negotiation is decent but off your core topics.",
-    "scored_at": "2026-12-08T05:28:48.159149+00:00"
+    "reason": "Oren Klaff on persuasion and sales is a decent guest, but the topic is only loosely relevant.",
+    "scored_at": "2026-12-17T05:08:15.071952+00:00"
   },
   "ae735099179a": {
-    "score": 60,
+    "score": 66,
     "category": "big_ideas",
     "filler": false,
-    "reason": "Sam Harris debates Piers Morgan on AI, Israel-Gaza and ideas, a heated but familiar format.",
-    "scored_at": "2026-12-08T05:28:48.159149+00:00"
+    "reason": "Sam Harris debates Piers Morgan on Israel-Gaza, Rogan and AI; heated but squarely in your Harris wheelhouse.",
+    "scored_at": "2026-12-17T05:08:15.071952+00:00"
   },
   "433992c61838": {
-    "score": 66,
+    "score": 58,
     "category": "comedy",
     "filler": false,
-    "reason": "Tim Dillon, close to Nick Mullen's circle, riffs on Buffett, MAHA and Jensen Huang's Senate testimony.",
-    "scored_at": "2026-12-08T05:28:48.159149+00:00"
+    "reason": "Tim Dillon on Buffett, MAHA and Jensen Huang's testimony; funny in small doses.",
+    "scored_at": "2026-12-17T05:08:15.071952+00:00"
   },
   "ded737d5261d": {
     "score": 35,
@@ -6825,11 +6825,11 @@
     "scored_at": "2026-12-15T11:57:06.003237+00:00"
   },
   "1311bc3a10fe": {
-    "score": 55,
+    "score": 42,
     "category": "systems",
     "filler": false,
-    "reason": "Theory of Constraints deep dive fits you, but it looks like AI-generated content at 100 minutes.",
-    "scored_at": "2026-12-08T11:22:23.101390+00:00"
+    "reason": "Theory of Constraints topic you like, but a generic AI-narrated 100-minute explainer.",
+    "scored_at": "2026-12-17T05:08:15.071952+00:00"
   },
   "a18f27125a1c_dummy_removed": {
     "score": 0,
@@ -6944,11 +6944,11 @@
     "scored_at": "2026-12-09T06:00:26.302242+00:00"
   },
   "321e16bba8a4": {
-    "score": 66,
+    "score": 62,
     "category": "business",
     "filler": false,
-    "reason": "Matt Levine on markets, AI worry, and money laundering, light but smart; one for a chore day.",
-    "scored_at": "2026-12-09T06:00:26.302242+00:00"
+    "reason": "Matt Levine and Mary Childs on prediction markets, data center moratoria, AI X-risk and crypto money laundering.",
+    "scored_at": "2026-12-17T05:08:15.071952+00:00"
   },
   "4d6415e5cf15": {
     "score": 84,
@@ -6965,18 +6965,18 @@
     "scored_at": "2026-12-09T06:00:26.302242+00:00"
   },
   "4e6372083c10": {
-    "score": 70,
-    "category": "business",
-    "filler": false,
-    "reason": "Matt Levine and Max Abelson on AI worry, post-AGI finance, and corporate governance; smart and short.",
-    "scored_at": "2026-12-09T06:00:26.302242+00:00"
-  },
-  "2493ffe00c7e": {
     "score": 64,
     "category": "business",
     "filler": false,
-    "reason": "Matt Levine with Tice Brown on markets and finance oddities; clever but niche.",
-    "scored_at": "2026-12-09T06:00:26.302242+00:00"
+    "reason": "Matt Levine covers three levels of AI worry, Roko's basilisk as securities fraud and post-AGI Money Stuff.",
+    "scored_at": "2026-12-17T05:08:15.071952+00:00"
+  },
+  "2493ffe00c7e": {
+    "score": 55,
+    "category": "business",
+    "filler": false,
+    "reason": "Matt Levine with banker Tice Brown on leverage, crypto treasury firms and art-market spreads; niche but sharp.",
+    "scored_at": "2026-12-17T05:08:15.071952+00:00"
   },
   "e360d775200c": {
     "score": 62,
@@ -6986,67 +6986,67 @@
     "scored_at": "2026-12-09T06:00:26.302242+00:00"
   },
   "e1b6e16e426d": {
-    "score": 96,
+    "score": 92,
     "category": "ai",
     "filler": false,
-    "reason": "Tyler Cowen interviewing Kevin Roose on AI labs, doomers and work hits your top theme and favorite show.",
-    "scored_at": "2026-12-09T11:59:14.229190+00:00"
+    "reason": "Kevin Roose with Tyler Cowen on AI labs, doomers, and the future of work.",
+    "scored_at": "2026-12-17T05:08:15.071952+00:00"
   },
   "f8124ffb3400": {
-    "score": 45,
+    "score": 40,
     "category": "news",
     "filler": false,
-    "reason": "Short daily roundup; the Nvidia smuggling item is relevant, but it's mostly headline coverage.",
-    "scored_at": "2026-12-09T11:59:14.229190+00:00"
+    "reason": "Daily headline roundup, though the Nvidia chip smuggling item touches your interests.",
+    "scored_at": "2026-12-17T05:08:15.071952+00:00"
   },
   "881f4d2ce880": {
-    "score": 62,
+    "score": 55,
     "category": "news",
     "filler": false,
-    "reason": "Ezra Klein interviewing Obama is notable, but US party politics is only loosely in your lane.",
-    "scored_at": "2026-12-09T11:59:14.229190+00:00"
+    "reason": "Obama interviewed by Ezra Klein; strong conversation but mostly Democratic party politics.",
+    "scored_at": "2026-12-17T05:08:15.071952+00:00"
   },
   "88995ad25ef2": {
     "score": 66,
-    "category": "business",
-    "filler": false,
-    "reason": "Gil Luria on Nvidia and AI earnings sustainability, plus Alex Stamos on cyber risk; solid but you wanted less Prof G.",
-    "scored_at": "2026-12-09T11:59:14.229190+00:00"
-  },
-  "1b25b7eaf48b": {
-    "score": 58,
-    "category": "business",
-    "filler": false,
-    "reason": "Short, clear explainer on the 10-year Treasury rate; useful for how the economy works.",
-    "scored_at": "2026-12-09T11:59:14.229190+00:00"
-  },
-  "2a7938791689": {
-    "score": 66,
-    "category": "healthcare",
-    "filler": false,
-    "reason": "Christina Farr and Halle Tecco give a digital health insider take on the Theranos saga.",
-    "scored_at": "2026-12-09T11:59:14.229190+00:00"
-  },
-  "23e297b7424f": {
-    "score": 48,
-    "category": "news",
-    "filler": false,
-    "reason": "A far-right party leading a German state is a notable event, but European politics isn't a core interest.",
-    "scored_at": "2026-12-09T11:59:14.229190+00:00"
-  },
-  "2952a1901283": {
-    "score": 30,
-    "category": "business",
-    "filler": false,
-    "reason": "Media and gaming business angle with Julia Alexander; off your main topics.",
-    "scored_at": "2026-12-09T11:59:14.229190+00:00"
-  },
-  "a9c31048b34b": {
-    "score": 82,
     "category": "ai",
     "filler": false,
-    "reason": "Odd Lots dissects the Jensen Huang hearings and what scrutiny means for the AI industry.",
-    "scored_at": "2026-12-09T11:59:14.229190+00:00"
+    "reason": "Nvidia and Jensen Huang scrutiny plus an AI cybersecurity warning from Alex Stamos.",
+    "scored_at": "2026-12-17T05:08:15.071952+00:00"
+  },
+  "1b25b7eaf48b": {
+    "score": 55,
+    "category": "business",
+    "filler": false,
+    "reason": "Short, clear explainer on the 10-year Treasury rate and how the economy works.",
+    "scored_at": "2026-12-17T05:08:15.071952+00:00"
+  },
+  "2a7938791689": {
+    "score": 68,
+    "category": "healthcare",
+    "filler": false,
+    "reason": "Digital health insiders Christina Farr and Halle Tecco revisit the Theranos saga.",
+    "scored_at": "2026-12-17T05:08:15.071952+00:00"
+  },
+  "23e297b7424f": {
+    "score": 50,
+    "category": "news",
+    "filler": false,
+    "reason": "Concise Economist explainer on the first far-right state leader in Germany since WWII.",
+    "scored_at": "2026-12-17T05:08:15.071952+00:00"
+  },
+  "2952a1901283": {
+    "score": 38,
+    "category": "business",
+    "filler": false,
+    "reason": "Media industry take on GTA VI and Netflix; not your core topics.",
+    "scored_at": "2026-12-17T05:08:15.071952+00:00"
+  },
+  "a9c31048b34b": {
+    "score": 76,
+    "category": "ai",
+    "filler": false,
+    "reason": "Odd Lots on Nvidia's Senate hearings and what scrutiny means for the AI industry.",
+    "scored_at": "2026-12-17T05:08:15.071952+00:00"
   },
   "86c28be0e6fa": {
     "score": 22,
@@ -7059,15 +7059,15 @@
     "score": 35,
     "category": "cooking",
     "filler": false,
-    "reason": "Chocolate Q&A is pleasant cooking content, but low priority.",
-    "scored_at": "2026-12-09T11:59:14.229190+00:00"
+    "reason": "Chocolate baking Q&A; a niche cooking episode and not very compelling.",
+    "scored_at": "2026-12-17T05:08:15.071952+00:00"
   },
   "0ceafdfa92a3": {
-    "score": 88,
+    "score": 84,
     "category": "ai",
     "filler": false,
-    "reason": "Bill Gates on AI risks, labor turmoil and abundance, interviewed by Zanny Minton Beddoes.",
-    "scored_at": "2026-12-09T11:59:14.229190+00:00"
+    "reason": "Bill Gates on AI turmoil, jobs, and cyber risk with Zanny Minton Beddoes.",
+    "scored_at": "2026-12-17T05:08:15.071952+00:00"
   },
   "57242c8724f3": {
     "score": 82,
@@ -8272,5 +8272,117 @@
     "filler": false,
     "reason": "Dated left-leaning news roundup with a Schneier segment; mostly off your topics.",
     "scored_at": "2026-12-16T11:08:18.811859+00:00"
+  },
+  "938a60bb55b0": {
+    "score": 50,
+    "category": "history",
+    "filler": false,
+    "reason": "Well-made narrative history, but Watergate part 4 of a series is only an occasional-topic fit.",
+    "scored_at": "2026-12-17T05:08:15.071952+00:00"
+  },
+  "b48f3bf8ef17": {
+    "score": 62,
+    "category": "geopolitics",
+    "filler": false,
+    "reason": "Former MI6 chief Sir John Sawers on Syria and Iran gives a solid great-power strategy angle.",
+    "scored_at": "2026-12-17T05:08:15.071952+00:00"
+  },
+  "7e94117afc68": {
+    "score": 55,
+    "category": "ai",
+    "filler": false,
+    "reason": "Short, tidy look at Google's AI settlement over kids; relevant but a lighter AI topic.",
+    "scored_at": "2026-12-17T05:08:15.071952+00:00"
+  },
+  "87fca435b00c": {
+    "score": 42,
+    "category": "business",
+    "filler": false,
+    "reason": "Stock-picking chatter with some AI agent economics, but thin for your tastes.",
+    "scored_at": "2026-12-17T05:08:15.071952+00:00"
+  },
+  "7dfb9ec8f267": {
+    "score": 45,
+    "category": "news",
+    "filler": false,
+    "reason": "European politics roundup; only partly relevant, with a Gulf security segment.",
+    "scored_at": "2026-12-17T05:08:15.071952+00:00"
+  },
+  "730d6d53b9cb": {
+    "score": 93,
+    "category": "big_ideas",
+    "filler": false,
+    "reason": "Tyler Cowen interviews Walter Isaacson on genius, elites, and AI limits; right in your wheelhouse.",
+    "scored_at": "2026-12-17T05:08:15.071952+00:00"
+  },
+  "2e96c85a0874": {
+    "score": 66,
+    "category": "geopolitics",
+    "filler": false,
+    "reason": "Ezra Klein unpacks Israel's new government and the Middle East; strong, explained well.",
+    "scored_at": "2026-12-17T05:08:15.071952+00:00"
+  },
+  "c55e5420335a": {
+    "score": 20,
+    "category": "other",
+    "filler": false,
+    "reason": "Religious evidence debate, off your topics and over two hours.",
+    "scored_at": "2026-12-17T05:08:15.071952+00:00"
+  },
+  "7767742eec24": {
+    "score": 42,
+    "category": "cooking",
+    "filler": false,
+    "reason": "Pleasant chef Q&A with Robynne Maii, but only a mild cooking fit.",
+    "scored_at": "2026-12-17T05:08:15.071952+00:00"
+  },
+  "fde32bd87574": {
+    "score": 30,
+    "category": "big_ideas",
+    "filler": false,
+    "reason": "Consciousness angle, but heavy on psi and parapsychology, and over two hours.",
+    "scored_at": "2026-12-17T05:08:15.071952+00:00"
+  },
+  "96435e2ab8a8": {
+    "score": 10,
+    "category": "other",
+    "filler": false,
+    "reason": "Galactic ambassador and ET contactee talk; not your thing.",
+    "scored_at": "2026-12-17T05:08:15.071952+00:00"
+  },
+  "4069edb6ab24": {
+    "score": 35,
+    "category": "big_ideas",
+    "filler": false,
+    "reason": "Light psychology AMA on bias and judgement; generic self-improvement.",
+    "scored_at": "2026-12-17T05:08:15.071952+00:00"
+  },
+  "47ea57e0ab1e": {
+    "score": 58,
+    "category": "ai",
+    "filler": false,
+    "reason": "Cal Newport dissects Jaron Lanier's prescient tech critique; thoughtful but not core AI business.",
+    "scored_at": "2026-12-17T05:08:15.071952+00:00"
+  },
+  "1fa3a10e49b5": {
+    "score": 82,
+    "category": "ai",
+    "filler": false,
+    "reason": "Cal Newport on the ideology and religion behind frontier AI labs and misalignment risk.",
+    "scored_at": "2026-12-17T05:08:15.071952+00:00"
+  },
+  "d73294971b39": {
+    "score": 64,
+    "category": "big_ideas",
+    "filler": false,
+    "reason": "Michael Lewis on his book about civil servants in the deep state, plus grief and failure.",
+    "scored_at": "2026-12-17T05:08:15.071952+00:00"
+  },
+  "ff39aa81007a": {
+    "score": 62,
+    "category": "ai",
+    "filler": false,
+    "reason": "Rillet's Stephen Hedlund on agentic ERP and AI agents reshaping finance and software pricing.",
+    "scored_at": "2026-12-17T05:08:15.071952+00:00"
   }
 }
