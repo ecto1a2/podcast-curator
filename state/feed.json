@@ -1,29 +1,6 @@
 {
   "items": [
     {
-      "id": "5d42f685862f",
-      "show": "ChinaTalk",
-      "title": "What's Broken About China's Economy + The Cost of Keeping China Out | Meg Rithmire",
-      "audio_url": "https://pscrb.fm/rss/p/traffic.megaphone.fm/CHTAL1229337744.mp3",
-      "audio_type": "audio/mpeg",
-      "published": "2026-10-27T19:09:00+00:00",
-      "minutes": 94,
-      "description": "ChinaTalk spends a lot of time on the leading lights of the Chinese economy... the MiniMaxes, ByteDances, Unitrees, and BYDs of the world. But what about the rest of the system, the part growing at zero to two percent? To talk about what's broken, not just what works, we talk with Meg Rithmire. Meg is the James E. Robison Professor at Harvard Business School and author of Precarious Ties: Business and the State in Authoritarian Asia. With UC San Diego's Peter Cowhey, she recently wrote \"The Cost of Keeping China Out\" for Foreign Affairs, which argues that Washington should let some Chinese fir",
-      "link": "",
-      "guid": "3d434f8e-a7a2-11f1-8d76-3b79f14c3588",
-      "image": "https://megaphone-images.spotifycdn.com/podcasts/2906a086-c1c2-11ec-9157-e76a0695a03d/image/show-cover.png?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
-      "source": "explore",
-      "score": 85,
-      "category": "geopolitics",
-      "reason": "Harvard's Meg Rithmire on what's broken in China's economy, in the Dan Wang vein you like.",
-      "buzz": null,
-      "buzz_note": null,
-      "explore_term": "ChinaTalk",
-      "explore_reason": "Dan Wang-style China analysis and tech geopolitics",
-      "added_at": "2026-12-03T06:52:33.357182+00:00",
-      "kind": "discovery"
-    },
-    {
       "id": "b93ed4dbf7ab",
       "show": "Tradeoffs",
       "title": "‘We Can’t Afford All These Humans’: A Doctor's Take on AI in Health Care",
@@ -629,7 +606,7 @@
       "minutes": 94,
       "kind": "discovery",
       "added_at": "2026-12-03T06:52:33.357182+00:00",
-      "removed_at": null,
+      "removed_at": "2026-12-17T11:00:21.459904+00:00",
       "explore_term": "ChinaTalk"
     },
     {

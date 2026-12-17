@@ -912,13 +912,6 @@
   },
   "health": [
     {
-      "date": "2026-12-02T12:35:10.860144+00:00",
-      "claude_ok": true,
-      "sent": 0,
-      "failed_feeds": [],
-      "problem": null
-    },
-    {
       "date": "2026-12-03T06:52:33.357182+00:00",
       "claude_ok": true,
       "sent": 1,
@@ -1128,6 +1121,13 @@
       "sent": 0,
       "failed_feeds": [],
       "problem": null
+    },
+    {
+      "date": "2026-12-17T11:00:21.459904+00:00",
+      "claude_ok": true,
+      "sent": 0,
+      "failed_feeds": [],
+      "problem": null
     }
   ],
   "feedback": [
@@ -1211,10 +1211,10 @@
     ]
   },
   "last_run": {
-    "at": "2026-12-17T05:08:15.071952+00:00",
+    "at": "2026-12-17T11:00:21.459904+00:00",
     "dry_run": false,
-    "candidates": 455,
-    "scored": 52,
+    "candidates": 456,
+    "scored": 26,
     "changes": [],
     "errors": []
   },

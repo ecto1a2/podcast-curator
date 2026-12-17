@@ -5565,11 +5565,11 @@
     "scored_at": "2026-12-15T06:06:37.683443+00:00"
   },
   "25f6e7a9fb06": {
-    "score": 76,
+    "score": 80,
     "category": "ai",
     "filler": false,
-    "reason": "Nate Soares makes the case for AI extinction risk. It runs a bit over two hours, but the topic is a core one.",
-    "scored_at": "2026-12-10T06:11:06.517079+00:00"
+    "reason": "Nate Soares on AI extinction risk. It is long, but AI risk is core for you and Diary has been a hit.",
+    "scored_at": "2026-12-17T11:00:21.459904+00:00"
   },
   "4692d87c39e1": {
     "score": 82,
@@ -5846,17 +5846,17 @@
   },
   "32bd35250330": {
     "score": 45,
-    "category": "news",
-    "filler": false,
-    "reason": "A Buffett obituary with some China and North Korea news. It's decent, but the headlines are thin.",
-    "scored_at": "2026-12-10T06:11:06.517079+00:00"
-  },
-  "821ab8344dd9": {
-    "score": 68,
     "category": "business",
     "filler": false,
-    "reason": "Galloway and Stanford's Nick Bloom on whether AI or remote work is hurting entry-level jobs.",
-    "scored_at": "2026-12-10T06:11:06.517079+00:00"
+    "reason": "A Buffett retrospective plus China and North Korea news. It is solid but light on depth.",
+    "scored_at": "2026-12-17T11:00:21.459904+00:00"
+  },
+  "821ab8344dd9": {
+    "score": 72,
+    "category": "ai",
+    "filler": false,
+    "reason": "A short episode on AI and entry-level jobs, with Nick Bloom's research on remote work.",
+    "scored_at": "2026-12-17T11:00:21.459904+00:00"
   },
   "eb24a533b930": {
     "score": 52,
@@ -6916,11 +6916,11 @@
     "scored_at": "2026-12-09T06:00:26.302242+00:00"
   },
   "dc4fc6868ea4": {
-    "score": 84,
+    "score": 88,
     "category": "geopolitics",
     "filler": false,
-    "reason": "Ex-CIA deputy director David Cohen on AI, industrial espionage, and cyber risk; deep expert, great-power strategy.",
-    "scored_at": "2026-12-09T06:00:26.302242+00:00"
+    "reason": "Ex-CIA deputy director David Cohen on AI, cyber and industrial espionage, with Chris Miller co-hosting ChinaTalk. A strong fit.",
+    "scored_at": "2026-12-17T11:00:21.459904+00:00"
   },
   "e7b073cb494b": {
     "score": 66,
@@ -7091,53 +7091,53 @@
     "scored_at": "2026-12-09T11:59:14.229190+00:00"
   },
   "536e2e50f62f": {
-    "score": 62,
+    "score": 50,
     "category": "history",
     "filler": false,
-    "reason": "Part 2 of a strong Watergate narrative from two great storytellers, a good fit for your occasional history slot.",
-    "scored_at": "2026-12-10T06:11:06.517079+00:00"
+    "reason": "Well-told narrative history, but it is part 2 of a series and only an occasional topic for you.",
+    "scored_at": "2026-12-17T11:00:21.459904+00:00"
   },
   "45f47612b2d5": {
-    "score": 48,
+    "score": 40,
     "category": "geopolitics",
     "filler": false,
-    "reason": "The AI catastrophe segment is relevant, but most of this episode is UK education politics.",
-    "scored_at": "2026-12-10T06:11:06.517079+00:00"
+    "reason": "The AI catastrophe segment is relevant, but it is mixed in with UK school-policy debate.",
+    "scored_at": "2026-12-17T11:00:21.459904+00:00"
   },
   "8a4352c6913f": {
-    "score": 60,
+    "score": 55,
     "category": "geopolitics",
     "filler": false,
-    "reason": "Gordon Corera interviews the UK's Chief of Defence Intelligence on war preparedness, a solid great-power angle.",
-    "scored_at": "2026-12-10T06:11:06.517079+00:00"
+    "reason": "Gordon Corera interviews the UK's Chief of Defence Intelligence on preparing for war. Useful, but Britain-centric.",
+    "scored_at": "2026-12-17T11:00:21.459904+00:00"
   },
   "f3c369aea1f4": {
-    "score": 38,
+    "score": 33,
     "category": "business",
     "filler": false,
-    "reason": "Stock-picking chatter on Lululemon and homebuilders; only the Lilly weight-loss drug segment touches your interests.",
-    "scored_at": "2026-12-10T06:11:06.517079+00:00"
+    "reason": "Stock-picking chatter on Lululemon and homebuilders. The Lilly weight-loss segment is the only part close to your interests.",
+    "scored_at": "2026-12-17T11:00:21.459904+00:00"
   },
   "bdf51eb228c8": {
     "score": 68,
     "category": "sports",
     "filler": false,
-    "reason": "A WSJ investigation into fake college football offers, covering the fraud and business side of sports in 20 minutes.",
-    "scored_at": "2026-12-10T06:11:06.517079+00:00"
+    "reason": "A short WSJ investigation into fake college football offers, a fraud-and-money angle on sports.",
+    "scored_at": "2026-12-17T11:00:21.459904+00:00"
   },
   "168f46646e3b": {
-    "score": 66,
+    "score": 58,
     "category": "geopolitics",
     "filler": false,
-    "reason": "Rory and Alastair on whether Europe can hold off Putin without the US, plus the Middle East.",
-    "scored_at": "2026-12-10T06:11:06.517079+00:00"
+    "reason": "Rory Stewart and Alastair Campbell on Europe, Russia and the Gulf. Decent geopolitics, though it is not deep expert analysis.",
+    "scored_at": "2026-12-17T11:00:21.459904+00:00"
   },
   "10314d99b0a2": {
-    "score": 84,
+    "score": 76,
     "category": "systems",
     "filler": false,
-    "reason": "Patrick McKenzie with Jason Cox on how fire truck rules shaped American cities, the Complex Systems style you asked for.",
-    "scored_at": "2026-12-10T06:11:06.517079+00:00"
+    "reason": "Patrick McKenzie and Jason Cox on how fire-truck rules and committees shaped city design. It is a good systems-thinking story.",
+    "scored_at": "2026-12-17T11:00:21.459904+00:00"
   },
   "87100afd7a8a": {
     "score": 66,
@@ -7147,39 +7147,39 @@
     "scored_at": "2026-12-10T06:11:06.517079+00:00"
   },
   "8d188e69066f": {
-    "score": 80,
+    "score": 74,
     "category": "comedy",
     "filler": false,
-    "reason": "An Are You Garbage episode with Brendan Sagalow, a Stavvy's World regular, so a likely laugh.",
-    "scored_at": "2026-12-10T06:11:06.517079+00:00"
+    "reason": "Brendan Sagalow on Are You Garbage?, with the Whiskey Ginger and Stavvy circle you already follow.",
+    "scored_at": "2026-12-17T11:00:21.459904+00:00"
   },
   "648f64f8cefa": {
-    "score": 57,
+    "score": 55,
     "category": "business",
     "filler": false,
-    "reason": "Buffett's ideas in his own words, a good short business-thinking listen.",
-    "scored_at": "2026-12-10T06:11:06.517079+00:00"
+    "reason": "Buffett's thinking in his own words. It is good for business strategy, though it is a quote compilation.",
+    "scored_at": "2026-12-17T11:00:21.459904+00:00"
   },
   "e8693506bd19": {
-    "score": 50,
+    "score": 45,
     "category": "comedy",
     "filler": false,
-    "reason": "Loose comedy hangout. It's not one of your core comedians, but it's a fine chore listen.",
-    "scored_at": "2026-12-10T06:11:06.517079+00:00"
+    "reason": "Comedy chat, but not from comedians on your list.",
+    "scored_at": "2026-12-17T11:00:21.459904+00:00"
   },
   "dc0c6a8a42f7": {
-    "score": 33,
+    "score": 22,
     "category": "sports",
     "filler": false,
-    "reason": "A boxing rivalry sit-down. Mostly celebrity sports talk, not the business or corruption side.",
-    "scored_at": "2026-12-10T06:11:06.517079+00:00"
+    "reason": "Boxing rivalry personalities. It is a sports story but not about the business or corruption side.",
+    "scored_at": "2026-12-17T11:00:21.459904+00:00"
   },
   "80fc137c90db": {
-    "score": 42,
+    "score": 36,
     "category": "other",
     "filler": false,
-    "reason": "Self-help on making your own luck. It's long and only loosely connected to your interests.",
-    "scored_at": "2026-12-10T06:11:06.517079+00:00"
+    "reason": "A Stanford neuroscientist on creating luck. It is general self-improvement and two hours long.",
+    "scored_at": "2026-12-17T11:00:21.459904+00:00"
   },
   "fa38cca6fef6": {
     "score": 42,
@@ -8384,5 +8384,75 @@
     "filler": false,
     "reason": "Rillet's Stephen Hedlund on agentic ERP and AI agents reshaping finance and software pricing.",
     "scored_at": "2026-12-17T05:08:15.071952+00:00"
+  },
+  "d6dce3d30019": {
+    "score": 35,
+    "category": "news",
+    "filler": false,
+    "reason": "A daily headline roundup. The AI chip export hearing is relevant, but the format is the kind you skip.",
+    "scored_at": "2026-12-17T11:00:21.459904+00:00"
+  },
+  "df9dd15c470b": {
+    "score": 82,
+    "category": "sports",
+    "filler": false,
+    "reason": "Abdul El-Sayed, a physician and Senator-elect, on billionaire owners, gambling and sports economics. This is the business-of-sports angle you like.",
+    "scored_at": "2026-12-17T11:00:21.459904+00:00"
+  },
+  "cfa71e90c4e7": {
+    "score": 70,
+    "category": "business",
+    "filler": false,
+    "reason": "Covers the Nvidia-driven market selloff and AI regulation with Jonathan Kanter. Solid, though you get a lot of Prof G.",
+    "scored_at": "2026-12-17T11:00:21.459904+00:00"
+  },
+  "c8afcbd4bf96": {
+    "score": 72,
+    "category": "ai",
+    "filler": false,
+    "reason": "Covers Anthropic's IPO and the AI bubble risk, with Jacob Ward. It is well discussed and fits your AI business interest.",
+    "scored_at": "2026-12-17T11:00:21.459904+00:00"
+  },
+  "b8912e91bc15": {
+    "score": 74,
+    "category": "geopolitics",
+    "filler": false,
+    "reason": "A short Economist look at Saudi Arabia, the Houthis and MBS's absence, with Gregg Carlstrom. It follows your Saudi interest.",
+    "scored_at": "2026-12-17T11:00:21.459904+00:00"
+  },
+  "2b9ae5a54fd1": {
+    "score": 30,
+    "category": "other",
+    "filler": false,
+    "reason": "Coleman Hughes on race and DEI is outside your topics, despite a good guest.",
+    "scored_at": "2026-12-17T11:00:21.459904+00:00"
+  },
+  "724fc86773a4": {
+    "score": 80,
+    "category": "ai",
+    "filler": false,
+    "reason": "Odd Lots with Modal's co-founder on the GPU compute market. It ties AI business to supply-chain economics.",
+    "scored_at": "2026-12-17T11:00:21.459904+00:00"
+  },
+  "d93068ed2a1c": {
+    "score": 74,
+    "category": "healthcare",
+    "filler": false,
+    "reason": "Health policy researchers and a hospital executive on preventing medical debt. It speaks directly to health system strategy.",
+    "scored_at": "2026-12-17T11:00:21.459904+00:00"
+  },
+  "20c86ea53e44": {
+    "score": 30,
+    "category": "other",
+    "filler": false,
+    "reason": "Self-help on New Year's goals. It is off topic and two hours long.",
+    "scored_at": "2026-12-17T11:00:21.459904+00:00"
+  },
+  "e8934254b496": {
+    "score": 80,
+    "category": "comedy",
+    "filler": false,
+    "reason": "An Are You Garbage? episode with Ali Siddiq, who has been on Stavvy's World. It is your kind of comedy.",
+    "scored_at": "2026-12-17T11:00:21.459904+00:00"
   }
 }
