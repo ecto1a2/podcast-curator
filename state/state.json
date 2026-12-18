@@ -615,11 +615,11 @@
     },
     "The Ezra Klein Show|Michael Pollan's Journey to the Borderlands of Consciousness": {
       "candidate": null,
-      "checked": "2026-12-10T11:59:48.972148+00:00"
+      "checked": "2026-12-18T05:08:36.068157+00:00"
     },
     "The Ezra Klein Show|Something That Traditional Economics": {
       "candidate": null,
-      "checked": "2026-12-10T11:59:48.972148+00:00"
+      "checked": "2026-12-18T05:08:36.068157+00:00"
     },
     "Prof G Markets|Cal Newport: The AI Industry Is Betting": {
       "candidate": {
@@ -912,15 +912,6 @@
   },
   "health": [
     {
-      "date": "2026-12-03T06:52:33.357182+00:00",
-      "claude_ok": true,
-      "sent": 1,
-      "failed_feeds": [
-        "Nonzero with Robert Wright"
-      ],
-      "problem": null
-    },
-    {
       "date": "2026-12-03T12:41:08.728157+00:00",
       "claude_ok": true,
       "sent": 0,
@@ -1128,6 +1119,13 @@
       "sent": 0,
       "failed_feeds": [],
       "problem": null
+    },
+    {
+      "date": "2026-12-18T05:08:36.068157+00:00",
+      "claude_ok": true,
+      "sent": 1,
+      "failed_feeds": [],
+      "problem": null
     }
   ],
   "feedback": [
@@ -1211,12 +1209,17 @@
     ]
   },
   "last_run": {
-    "at": "2026-12-17T11:00:21.459904+00:00",
+    "at": "2026-12-18T05:08:36.068157+00:00",
     "dry_run": false,
-    "candidates": 456,
-    "scored": 26,
-    "changes": [],
-    "errors": []
+    "candidates": 429,
+    "scored": 128,
+    "changes": [
+      "sent (best available, score 93): We Might Be Drunk / Michael Che w/ Sam Morril & Mark Normand - We Might Be Drunk Podcast"
+    ],
+    "errors": [
+      "starred episode not found yet: The Ezra Klein Show / Michael Pollan's Journey to the Borderlands of Consciousness",
+      "starred episode not found yet: The Ezra Klein Show / Something That Traditional Economics"
+    ]
   },
   "checkin_meta": {
     "2": {

@@ -298,6 +298,29 @@
       "explore_reason": null,
       "added_at": "2026-12-16T11:08:18.811859+00:00",
       "kind": "discovery"
+    },
+    {
+      "id": "b5d3f99e8213",
+      "show": "We Might Be Drunk",
+      "title": "Michael Che w/ Sam Morril & Mark Normand - We Might Be Drunk Podcast",
+      "audio_url": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/pfx.vpixl.com/u8u9X/mgln.ai/e/1118/clrtpod.com/m/arttrk.com/p/YMH00/traffic.megaphone.fm/YMH1003310634.mp3",
+      "audio_type": "audio/mpeg",
+      "published": "2026-11-02T02:00:00Z",
+      "minutes": 91,
+      "description": "Michael Che joins Mark and Sam to talk about his new Netflix special, Shot in Minnesota, the origins of his brutal joke swaps with Colin Jost, and what really goes on behind the scenes at SNL. Plus, bombing at the Beacon, making his Letterman debut during Hurricane Sandy, awkward celebrity encounters, and why nobody wants reassurance after a terrible set. Watch Michael Che: Shot in Minnesota, streaming now on Netflix:https://www.netflix.com/title/82816770 Sponsored by: Whisker: Get 10% off your Litter-Robothttps://www.whisker.com/WMBD Willie’s Remedy: Get 20% off your first order with code WMB",
+      "link": "https://podcasts.apple.com/us/podcast/michael-che-w-sam-morril-mark-normand-we-might-be-drunk/id1548251094?i=1000799306594&uo=4",
+      "guid": "a7506d62-d15a-11f1-95a7-17304b651ac9",
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/e1/2b/1d/e12b1dd7-4316-8336-49a1-c91f5c05b64d/mza_11777513484654496970.jpeg/600x600bb.jpg",
+      "source": "search",
+      "score": 93,
+      "category": "comedy",
+      "reason": "Michael Che with Mark Normand and Sam Morril, two of your favorites. SNL stories and joke swaps.",
+      "buzz": null,
+      "buzz_note": null,
+      "explore_term": null,
+      "explore_reason": null,
+      "added_at": "2026-12-18T05:08:36.068157+00:00",
+      "kind": "discovery"
     }
   ],
   "history": [
@@ -775,6 +798,19 @@
       "minutes": 36,
       "kind": "discovery",
       "added_at": "2026-12-16T11:08:18.811859+00:00",
+      "removed_at": null,
+      "explore_term": null
+    },
+    {
+      "id": "b5d3f99e8213",
+      "show": "We Might Be Drunk",
+      "title": "Michael Che w/ Sam Morril & Mark Normand - We Might Be Drunk Podcast",
+      "source": "search",
+      "category": "comedy",
+      "score": 93,
+      "minutes": 91,
+      "kind": "discovery",
+      "added_at": "2026-12-18T05:08:36.068157+00:00",
       "removed_at": null,
       "explore_term": null
     }
