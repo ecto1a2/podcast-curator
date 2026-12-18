@@ -912,15 +912,6 @@
   },
   "health": [
     {
-      "date": "2026-12-03T12:41:08.728157+00:00",
-      "claude_ok": true,
-      "sent": 0,
-      "failed_feeds": [
-        "Nonzero with Robert Wright"
-      ],
-      "problem": null
-    },
-    {
       "date": "2026-12-04T05:35:23.606391+00:00",
       "claude_ok": true,
       "sent": 1,
@@ -1126,6 +1117,13 @@
       "sent": 1,
       "failed_feeds": [],
       "problem": null
+    },
+    {
+      "date": "2026-12-18T11:00:27.179488+00:00",
+      "claude_ok": true,
+      "sent": 0,
+      "failed_feeds": [],
+      "problem": null
     }
   ],
   "feedback": [
@@ -1209,17 +1207,12 @@
     ]
   },
   "last_run": {
-    "at": "2026-12-18T05:08:36.068157+00:00",
+    "at": "2026-12-18T11:00:27.179488+00:00",
     "dry_run": false,
-    "candidates": 429,
-    "scored": 128,
-    "changes": [
-      "sent (best available, score 93): We Might Be Drunk / Michael Che w/ Sam Morril & Mark Normand - We Might Be Drunk Podcast"
-    ],
-    "errors": [
-      "starred episode not found yet: The Ezra Klein Show / Michael Pollan's Journey to the Borderlands of Consciousness",
-      "starred episode not found yet: The Ezra Klein Show / Something That Traditional Economics"
-    ]
+    "candidates": 427,
+    "scored": 40,
+    "changes": [],
+    "errors": []
   },
   "checkin_meta": {
     "2": {
