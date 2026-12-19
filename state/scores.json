@@ -5246,15 +5246,15 @@
     "score": 90,
     "category": "ai",
     "filler": false,
-    "reason": "Daniel Kokotajlo and Ege Erdil on Dwarkesh debate the intelligence explosion, which is deep AI risk from sharp guests.",
-    "scored_at": "2026-12-12T05:57:53.723999+00:00"
+    "reason": "Daniel Kokotajlo and Ege Erdil on intelligence explosion odds and AI risk; Dwarkesh at his sharpest.",
+    "scored_at": "2026-12-19T10:52:35.413714+00:00"
   },
   "f69127392a6e": {
-    "score": 60,
+    "score": 62,
     "category": "comedy",
     "filler": false,
-    "reason": "Santino with Heather McMahan is an easy comedy listen, though she is not one of your core comics.",
-    "scored_at": "2026-12-12T05:57:53.723999+00:00"
+    "reason": "Santino with Heather McMahan; fine comedy listen, though she's not one of your core comedians.",
+    "scored_at": "2026-12-19T10:52:35.413714+00:00"
   },
   "99efd420b605": {
     "score": 77,
@@ -6349,11 +6349,11 @@
     "scored_at": "2026-12-12T05:57:53.723999+00:00"
   },
   "d7bc757a8013": {
-    "score": 60,
+    "score": 64,
     "category": "comedy",
     "filler": false,
-    "reason": "Santino with British stand-up Red Richardson is a fun comedy hang, though he's not one of your core comics.",
-    "scored_at": "2026-12-12T05:57:53.723999+00:00"
+    "reason": "Santino with British stand-up Red Richardson; a solid comedy hang.",
+    "scored_at": "2026-12-19T10:52:35.413714+00:00"
   },
   "dd09b8069d28": {
     "score": 30,
@@ -7602,46 +7602,46 @@
     "scored_at": "2026-12-11T11:52:32.578423+00:00"
   },
   "1e2efb081fe7": {
-    "score": 58,
-    "category": "systems",
+    "score": 55,
+    "category": "business",
     "filler": false,
-    "reason": "Planet Money on FEMA flood insurance incentives is a smart systems story, though it is only loosely tied to your core topics.",
-    "scored_at": "2026-12-12T05:57:53.723999+00:00"
+    "reason": "Short Planet Money on FEMA flood insurance incentives; a sharp economics-of-incentives story, but off your core topics.",
+    "scored_at": "2026-12-19T10:52:35.413714+00:00"
   },
   "6dd04cd21305": {
-    "score": 52,
+    "score": 45,
     "category": "business",
     "filler": false,
-    "reason": "AI trade cracks and data center financing are on theme, but this is a stock-picking panel, not deep analysis.",
-    "scored_at": "2026-12-12T05:57:53.723999+00:00"
+    "reason": "AI stock chatter from retail-investor hosts; light on the AI strategy depth you prefer.",
+    "scored_at": "2026-12-19T10:52:35.413714+00:00"
   },
   "400310e0a79e": {
-    "score": 62,
+    "score": 58,
     "category": "business",
     "filler": false,
-    "reason": "A short, solid Journal piece on Mamdani's playbook for regulating big tech like Amazon, though it is not an AI story.",
-    "scored_at": "2026-12-12T05:57:53.723999+00:00"
+    "reason": "Short Journal episode on Mamdani regulating Amazon delivery; a tech-regulation angle, not core AI.",
+    "scored_at": "2026-12-19T10:52:35.413714+00:00"
   },
   "2b99e2838f52": {
-    "score": 55,
+    "score": 50,
     "category": "big_ideas",
     "filler": false,
-    "reason": "Qualia and functionalism connect to your consciousness interest, but this is dense academic close reading, and it's only part one.",
-    "scored_at": "2026-12-12T05:57:53.723999+00:00"
+    "reason": "Dense paper-reading on qualia and functionalism; fits your consciousness interest, but it's a part one close-read.",
+    "scored_at": "2026-12-19T10:52:35.413714+00:00"
   },
   "f48d0ad53076": {
-    "score": 66,
+    "score": 62,
     "category": "big_ideas",
     "filler": false,
-    "reason": "Within Reason with Jonny Thomson on utilitarian ethics suits your philosophy taste, though it is not consciousness-focused.",
-    "scored_at": "2026-12-12T05:57:53.723999+00:00"
+    "reason": "Within Reason with Jonny Thomson on utilitarianism; solid philosophy on a show you've starred.",
+    "scored_at": "2026-12-19T10:52:35.413714+00:00"
   },
   "c013e76d8cf6": {
-    "score": 62,
+    "score": 66,
     "category": "comedy",
     "filler": false,
-    "reason": "Andrew Santino hosts Lamorne Morris, a funny and loose conversation, though a bit outside your core comedians.",
-    "scored_at": "2026-12-12T05:57:53.723999+00:00"
+    "reason": "Andrew Santino hosts Lamorne Morris, a funny, easy comedy listen for chores.",
+    "scored_at": "2026-12-19T10:52:35.413714+00:00"
   },
   "7c980f26906d": {
     "score": 35,
@@ -7665,11 +7665,11 @@
     "scored_at": "2026-12-12T05:57:53.723999+00:00"
   },
   "5696f0e76ebb": {
-    "score": 66,
+    "score": 70,
     "category": "comedy",
     "filler": false,
-    "reason": "Sam Tallent and Nathan Lund together again, a pairing you loved on Stavvy's World; a loose, long touring-stories hang.",
-    "scored_at": "2026-12-12T05:57:53.723999+00:00"
+    "reason": "Sam Tallent and Nathan Lund, whom you liked on Stavvy's World, swapping touring stories.",
+    "scored_at": "2026-12-19T10:52:35.413714+00:00"
   },
   "0057c556fd92": {
     "score": 62,
@@ -8769,5 +8769,33 @@
     "filler": false,
     "reason": "AI 2027 recap with Daniel Kokotajlo's forecasts; a quick AI-risk primer, but a summary.",
     "scored_at": "2026-12-19T04:59:19.367175+00:00"
+  },
+  "44df0884ade6": {
+    "score": 80,
+    "category": "ai",
+    "filler": false,
+    "reason": "Year-end AI review with Hayden Field on agents, backlash, and Big Tech power; fits your AI focus and Decoder taste.",
+    "scored_at": "2026-12-19T10:52:35.413714+00:00"
+  },
+  "ff54b16fc38b": {
+    "score": 30,
+    "category": "business",
+    "filler": false,
+    "reason": "Short personal-resolutions newsletter read; not the markets or AI depth you want.",
+    "scored_at": "2026-12-19T10:52:35.413714+00:00"
+  },
+  "3976ab782085": {
+    "score": 35,
+    "category": "business",
+    "filler": true,
+    "reason": "Scott Galloway's predictions read aloud as an article; you wanted less Prof G.",
+    "scored_at": "2026-12-19T10:52:35.413714+00:00"
+  },
+  "69560ad2ca43": {
+    "score": 50,
+    "category": "big_ideas",
+    "filler": false,
+    "reason": "Joe Hudson, coach to Sam Altman, on personal change; self-help tilt and two hours long.",
+    "scored_at": "2026-12-19T10:52:35.413714+00:00"
   }
 }

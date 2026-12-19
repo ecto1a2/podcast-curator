@@ -406,12 +406,12 @@
     },
     "The Knowledge Project": {
       "url": "https://feeds.megaphone.fm/FSMI7575968096",
-      "checked": "2026-11-19T10:25:12.507568+00:00",
+      "checked": "2026-12-19T10:52:35.413714+00:00",
       "matched": "The Knowledge Project"
     },
     "The Intelligence from The Economist": {
       "url": "https://access.acast.com/rss/d556eb54-6160-4c85-95f4-47d9f5216c49",
-      "checked": "2026-11-19T10:25:12.507568+00:00",
+      "checked": "2026-12-19T10:52:35.413714+00:00",
       "matched": "The Intelligence from The Economist"
     },
     "Are You Garbage? Comedy Podcast": {
@@ -912,13 +912,6 @@
   },
   "health": [
     {
-      "date": "2026-12-04T11:21:31.513319+00:00",
-      "claude_ok": true,
-      "sent": 0,
-      "failed_feeds": [],
-      "problem": null
-    },
-    {
       "date": "2026-12-05T05:27:10.036990+00:00",
       "claude_ok": true,
       "sent": 1,
@@ -1124,6 +1117,13 @@
       "sent": 0,
       "failed_feeds": [],
       "problem": null
+    },
+    {
+      "date": "2026-12-19T10:52:35.413714+00:00",
+      "claude_ok": true,
+      "sent": 1,
+      "failed_feeds": [],
+      "problem": null
     }
   ],
   "feedback": [
@@ -1207,14 +1207,14 @@
     ]
   },
   "last_run": {
-    "at": "2026-12-19T04:59:19.367175+00:00",
+    "at": "2026-12-19T10:52:35.413714+00:00",
     "dry_run": false,
-    "candidates": 407,
-    "scored": 59,
-    "changes": [],
-    "errors": [
-      "could not find a feed for discovery show 'The Blocks with Neal Brennan' (closest: I Wish I Knew w/ Neal Brennan)"
-    ]
+    "candidates": 403,
+    "scored": 14,
+    "changes": [
+      "sent (short pick, score 94): The Journal. / A Sneak Peek Into Anthropic’s Business"
+    ],
+    "errors": []
   },
   "checkin_meta": {
     "2": {

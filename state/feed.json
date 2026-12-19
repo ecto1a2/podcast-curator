@@ -1,29 +1,6 @@
 {
   "items": [
     {
-      "id": "b7b2f7013367",
-      "show": "Odd Lots",
-      "title": "Ezra Klein on Bottlenecks and the AI Boom",
-      "audio_url": "https://podtrac.com/pts/redirect.mp3/tracking.swap.fm/track/UVBrz8bN8aM2Xe47PEPu/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/8a94442e-5a74-4fa2-8b8d-ae27003a8d6b/4a732a07-ba06-4c09-b29b-b514016c98f3/audio.mp3?utm_source=Podcast&in_playlist=982f5071-765c-403d-969d-ae27003a8d83",
-      "audio_type": "audio/mpeg",
-      "published": "2026-12-03T09:00:00+00:00",
-      "minutes": 62,
-      "description": "There's so much that happened in 2026 — from the ups and downs of the AI trade to the Nvidia scandal, plus the historic results of the US midterms. In this episode, we speak with Ezra Klein, New York Time s columnist and host of The Ezra Klein Show . Like us, he's spent much of this year thinking about AI and its impact on the world. Ezra argues that we may get incredibly advanced AI — good enough to crack some of the world's most famous math problems — and still see little change in actual productivity, since progress depends on changing the physical world, which is still very hard. We also t",
-      "link": "https://omny.fm/shows/odd-lots/ezra-klein-on-bottlenecks-and-the-ai-boom",
-      "guid": "4a732a07-ba06-4c09-b29b-b514016c98f3",
-      "image": "https://www.omnycontent.com/d/playlist/e73c998e-6e60-432f-8610-ae210140c5b1/8a94442e-5a74-4fa2-8b8d-ae27003a8d6b/982f5071-765c-403d-969d-ae27003a8d83/image.jpg?t=1681322812&size=Large",
-      "source": "discovery",
-      "score": 93,
-      "category": "ai",
-      "reason": "Ezra Klein on AI bottlenecks and the AI boom, with Odd Lots hosts, hits your top themes.",
-      "buzz": null,
-      "buzz_note": null,
-      "explore_term": null,
-      "explore_reason": null,
-      "added_at": "2026-12-05T05:27:10.036990+00:00",
-      "kind": "discovery"
-    },
-    {
       "id": "8190f9a0a522",
       "show": "Conversations with Tyler",
       "title": "Dan Wang on What China and America Can Learn from Each Other",
@@ -297,6 +274,29 @@
       "explore_term": null,
       "explore_reason": null,
       "added_at": "2026-12-18T05:08:36.068157+00:00",
+      "kind": "discovery"
+    },
+    {
+      "id": "f91ba9e79760",
+      "show": "The Journal.",
+      "title": "A Sneak Peek Into Anthropic’s Business",
+      "audio_url": "https://pdst.fm/e/traffic.megaphone.fm/WSJ6473319531.mp3",
+      "audio_type": "audio/mpeg",
+      "published": "2026-10-21T20:34:00+00:00",
+      "minutes": 18,
+      "description": "Anthropic is preparing for what could be one of the biggest IPOs in history. WSJ's Anissa Gardizy got a look at a draft of the company's S-1. It reveals soaring revenue, a business heavily reliant on a few customers and a long list of risk factors, including the possibility of a catastrophic AI incident. Ryan Knutson hosts. Further Listening: - The Great AI Freakout Has Begun - A Data Center Offered $26 Million for Her Land. She Said No. Sign up for WSJ’s free What’s News newsletter. Learn more about your ad choices. Visit megaphone.fm/adchoices",
+      "link": "",
+      "guid": "f52c324c-cd8f-11f1-98a9-8fd4af4ec809",
+      "image": "https://megaphone.imgix.net/podcasts/b84f9932-8174-11e9-bbd8-7f261513f0c9/image/d84a4f4d55158df9d14f6f2d4b219a28.jpg?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
+      "source": "seed",
+      "score": 94,
+      "category": "ai",
+      "reason": "Anthropic's S-1 revealed: revenue, customer concentration and catastrophic-risk disclosures, squarely your AI-business lane and a starred episode.",
+      "buzz": null,
+      "buzz_note": null,
+      "explore_term": null,
+      "explore_reason": null,
+      "added_at": "2026-12-19T10:52:35.413714+00:00",
       "kind": "discovery"
     }
   ],
@@ -632,7 +632,7 @@
       "minutes": 62,
       "kind": "discovery",
       "added_at": "2026-12-05T05:27:10.036990+00:00",
-      "removed_at": null,
+      "removed_at": "2026-12-19T10:52:35.413714+00:00",
       "explore_term": null
     },
     {
@@ -788,6 +788,19 @@
       "minutes": 91,
       "kind": "discovery",
       "added_at": "2026-12-18T05:08:36.068157+00:00",
+      "removed_at": null,
+      "explore_term": null
+    },
+    {
+      "id": "f91ba9e79760",
+      "show": "The Journal.",
+      "title": "A Sneak Peek Into Anthropic’s Business",
+      "source": "seed",
+      "category": "ai",
+      "score": 94,
+      "minutes": 18,
+      "kind": "discovery",
+      "added_at": "2026-12-19T10:52:35.413714+00:00",
       "removed_at": null,
       "explore_term": null
     }
