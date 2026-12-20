@@ -1120,19 +1120,32 @@ def read_checkin_replies(state):
 
 def topic_poll(state):
     system = taste_context(state.get("feedback", []))
-    user = ("Suggest 3 new podcast topics or shows this listener has not mentioned but would likely enjoy, "
-            "based on the profile and starred examples. One line each, under 15 words, labeled A, B, C. "
-            "Reply with only the three lines.")
+    sources = load_json(CFG / "sources.json", {})
+    exp = state.get("expansion", {})
+    known = ([x["name"] for x in sources.get("subscribed", [])] + sources.get("discovery_shows", [])
+             + sources.get("excluded_shows", []) + sources.get("people", []) + sources.get("topics", [])
+             + [t["term"] for t in exp.get("terms", [])] + exp.get("blocked", []))
+    user = ("Suggest 5 new podcast topics or shows this listener has not mentioned but would likely enjoy, "
+            "based on the profile and starred examples. Never suggest anything on this list, which the listener "
+            "already gets or rejected: " + "; ".join(known) + ". "
+            "One line each, under 15 words, starting with the show or topic name, labeled A to E. "
+            "Reply with only the five lines.")
     try:
         reply = claude(system, user, 1500).strip()
         if not reply:
             warn("topic poll came back empty")
-        out = {}
+        lines = []
         for line in reply.splitlines():
-            m = re.match(r"^\W*([ABC])[.):]\s*(.+)", line.strip())
-            if m:
-                out[m.group(1)] = m.group(2).strip()
-        return out
+            m = re.match(r"^\W*([A-E])[.):]\s*(.+)", line.strip())
+            if not m:
+                continue
+            text = m.group(2).strip()
+            name = re.split(r"\s[-:\u2013\u2014]\s|:\s|\s\(", text, maxsplit=1)[0]
+            if any(overlap(name, k) >= 0.8 or overlap(k, name) >= 0.8 for k in known if k):
+                log(f"topic poll: skipped {name}, already known")
+                continue
+            lines.append(text)
+        return dict(zip("ABC", lines[:3]))
     except Exception as e:
         warn(f"topic poll skipped: {e}")
         return {}
