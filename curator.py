@@ -773,7 +773,7 @@ def select(pool, cands, feed_state):
         h = {"id": c["id"], "show": c["show"], "title": c["title"], "source": c["source"],
              "category": c.get("category"), "score": c.get("score"), "minutes": c.get("minutes"),
              "kind": kind, "added_at": entry["added_at"], "removed_at": None,
-             "explore_term": c.get("explore_term")}
+             "explore_term": c.get("explore_term"), "blurb": short(c.get("reason") or "", 200) or blurb(c.get("description"))}
         history.append(h)
         week.append(h)
         seen.add(c["id"])
@@ -1035,6 +1035,7 @@ TICK = re.compile(r"^\s*[-*] \[([ xX])\] .*?<!-- (.+?) -->")
 def parse_ticks(body, meta):
     """Turn ticked checkboxes into plain feedback text and interest actions."""
     picks, poll, terms = meta.get("picks", []), meta.get("poll", {}), meta.get("terms", [])
+    pick_terms = meta.get("pick_terms", [])
     groups, actions = {}, []
     for line in (body or "").splitlines():
         m = TICK.match(line)
@@ -1042,9 +1043,12 @@ def parse_ticks(body, meta):
             continue
         kind, *rest = m.group(2).split(":")
         if kind == "p" and len(rest) == 2 and rest[0].isdigit() and int(rest[0]) <= len(picks):
-            groups.setdefault({"loved": "Very interested in", "fine": "Somewhat interested in",
+            groups.setdefault({"loved": "Listened and loved", "fine": "Looks interesting (may not have listened yet)",
                                "skipped": "Not interested in"}.get(rest[1], rest[1]),
                                []).append(picks[int(rest[0]) - 1])
+            term = pick_terms[int(rest[0]) - 1] if int(rest[0]) <= len(pick_terms) else None
+            if term:  # a rating on a trial-interest pick decides that interest
+                actions.append((term, {"loved": "keep", "fine": "refresh", "skipped": "drop_trial"}.get(rest[1])))
         elif kind == "t" and rest and rest[0] in poll:
             groups.setdefault("Wants this new topic", []).append(poll[rest[0]])
         elif kind == "e" and len(rest) == 2 and rest[0].isdigit() and int(rest[0]) <= len(terms):
@@ -1058,7 +1062,7 @@ def parse_ticks(body, meta):
     return text, actions
 
 
-def apply_term_actions(state, actions):
+def apply_term_actions(state, actions, when=None):
     exp = state.setdefault("expansion", {"terms": [], "last_run": None})
     blocked = exp.setdefault("blocked", [])
     for term, act in actions:
@@ -1068,10 +1072,16 @@ def apply_term_actions(state, actions):
             if act == "keep" and not t.get("kept"):
                 t["kept"] = True
                 log(f"you kept: {term}")
-            elif act == "drop":
+            elif act == "refresh" and when and not t.get("kept"):
+                when_iso = when.replace("Z", "+00:00")
+                if when_iso > t["added"]:
+                    t["added"] = when_iso
+                    log(f"you showed interest, trial extended: {term}")
+            elif act == "drop" or (act == "drop_trial" and not t.get("kept")):
                 exp["terms"].remove(t)
                 log(f"you dropped: {term}")
-        if act == "drop" and term.lower() not in blocked:
+        if act in ("drop", "drop_trial") and term.lower() not in blocked and not any(
+                t["term"] == term and t.get("kept") for t in exp["terms"]):
             blocked.append(term.lower())
 
 
@@ -1088,7 +1098,7 @@ def read_checkin_replies(state):
         n = str(issue["number"])
         meta = metas.get(n, {"picks": picks_by_issue.get(n, [])})
         text, actions = parse_ticks(issue.get("body"), meta)
-        apply_term_actions(state, actions)
+        apply_term_actions(state, actions, issue.get("created_at"))
         if text:
             key = f"body-{n}"
             entry = next((f for f in feedback if f["comment_id"] == key), None)
@@ -1128,6 +1138,13 @@ def topic_poll(state):
         return {}
 
 
+def blurb(desc, n=180):
+    """First sentence of an episode description, for the check-in."""
+    d = clean_text(desc or "", 2000)
+    m = re.match(r"(.+?[.!?])(\s|$)", d)
+    return short((m.group(1) if m else d).strip(), n)
+
+
 def short(s, n=90):
     return s if len(s) <= n else s[:n - 1].rstrip() + "…"
 
@@ -1146,35 +1163,42 @@ def weekly_checkin(feed_state, state, dry):
     if not os.environ.get("FORCE_CHECKIN") and (not is_day or recent):
         return
     week = [h for h in feed_state.get("history", []) if days_ago(h["added_at"]) < 7]
-    picks = [f"{h['show']}: {h['title']}" for h in week if h.get("kind") != "regular"]
+    week_picks = [h for h in week if h.get("kind") != "regular"]
+    picks = [f"{h['show']}: {h['title']}" for h in week_picks]
+    pick_terms = [h.get("explore_term") for h in week_picks]
+    items_by_id = {it["id"]: it for it in feed_state.get("items", [])}
+    blurbs = [h.get("blurb") or short(items_by_id.get(h["id"], {}).get("reason") or "", 200)
+              or blurb(items_by_id.get(h["id"], {}).get("description")) for h in week_picks]
     poll = {} if dry else topic_poll(state)
-    # only ask about exploration terms that already sent an episode; untested ones expire on their own
-    terms = [t["term"] for t in active_terms(state) if not t.get("kept") and t.get("hits", 0) > 0]
+    # trial interests are reviewed once a month (first check-in of the month); pick ratings handle the rest
+    monthly = eastern_date(NOW.isoformat()).day <= 7
+    terms = [t["term"] for t in active_terms(state) if not t.get("kept")] if monthly else []
     reasons = {t["term"]: t.get("reason", "") for t in active_terms(state)}
     user = SETTINGS.get("github_username")
     lines = [
         (f"@{user} " if user else "") + "One-minute check-in. Open this on GitHub (web or app) to tap the boxes. "
-        "Leave anything blank if you have no opinion.",
+        "Leave anything blank if you have no opinion. You do not need to have listened.",
         "",
         "**Health**",
         health_summary(state, len(week)),
         "",
-        "### Very interested",
+        "### This week's picks",
     ]
     if not picks:
         lines.append("No discovery picks this week.")
-    lines += [f"- [ ] {short(p, 80)} <!-- p:{i}:loved -->" for i, p in enumerate(picks, 1)]
+    for i, (p, b, t) in enumerate(zip(picks, blurbs, pick_terms), 1):
+        lines.append(f"{i}. **{short(p, 100)}**" + (f" {b}" if b else "") + (f" _(trying: {t})_" if t else ""))
     if picks:
-        lines += ["", "### Somewhat interested"]
+        lines += ["", "### Listened and loved"]
+        lines += [f"- [ ] {short(p, 80)} <!-- p:{i}:loved -->" for i, p in enumerate(picks, 1)]
+        lines += ["", "### Looks interesting"]
         lines += [f"- [ ] {short(p, 80)} <!-- p:{i}:fine -->" for i, p in enumerate(picks, 1)]
         lines += ["", "### Not for me"]
         lines += [f"- [ ] {short(p, 80)} <!-- p:{i}:skipped -->" for i, p in enumerate(picks, 1)]
     if terms:
-        lines += ["", "### New interests that sent you an episode (keep makes it permanent, drop stops it)"]
+        lines += ["", "### Monthly trial list review (tick only to drop, everything else stays on trial)"]
     for i, t in enumerate(terms, 1):
-        why = f" ({reasons[t]})" if reasons.get(t) else ""
-        lines.append(f"- [ ] Keep {t}{why} <!-- e:{i}:keep -->")
-        lines.append(f"- [ ] Drop {t} <!-- e:{i}:drop -->")
+        lines.append(f"- [ ] Drop {t}" + (f" ({reasons[t]})" if reasons.get(t) else "") + f" <!-- e:{i}:drop -->")
     if poll:
         lines += ["", "### New topics to try"]
     for k, v in poll.items():
@@ -1187,7 +1211,8 @@ def weekly_checkin(feed_state, state, dry):
     try:
         issue = gh("POST", "/issues", {"title": f"Podcast check-in: week of {NOW.strftime('%b %d')}",
                                        "body": "\n".join(lines)})
-        state.setdefault("checkin_meta", {})[str(issue["number"])] = {"picks": picks, "poll": poll, "terms": terms}
+        state.setdefault("checkin_meta", {})[str(issue["number"])] = {"picks": picks, "poll": poll, "terms": terms,
+                                                                    "pick_terms": pick_terms}
         state["last_checkin_at"] = NOW.isoformat()
         log(f"opened check-in issue #{issue['number']}")
     except Exception as e:
