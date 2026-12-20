@@ -4777,15 +4777,15 @@
     "score": 12,
     "category": "other",
     "filler": false,
-    "reason": "Church staff burnout and culture; it has nothing to do with AI, healthcare strategy, or your other topics.",
-    "scored_at": "2026-12-12T05:57:53.723999+00:00"
+    "reason": "A church staff-culture conversation with no real link to AI or health system strategy.",
+    "scored_at": "2026-12-20T15:43:32.186399+00:00"
   },
   "f673117d8422": {
-    "score": 12,
+    "score": 11,
     "category": "other",
     "filler": false,
-    "reason": "A pastor on church staff culture; the stated AI and digital health angle doesn't appear in the episode.",
-    "scored_at": "2026-12-12T05:57:53.723999+00:00"
+    "reason": "A church leadership episode about staff culture, off-topic for your interests.",
+    "scored_at": "2026-12-20T15:43:32.186399+00:00"
   },
   "31548a64d2bd": {
     "score": 18,
@@ -6384,11 +6384,11 @@
     "scored_at": "2026-12-14T06:24:56.632085+00:00"
   },
   "f54058222aa1": {
-    "score": 66,
+    "score": 58,
     "category": "healthcare",
     "filler": false,
-    "reason": "STAT's take on the coming FDA-approved psychedelics and health system readiness is a short, relevant healthcare listen.",
-    "scored_at": "2026-12-12T05:57:53.723999+00:00"
+    "reason": "Short look at how the health system will handle the first FDA-approved psychedelics, though it is more biotech than strategy.",
+    "scored_at": "2026-12-20T15:43:32.186399+00:00"
   },
   "8f31cb115c6c": {
     "score": 50,
@@ -8944,5 +8944,26 @@
     "filler": false,
     "reason": "Religious conversation about forgiveness and spiritual abuse, which doesn't match your interests.",
     "scored_at": "2026-12-20T14:01:25.294010+00:00"
+  },
+  "95fa8549efc2": {
+    "score": 45,
+    "category": "comedy",
+    "filler": false,
+    "reason": "Tim Dillon is funny in small doses, but this politics-and-family rant is outside your core comedians.",
+    "scored_at": "2026-12-20T15:43:32.186399+00:00"
+  },
+  "3a6e79aa0fb1": {
+    "score": 72,
+    "category": "healthcare",
+    "filler": false,
+    "reason": "STAT's short 2027 biotech outlook covers RFK Jr., the FDA, and measles, which is useful for a health strategist.",
+    "scored_at": "2026-12-20T15:43:32.186399+00:00"
+  },
+  "5cff278caf6e": {
+    "score": 84,
+    "category": "big_ideas",
+    "filler": false,
+    "reason": "Anil Seth on AI consciousness and Anthropic's constitution fits your consciousness and AI interests, in the vein of Annaka Harris.",
+    "scored_at": "2026-12-20T15:43:32.186399+00:00"
   }
 }

@@ -298,6 +298,29 @@
       "explore_reason": null,
       "added_at": "2026-12-20T10:16:25.284689+00:00",
       "kind": "discovery"
+    },
+    {
+      "id": "f931a1bc141d",
+      "show": "The Heart of Healthcare | A Digital Health Podcast",
+      "title": "Anthropic’s Bet on the Future of Healthcare | Healthcare and Life Sciences Lead, Sarah Russell",
+      "audio_url": "https://rss.art19.com/episodes/09ec345e-ccec-4e35-8084-d28a057fb017.mp3?rss_browser=BAhJIgxNb3ppbGxhBjoGRVQ%3D--4f04cd103bfdd3e94cbbb356ead53321a4d63e94",
+      "audio_type": "audio/mpeg",
+      "published": "2026-09-14T06:00:00+00:00",
+      "minutes": 33,
+      "description": "Sarah Russell picked up a phrase at her new job at Anthropic: a \"non-regrettable primitive.\" It's how she describes the kind of infrastructure she thinks Anthropic should be building in healthcare, and it says a lot about how one of the most closely watched companies in health AI is positioning itself. In this episode, Steve talks with Sarah Russell, MD healthcare and life sciences lead at Anthropic. This conversation comes as Anthropic heads toward what's shaping up to be one of the most anticipated IPOs in years.We cover:What Anthropic is doing in healthcareWhy HIPAA is struggling to keep up",
+      "link": "",
+      "guid": "gid://art19-episode-locator/V0/-EodhOL8yXeS0Gj19919DKDBhrhR8CnTgPJK6Fqh_hY",
+      "image": "https://content.production.cdn.art19.com/images/25/c0/b4/9b/25c0b49b-412e-473a-93be-c1a6ae510c70/d4731582aee5a5fe3d49003ad119c2fb7594d8f36f54e0452ba96dc9a64491ebd329ecbbf8d323b4f22f0b61add1b65e44dd2d91170b930c03274c2a24726d8a.jpeg",
+      "source": "seed",
+      "score": 93,
+      "category": "healthcare",
+      "reason": "Anthropic's healthcare lead Sarah Russell on the company's health strategy; AI, healthcare and Anthropic in one.",
+      "buzz": null,
+      "buzz_note": null,
+      "explore_term": null,
+      "explore_reason": null,
+      "added_at": "2026-12-20T15:43:32.186399+00:00",
+      "kind": "discovery"
     }
   ],
   "history": [
@@ -816,6 +839,20 @@
       "added_at": "2026-12-20T10:16:25.284689+00:00",
       "removed_at": null,
       "explore_term": null
+    },
+    {
+      "id": "f931a1bc141d",
+      "show": "The Heart of Healthcare | A Digital Health Podcast",
+      "title": "Anthropic’s Bet on the Future of Healthcare | Healthcare and Life Sciences Lead, Sarah Russell",
+      "source": "seed",
+      "category": "healthcare",
+      "score": 93,
+      "minutes": 33,
+      "kind": "discovery",
+      "added_at": "2026-12-20T15:43:32.186399+00:00",
+      "removed_at": null,
+      "explore_term": null,
+      "blurb": "Anthropic's healthcare lead Sarah Russell on the company's health strategy; AI, healthcare and Anthropic in one."
     }
   ]
 }
