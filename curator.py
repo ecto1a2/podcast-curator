@@ -438,9 +438,13 @@ def active_terms(state):
 
 
 EXPANSION_INSTRUCTIONS = """You widen the search net for a podcast curator serving one listener, described below.
-Propose new people, shows, and topics to search that are close to, or one step beyond, what the listener already likes.
-- Tier 2: direct neighbors. Comedians in the same circles, thinkers who debate or resemble the listener's favorites, shows similar to ones they star.
-- Tier 3: one step further. Adjacent subjects that connect clearly to a listed interest (for example, drug trade to sanctions and shadow shipping).
+Propose new search terms that are close to, or one step beyond, what the listener already likes.
+Prefer broad topic keywords. A topic such as "hospital strategy" or "AI in drug discovery" matches many episodes
+across many shows, so it finds more relevant picks than one person's name. Topics should be 2 to 4 plain words that
+podcast titles and descriptions actually use. Avoid hyper-specific phrases like "fentanyl precursor supply chain China".
+Propose at most one person per week, and only when they appear on many podcasts and match a listed interest closely.
+- Tier 2: direct neighbors of a listed interest.
+- Tier 3: one step further. Adjacent subjects that connect clearly to a listed interest (for example, drug trade to sanctions).
 Every proposal must connect to a listed interest. Never propose anything from the "never" list or unrelated subjects.
 Do not repeat anything already being searched.
 Reply with only a JSON object:
@@ -1144,7 +1148,8 @@ def weekly_checkin(feed_state, state, dry):
     week = [h for h in feed_state.get("history", []) if days_ago(h["added_at"]) < 7]
     picks = [f"{h['show']}: {h['title']}" for h in week if h.get("kind") != "regular"]
     poll = {} if dry else topic_poll(state)
-    terms = [t["term"] for t in active_terms(state) if not t.get("kept")]
+    # only ask about exploration terms that already sent an episode; untested ones expire on their own
+    terms = [t["term"] for t in active_terms(state) if not t.get("kept") and t.get("hits", 0) > 0]
     reasons = {t["term"]: t.get("reason", "") for t in active_terms(state)}
     user = SETTINGS.get("github_username")
     lines = [
@@ -1165,9 +1170,11 @@ def weekly_checkin(feed_state, state, dry):
         lines += ["", "### Not for me"]
         lines += [f"- [ ] {short(p, 80)} <!-- p:{i}:skipped -->" for i, p in enumerate(picks, 1)]
     if terms:
-        lines += ["", "### New interests being explored (tick only to drop)"]
+        lines += ["", "### New interests that sent you an episode (keep makes it permanent, drop stops it)"]
     for i, t in enumerate(terms, 1):
-        lines.append(f"- [ ] Drop {t}" + (f" ({reasons[t]})" if reasons.get(t) else "") + f" <!-- e:{i}:drop -->")
+        why = f" ({reasons[t]})" if reasons.get(t) else ""
+        lines.append(f"- [ ] Keep {t}{why} <!-- e:{i}:keep -->")
+        lines.append(f"- [ ] Drop {t} <!-- e:{i}:drop -->")
     if poll:
         lines += ["", "### New topics to try"]
     for k, v in poll.items():

@@ -13,7 +13,7 @@
 
   "_exploration": "Each week Claude proposes new adjacent people, shows, and topics. Up to explore_per_week of the discovery picks come from them. Terms expire after expansion_ttl_days unless they prove themselves.",
   "explore_per_week": 3,
-  "expansion_new_per_week": 8,
+  "expansion_new_per_week": 3,
   "expansion_max_active": 30,
   "expansion_ttl_days": 42,
   "feed_window_days": 14,
