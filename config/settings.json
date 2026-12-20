@@ -12,7 +12,7 @@
   "max_seeds_per_week": 2,
 
   "_exploration": "Each week Claude proposes new adjacent people, shows, and topics. Up to explore_per_week of the discovery picks come from them. Terms expire after expansion_ttl_days unless they prove themselves. Rating a trial pick Listened and loved makes its term permanent, Looks interesting extends the trial, Not for me drops it. The full trial list is reviewed in the first check-in of each month.",
-  "explore_per_week": 3,
+  "explore_per_week": 5,
   "expansion_new_per_week": 5,
   "expansion_max_active": 40,
   "expansion_ttl_days": 56,
