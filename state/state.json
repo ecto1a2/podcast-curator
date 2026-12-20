@@ -912,13 +912,6 @@
   },
   "health": [
     {
-      "date": "2026-12-05T11:14:24.790705+00:00",
-      "claude_ok": true,
-      "sent": 0,
-      "failed_feeds": [],
-      "problem": null
-    },
-    {
       "date": "2026-12-06T05:27:38.017221+00:00",
       "claude_ok": true,
       "sent": 1,
@@ -1126,6 +1119,13 @@
         "The Prof G Pod with Scott Galloway"
       ],
       "problem": null
+    },
+    {
+      "date": "2026-12-20T14:01:25.294010+00:00",
+      "claude_ok": true,
+      "sent": 0,
+      "failed_feeds": [],
+      "problem": null
     }
   ],
   "feedback": [
@@ -1160,7 +1160,7 @@
     },
     {
       "comment_id": "body-5",
-      "date": "2026-12-07T05:42:52.675525+00:00",
+      "date": "2026-12-20T14:01:25.294010+00:00",
       "picks": [
         "TBPN: \"Jensen Huang's Exit Could Change the AI Industry Forever\" - Dylan Patel",
         "Dwarkesh Podcast: What Robert Caro learned about power after studying it for 50 years",
@@ -1170,11 +1170,11 @@
         "Odd Lots: Ezra Klein on Bottlenecks and the AI Boom",
         "Conversations with Tyler: Dan Wang on What China and America Can Learn from Each Other"
       ],
-      "comment": "Very interested in: We Might Be Drunk: Marc Maron w/ Mark Normand & Sam Morril - We Might Be Drunk Podcast; Conversations with Tyler: Dan Wang on What China and America Can Learn from Each Other. Somewhat interested in: Dwarkesh Podcast: What Robert Caro learned about power after studying it for 50 years; ChinaTalk: What's Broken About China's Economy + The Cost of Keeping China Out | Meg Rithmire; Tradeoffs: ‘We Can’t Afford All These Humans’: A Doctor's Take on AI in Health Care. Stop exploring: Dylan Patel; Nonzero with Robert Wright. Wants this new topic: Complex Systems with Patrick McKenzie: expert interviews on finance, fraud, and infrastructure, Tyler Cowen style.. Weekly volume: about right."
+      "comment": "Listened and loved: We Might Be Drunk: Marc Maron w/ Mark Normand & Sam Morril - We Might Be Drunk Podcast; Conversations with Tyler: Dan Wang on What China and America Can Learn from Each Other. Looks interesting (may not have listened yet): Dwarkesh Podcast: What Robert Caro learned about power after studying it for 50 years; ChinaTalk: What's Broken About China's Economy + The Cost of Keeping China Out | Meg Rithmire; Tradeoffs: ‘We Can’t Afford All These Humans’: A Doctor's Take on AI in Health Care. Stop exploring: Dylan Patel; Nonzero with Robert Wright. Wants this new topic: Complex Systems with Patrick McKenzie: expert interviews on finance, fraud, and infrastructure, Tyler Cowen style.. Weekly volume: about right."
     },
     {
       "comment_id": "body-6",
-      "date": "2026-12-16T05:04:47.797561+00:00",
+      "date": "2026-12-20T14:01:25.294010+00:00",
       "picks": [
         "\"The Cognitive Revolution\": Spend the Lead on Safety: Biden AI Advisors Ben Buchanan & Tantum Collins on the Fate of the World",
         "The Tim Dillon Show: Boomers, Waymos, and The Return of Jensen Huang",
@@ -1184,7 +1184,7 @@
         "Decoder with Nilay Patel: Meet the man who designed Anthropic’s wild corporate structure",
         "Conversations with Tyler: Cass Sunstein on Liberalism and Rights in the Age of AI"
       ],
-      "comment": "Very interested in: Whiskey Ginger with Andrew Santino: Sam Morril on Stand-Up, New York & His New Special | Whiskey Ginger. Somewhat interested in: The Tim Dillon Show: Boomers, Waymos, and The Return of Jensen Huang; Complex Systems with Patrick McKenzie (patio11): Why SoftBank paid me 17 yen to skip the air conditioning; Decoder with Nilay Patel: Meet the man who designed Anthropic’s wild corporate structure. Stop exploring: Demis Hassabis; Bill Maher. Wants this new topic: Mindscape with Sean Carroll: physicist-hosted expert interviews on consciousness, complexity, and big ideas.; The Cognitive Revolution: AI founders and researchers on business impact, healthcare uses, and risk.. Weekly volume: about right."
+      "comment": "Listened and loved: Whiskey Ginger with Andrew Santino: Sam Morril on Stand-Up, New York & His New Special | Whiskey Ginger. Looks interesting (may not have listened yet): The Tim Dillon Show: Boomers, Waymos, and The Return of Jensen Huang; Complex Systems with Patrick McKenzie (patio11): Why SoftBank paid me 17 yen to skip the air conditioning; Decoder with Nilay Patel: Meet the man who designed Anthropic’s wild corporate structure. Stop exploring: Demis Hassabis; Bill Maher. Wants this new topic: Mindscape with Sean Carroll: physicist-hosted expert interviews on consciousness, complexity, and big ideas.; The Cognitive Revolution: AI founders and researchers on business impact, healthcare uses, and risk.. Weekly volume: about right."
     },
     {
       "comment_id": 7737341167,
@@ -1199,6 +1199,32 @@
         "Conversations with Tyler: Cass Sunstein on Liberalism and Rights in the Age of AI"
       ],
       "comment": "Tim Dillon: funny in small doses.\n\n---\n_Generated by [Claude Code](https://claude.ai/code)_"
+    },
+    {
+      "comment_id": "body-7",
+      "date": "2026-12-20T14:01:25.294010+00:00",
+      "picks": [
+        "Ground Truths: Ethan Mollick on AI: Where Are We Now and Where Are We Headed",
+        "The Readout Loud: 424: Novartis CEO Vas Narasimhan on AI and the pharma giant's future",
+        "Pablo Torre Finds Out: Tiger, Phil, Trump and the $7 Billion Saudi Fail: A Scandalous Golf Autopsy, with Alan Shipnuck",
+        "We Might Be Drunk: Michael Che w/ Sam Morril & Mark Normand - We Might Be Drunk Podcast",
+        "The Journal.: A Sneak Peek Into Anthropic’s Business",
+        "Conversations with Tyler: Walter Isaacson on Fading Elites, Dark Geniuses, and the Limits of AI"
+      ],
+      "comment": "Listened and loved: We Might Be Drunk: Michael Che w/ Sam Morril & Mark Normand - We Might Be Drunk Podcast; The Journal.: A Sneak Peek Into Anthropic’s Business. Not interested in: Ground Truths: Ethan Mollick on AI: Where Are We Now and Where Are We Headed. Wants this new topic: Hard Fork – NYT's lively weekly AI and tech news, similar in spirit to Decoder.. Weekly volume: about right."
+    },
+    {
+      "comment_id": 7887690658,
+      "date": "2026-12-20T13:37:40Z",
+      "picks": [
+        "Ground Truths: Ethan Mollick on AI: Where Are We Now and Where Are We Headed",
+        "The Readout Loud: 424: Novartis CEO Vas Narasimhan on AI and the pharma giant's future",
+        "Pablo Torre Finds Out: Tiger, Phil, Trump and the $7 Billion Saudi Fail: A Scandalous Golf Autopsy, with Alan Shipnuck",
+        "We Might Be Drunk: Michael Che w/ Sam Morril & Mark Normand - We Might Be Drunk Podcast",
+        "The Journal.: A Sneak Peek Into Anthropic’s Business",
+        "Conversations with Tyler: Walter Isaacson on Fading Elites, Dark Geniuses, and the Limits of AI"
+      ],
+      "comment": "Decoder with Nilay Patel: Really liked the episode on Anthropic's corporate structure (last week's pick 6). Treat it as very interested, not just somewhat. More like it.\n\n\n---\n_Generated by [Claude Code](https://claude.ai/code)_"
     }
   ],
   "checkin_picks": {
@@ -1209,16 +1235,12 @@
     ]
   },
   "last_run": {
-    "at": "2026-12-20T10:16:25.284689+00:00",
+    "at": "2026-12-20T14:01:25.294010+00:00",
     "dry_run": false,
-    "candidates": 423,
-    "scored": 56,
-    "changes": [
-      "sent (thoughtful pick, score 93): Conversations with Tyler / Walter Isaacson on Fading Elites, Dark Geniuses, and the Limits of AI"
-    ],
-    "errors": [
-      "feed failed for The Prof G Pod with Scott Galloway: unclosed token: line 4191, column 6"
-    ]
+    "candidates": 447,
+    "scored": 13,
+    "changes": [],
+    "errors": []
   },
   "checkin_meta": {
     "2": {
@@ -1382,7 +1404,31 @@
         "Complexity podcast Santa Fe Institute",
         "fentanyl precursor supply chain China"
       ]
+    },
+    "8": {
+      "picks": [
+        "Ground Truths: Ethan Mollick on AI: Where Are We Now and Where Are We Headed",
+        "The Readout Loud: 424: Novartis CEO Vas Narasimhan on AI and the pharma giant's future",
+        "Pablo Torre Finds Out: Tiger, Phil, Trump and the $7 Billion Saudi Fail: A Scandalous Golf Autopsy, with Alan Shipnuck",
+        "We Might Be Drunk: Michael Che w/ Sam Morril & Mark Normand - We Might Be Drunk Podcast",
+        "The Journal.: A Sneak Peek Into Anthropic’s Business",
+        "Conversations with Tyler: Walter Isaacson on Fading Elites, Dark Geniuses, and the Limits of AI"
+      ],
+      "poll": {
+        "A": "Acquired: long-form company deep dives on strategy, like Decoder's Anthropic structure episode.",
+        "B": "Tell Your Friends with Colin Quinn: sharp comedian conversation from one of your favorite comics.",
+        "C": "Invest Like the Best: operators and specialists with unusual depth, in a Conversations with Tyler style."
+      },
+      "terms": [],
+      "pick_terms": [
+        "Eric Topol",
+        "The Readout Loud",
+        null,
+        null,
+        null,
+        null
+      ]
     }
   },
-  "last_checkin_at": "2026-12-20T10:16:25.284689+00:00"
+  "last_checkin_at": "2026-12-20T14:01:25.294010+00:00"
 }
