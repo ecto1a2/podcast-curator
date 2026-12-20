@@ -1,29 +1,6 @@
 {
   "items": [
     {
-      "id": "8190f9a0a522",
-      "show": "Conversations with Tyler",
-      "title": "Dan Wang on What China and America Can Learn from Each Other",
-      "audio_url": "https://traffic.libsyn.com/secure/cowenconvos/CWT-274-DanWang-Audio-Final-V2.mp3?dest-id=850607",
-      "audio_type": "audio/mpeg",
-      "published": "2025-12-03T12:50:00+00:00",
-      "minutes": 93,
-      "description": "Help us keep the conversations going in 2026. Donate to Conversations with Tyler today. Dan Wang argues that China is a nation of engineers while America is a nation of lawyers, and this distinction explains everything from subway construction to pandemic response to why Chinese citizens will never have yards with dogs. His prescription: America should become 20% more engineering-minded to fix its broken infrastructure, while China needs to be 50% more lawyerly so the Communist Party can stop strangling individual rights and the creative impulses of its people. But would a more lawyerly China ",
-      "link": "https://cowenconvos.libsyn.com/dan-wang-on-what-china-and-america-can-learn-from-each-other",
-      "guid": "b43f7aad-5e19-4bb1-8056-be8fe3c3aebc",
-      "image": "https://static.libsyn.com/p/assets/4/7/0/2/470221bcd1a86888d959afa2a1bf1c87/CWT-274-DanWang-Libsyn.png",
-      "source": "seed",
-      "score": 92,
-      "category": "geopolitics",
-      "reason": "Dan Wang on China as a nation of engineers versus America as a nation of lawyers. A top pick for China and strategy.",
-      "buzz": null,
-      "buzz_note": null,
-      "explore_term": null,
-      "explore_reason": null,
-      "added_at": "2026-12-06T05:27:38.017221+00:00",
-      "kind": "discovery"
-    },
-    {
       "id": "b6c8f7b28924",
       "show": "\"The Cognitive Revolution\"",
       "title": "Spend the Lead on Safety: Biden AI Advisors Ben Buchanan & Tantum Collins on the Fate of the World",
@@ -297,6 +274,29 @@
       "explore_term": null,
       "explore_reason": null,
       "added_at": "2026-12-19T10:52:35.413714+00:00",
+      "kind": "discovery"
+    },
+    {
+      "id": "730d6d53b9cb",
+      "show": "Conversations with Tyler",
+      "title": "Walter Isaacson on Fading Elites, Dark Geniuses, and the Limits of AI",
+      "audio_url": "https://traffic.libsyn.com/secure/cowenconvos/CWT-314-WalterIsaacson-podcast-v1.mp3?dest-id=850607",
+      "audio_type": "audio/mpeg",
+      "published": "2026-12-16T11:36:00+00:00",
+      "minutes": 65,
+      "description": "Help us keep the conversations going in 2027. Donate to Conversations with Tyler today . Are the self-destructive streaks running through Walter Isaacson's most brilliant subjects inseparable from what made them great? Walter has spent decades writing the biographies of the people history will remember — Albert Einstein, Leonardo da Vinci, Jennifer Doudna, Benjamin Franklin, Henry Kissinger, Steve Jobs, and Elon Musk. He's found that genius and self-destruction often travel together — though, he admits, not in him, which may be exactly what makes him such a close, sympathetic observer of peopl",
+      "link": "https://cowenconvos.libsyn.com/walter-isaacson-on-fading-elites-dark-geniuses-and-the-limits-of-ai",
+      "guid": "d3d4288a-7d49-468e-817b-d943a607bd78",
+      "image": "https://static.libsyn.com/p/assets/a/3/a/a/a3aa9a27adf17df627a2322813b393ee/CWT-314-WalterIsaacson-libsyn.png",
+      "source": "subscribed",
+      "score": 93,
+      "category": "big_ideas",
+      "reason": "Tyler Cowen interviews Walter Isaacson on genius, elites, and AI limits; right in your wheelhouse.",
+      "buzz": null,
+      "buzz_note": null,
+      "explore_term": null,
+      "explore_reason": null,
+      "added_at": "2026-12-20T10:16:25.284689+00:00",
       "kind": "discovery"
     }
   ],
@@ -645,7 +645,7 @@
       "minutes": 93,
       "kind": "discovery",
       "added_at": "2026-12-06T05:27:38.017221+00:00",
-      "removed_at": null,
+      "removed_at": "2026-12-20T10:16:25.284689+00:00",
       "explore_term": null
     },
     {
@@ -801,6 +801,19 @@
       "minutes": 18,
       "kind": "discovery",
       "added_at": "2026-12-19T10:52:35.413714+00:00",
+      "removed_at": null,
+      "explore_term": null
+    },
+    {
+      "id": "730d6d53b9cb",
+      "show": "Conversations with Tyler",
+      "title": "Walter Isaacson on Fading Elites, Dark Geniuses, and the Limits of AI",
+      "source": "subscribed",
+      "category": "big_ideas",
+      "score": 93,
+      "minutes": 65,
+      "kind": "discovery",
+      "added_at": "2026-12-20T10:16:25.284689+00:00",
       "removed_at": null,
       "explore_term": null
     }

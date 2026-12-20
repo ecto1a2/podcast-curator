@@ -912,13 +912,6 @@
   },
   "health": [
     {
-      "date": "2026-12-05T05:27:10.036990+00:00",
-      "claude_ok": true,
-      "sent": 1,
-      "failed_feeds": [],
-      "problem": null
-    },
-    {
       "date": "2026-12-05T11:14:24.790705+00:00",
       "claude_ok": true,
       "sent": 0,
@@ -1124,6 +1117,15 @@
       "sent": 1,
       "failed_feeds": [],
       "problem": null
+    },
+    {
+      "date": "2026-12-20T10:16:25.284689+00:00",
+      "claude_ok": true,
+      "sent": 1,
+      "failed_feeds": [
+        "The Prof G Pod with Scott Galloway"
+      ],
+      "problem": null
     }
   ],
   "feedback": [
@@ -1207,14 +1209,16 @@
     ]
   },
   "last_run": {
-    "at": "2026-12-19T10:52:35.413714+00:00",
+    "at": "2026-12-20T10:16:25.284689+00:00",
     "dry_run": false,
-    "candidates": 403,
-    "scored": 14,
+    "candidates": 423,
+    "scored": 56,
     "changes": [
-      "sent (short pick, score 94): The Journal. / A Sneak Peek Into Anthropic’s Business"
+      "sent (thoughtful pick, score 93): Conversations with Tyler / Walter Isaacson on Fading Elites, Dark Geniuses, and the Limits of AI"
     ],
-    "errors": []
+    "errors": [
+      "feed failed for The Prof G Pod with Scott Galloway: unclosed token: line 4191, column 6"
+    ]
   },
   "checkin_meta": {
     "2": {
@@ -1339,7 +1343,46 @@
         "Bill Maher",
         "Sam Tallent"
       ]
+    },
+    "7": {
+      "picks": [
+        "Ground Truths: Ethan Mollick on AI: Where Are We Now and Where Are We Headed",
+        "The Readout Loud: 424: Novartis CEO Vas Narasimhan on AI and the pharma giant's future",
+        "Pablo Torre Finds Out: Tiger, Phil, Trump and the $7 Billion Saudi Fail: A Scandalous Golf Autopsy, with Alan Shipnuck",
+        "We Might Be Drunk: Michael Che w/ Sam Morril & Mark Normand - We Might Be Drunk Podcast",
+        "The Journal.: A Sneak Peek Into Anthropic’s Business",
+        "Conversations with Tyler: Walter Isaacson on Fading Elites, Dark Geniuses, and the Limits of AI"
+      ],
+      "poll": {
+        "A": "Acquired – long-form company deep dives on tech giants and their strategic turning points.",
+        "B": "Hard Fork – NYT's lively weekly AI and tech news, similar in spirit to Decoder.",
+        "C": "Statecraft with Santi Ruiz – interviews with policy operators about how government actually works."
+      },
+      "terms": [
+        "Ben Thompson Stratechery",
+        "Robert Wachter",
+        "Daniel Kokotajlo",
+        "Tough Crowd with Colin Quinn",
+        "Anil Seth",
+        "Jack Clark",
+        "The Cognitive Revolution",
+        "The Readout Loud",
+        "Philip Tetlock",
+        "Complex Systems with Patrick McKenzie",
+        "Tom Wainwright Narconomics",
+        "semiconductor export controls",
+        "Matt Levine Money Stuff",
+        "Ezekiel Emanuel",
+        "Sam Tallent",
+        "Paul Christiano",
+        "Isaac Kohane",
+        "Bruce Schneier",
+        "Michael Lewis",
+        "Django Gold",
+        "Complexity podcast Santa Fe Institute",
+        "fentanyl precursor supply chain China"
+      ]
     }
   },
-  "last_checkin_at": "2026-12-13T06:33:53.545200+00:00"
+  "last_checkin_at": "2026-12-20T10:16:25.284689+00:00"
 }
