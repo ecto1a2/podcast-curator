@@ -651,11 +651,11 @@
     "scored_at": "2026-11-18T21:49:08.368989+00:00"
   },
   "036593b70572": {
-    "score": 82,
+    "score": 76,
     "category": "big_ideas",
     "filler": false,
-    "reason": "Tyler Cowen interviews Terence Tao on proof and beauty, a classic deep-expert Conversations with Tyler episode.",
-    "scored_at": "2026-12-12T05:57:53.723999+00:00"
+    "reason": "Tyler Cowen interviews Terence Tao, a rare depth-of-expertise conversation; math is off your usual themes but the format fits.",
+    "scored_at": "2026-12-21T12:05:39.791803+00:00"
   },
   "4112720c829f": {
     "score": 30,
@@ -4329,8 +4329,8 @@
     "score": 76,
     "category": "comedy",
     "filler": false,
-    "reason": "Jay Larson, a Stavvy's World regular, with Kevin Ryan and H. Foley; strong comedy fit.",
-    "scored_at": "2026-12-14T06:24:56.632085+00:00"
+    "reason": "Jay Larson, a Stavvy's World regular, guests with Kevin Ryan and H. Foley.",
+    "scored_at": "2026-12-21T12:05:39.791803+00:00"
   },
   "87803e9a3aec": {
     "score": 18,
@@ -4543,11 +4543,11 @@
     "scored_at": "2026-12-12T05:57:53.723999+00:00"
   },
   "59165553eeaf": {
-    "score": 92,
+    "score": 88,
     "category": "ai",
     "filler": false,
-    "reason": "Tyler Cowen and DeepMind economist Alex Imas on why AI isn't speeding up the economy, which is your core AI-and-work theme.",
-    "scored_at": "2026-12-12T05:57:53.723999+00:00"
+    "reason": "Tyler Cowen with DeepMind economist Alex Imas on why AI isn't speeding up the economy; bottlenecks theme you liked.",
+    "scored_at": "2026-12-21T12:05:39.791803+00:00"
   },
   "80f9dc1d5533": {
     "score": 84,
@@ -5432,11 +5432,11 @@
     "scored_at": "2026-12-07T05:42:52.675525+00:00"
   },
   "9f79749c446a": {
-    "score": 72,
+    "score": 64,
     "category": "comedy",
     "filler": false,
-    "reason": "Kevin Ryan and H. Foley in family-episode mode with Patreon questions; reliably funny.",
-    "scored_at": "2026-12-14T06:24:56.632085+00:00"
+    "reason": "Kevin Ryan and H. Foley in family-episode mode; fun but a Patreon-questions format.",
+    "scored_at": "2026-12-21T12:05:39.791803+00:00"
   },
   "f31e54ac5f60": {
     "score": 62,
@@ -5449,8 +5449,8 @@
     "score": 30,
     "category": "ai",
     "filler": false,
-    "reason": "A short, shallow take with a clickbait title on Dario Amodei and little substance.",
-    "scored_at": "2026-12-12T05:57:53.723999+00:00"
+    "reason": "A short, ranty take on Dario Amodei with no guest and little depth.",
+    "scored_at": "2026-12-21T12:05:39.791803+00:00"
   },
   "fb3fdfedd639": {
     "score": 74,
@@ -5929,25 +5929,25 @@
     "scored_at": "2026-12-12T05:57:53.723999+00:00"
   },
   "90207b2aee6c": {
-    "score": 30,
+    "score": 22,
     "category": "systems",
     "filler": true,
-    "reason": "A 4-minute generic systems-thinking blurb with little depth.",
-    "scored_at": "2026-12-12T05:57:53.723999+00:00"
+    "reason": "A four-minute generic systems-thinking blurb with no depth or guest.",
+    "scored_at": "2026-12-21T12:05:39.791803+00:00"
   },
   "94a539e5a967": {
-    "score": 45,
+    "score": 50,
     "category": "comedy",
-    "filler": false,
-    "reason": "Mark Normand's road show, but this is a short teaser with the full episode on Patreon.",
-    "scored_at": "2026-12-12T05:57:53.723999+00:00"
+    "filler": true,
+    "reason": "Mark Normand's 28-minute road episode, but the full version is behind Patreon, so this is likely a teaser.",
+    "scored_at": "2026-12-21T12:05:39.791803+00:00"
   },
   "a3da67b2a668": {
-    "score": 60,
+    "score": 64,
     "category": "history",
     "filler": false,
-    "reason": "Julian Gewirtz on the machine gun's history as a lens on AI, a clever idea but more history than your core topics.",
-    "scored_at": "2026-12-12T05:57:53.723999+00:00"
+    "reason": "Julian Gewirtz and Jordan Schneider link the machine gun's history to AI; a smart, offbeat angle.",
+    "scored_at": "2026-12-21T12:05:39.791803+00:00"
   },
   "b2b7e4c23c48": {
     "score": 82,
@@ -6286,11 +6286,11 @@
     "scored_at": "2026-12-19T04:59:19.367175+00:00"
   },
   "e524d63e6c99": {
-    "score": 80,
+    "score": 84,
     "category": "business",
     "filler": false,
-    "reason": "J.P. Morgan's Michael Cembalest on AI debt and a 2027 meltdown; sharp AI economics.",
-    "scored_at": "2026-12-14T06:24:56.632085+00:00"
+    "reason": "J.P. Morgan's Michael Cembalest on AI debt and a 2027 meltdown; a deep expert on your top theme.",
+    "scored_at": "2026-12-21T12:05:39.791803+00:00"
   },
   "e5e73f5ff6b0": {
     "score": 28,
@@ -6394,8 +6394,8 @@
     "score": 50,
     "category": "ai",
     "filler": false,
-    "reason": "The AI 2027 authors on the intelligence explosion fit your AI risk interest, but it's a 3-hour article reading over your cap.",
-    "scored_at": "2026-12-13T06:33:53.545200+00:00"
+    "reason": "AI 2027 authors on intelligence explosion timelines fit your AI risk interest, but it's a 3-hour article reading.",
+    "scored_at": "2026-12-21T12:05:39.791803+00:00"
   },
   "892e7fa8e463": {
     "score": 78,
@@ -6503,11 +6503,11 @@
     "scored_at": "2026-12-14T06:24:56.632085+00:00"
   },
   "d0a65dd89d78": {
-    "score": 80,
+    "score": 72,
     "category": "comedy",
     "filler": false,
-    "reason": "Mark Normand and Sam Morril with John Starks and Chris Distefano; Knicks stories and big laughs.",
-    "scored_at": "2026-12-14T06:24:56.632085+00:00"
+    "reason": "Mark Normand and Sam Morril with Knicks legend John Starks and Chris Distefano; their episodes keep landing with you.",
+    "scored_at": "2026-12-21T12:05:39.791803+00:00"
   },
   "fb74e0d0532b": {
     "score": 40,
@@ -6531,11 +6531,11 @@
     "scored_at": "2026-12-14T06:24:56.632085+00:00"
   },
   "2841e9baee82": {
-    "score": 72,
+    "score": 66,
     "category": "comedy",
     "filler": false,
-    "reason": "Kevin Ryan and H. Foley answering Patreon questions; casual Are You Garbage? fun.",
-    "scored_at": "2026-12-14T06:24:56.632085+00:00"
+    "reason": "Kevin Ryan and H. Foley answering Patreon questions; reliably funny, though a lighter episode.",
+    "scored_at": "2026-12-21T12:05:39.791803+00:00"
   },
   "2b01092beccf": {
     "score": 48,
@@ -7644,11 +7644,11 @@
     "scored_at": "2026-12-19T10:52:35.413714+00:00"
   },
   "7c980f26906d": {
-    "score": 35,
+    "score": 28,
     "category": "ai",
-    "filler": false,
-    "reason": "An AI-narrated news digest with an Amodei segment is thin and second-hand.",
-    "scored_at": "2026-12-12T05:57:53.723999+00:00"
+    "filler": true,
+    "reason": "AI-narrated news briefing digest with no real guest or depth.",
+    "scored_at": "2026-12-21T12:05:39.791803+00:00"
   },
   "ffa1b973a59b": {
     "score": 85,
@@ -7658,11 +7658,11 @@
     "scored_at": "2026-12-12T05:57:53.723999+00:00"
   },
   "d21024e1c084": {
-    "score": 76,
+    "score": 70,
     "category": "geopolitics",
     "filler": false,
-    "reason": "ChinaTalk on robotics supply chains and Taiwan's role is sharp China tech strategy in the Dan Wang vein.",
-    "scored_at": "2026-12-12T05:57:53.723999+00:00"
+    "reason": "ChinaTalk on China-West robotics competition and Taiwan's supply chain, which fits your tech and great-power interests.",
+    "scored_at": "2026-12-21T12:05:39.791803+00:00"
   },
   "5696f0e76ebb": {
     "score": 70,
@@ -7735,39 +7735,39 @@
     "scored_at": "2026-12-14T06:24:56.632085+00:00"
   },
   "cf81e373289b": {
-    "score": 84,
+    "score": 78,
     "category": "comedy",
     "filler": false,
-    "reason": "Mark Normand and Sam Morril with Tony Hawk; your favorite We Might Be Drunk format and a fun guest.",
-    "scored_at": "2026-12-14T06:24:56.632085+00:00"
+    "reason": "Tony Hawk with Mark Normand and Sam Morril; fun, though the guest is outside comedy.",
+    "scored_at": "2026-12-21T12:05:39.791803+00:00"
   },
   "7daecc3d0b66": {
-    "score": 35,
+    "score": 40,
     "category": "history",
     "filler": false,
-    "reason": "Carlos the Jackal part three is terrorism narrative history, only loosely tied to your interests.",
-    "scored_at": "2026-12-14T06:24:56.632085+00:00"
+    "reason": "Middle installment of a Carlos the Jackal series; narrative terrorism history, only loosely your lens.",
+    "scored_at": "2026-12-21T12:05:39.791803+00:00"
   },
   "14de99682a2f": {
-    "score": 50,
+    "score": 45,
     "category": "history",
     "filler": false,
-    "reason": "Watergate part three from top narrative historians; fine for your occasional history slot, though it's mid-series.",
-    "scored_at": "2026-12-14T06:24:56.632085+00:00"
+    "reason": "Part 3 of Watergate; strong narrative history but long and mid-series.",
+    "scored_at": "2026-12-21T12:05:39.791803+00:00"
   },
   "e3da3233022f": {
-    "score": 78,
-    "category": "business",
+    "score": 80,
+    "category": "geopolitics",
     "filler": false,
-    "reason": "Rakesh Kumar's data on the Chips Act failing and an AI-driven chip glut; short and sharp.",
-    "scored_at": "2026-12-14T06:24:56.632085+00:00"
+    "reason": "Rakesh Kumar argues the Chips Act failed and a chip glut is coming; sharp AI and geopolitics angle.",
+    "scored_at": "2026-12-21T12:05:39.791803+00:00"
   },
   "26a900e5b717": {
     "score": 15,
     "category": "other",
     "filler": false,
-    "reason": "Free-form chat about TV watching habits; off-topic for you.",
-    "scored_at": "2026-12-14T06:24:56.632085+00:00"
+    "reason": "Free-form chat about TV watching habits; off your topics.",
+    "scored_at": "2026-12-21T12:05:39.791803+00:00"
   },
   "6e0fe87a37c1": {
     "score": 20,
@@ -7777,11 +7777,11 @@
     "scored_at": "2026-12-14T06:24:56.632085+00:00"
   },
   "e6927ee807f4": {
-    "score": 55,
+    "score": 58,
     "category": "comedy",
     "filler": true,
-    "reason": "Best-of clip compilation with Stavros, Normand, Santino and Morril; mostly rehash of episodes you may have heard.",
-    "scored_at": "2026-12-14T06:24:56.632085+00:00"
+    "reason": "A best-of clip show with Stavros, Normand, Santino and Morril, but it's a rerun.",
+    "scored_at": "2026-12-21T12:05:39.791803+00:00"
   },
   "72d907a8d337": {
     "score": 25,
@@ -8965,5 +8965,180 @@
     "filler": false,
     "reason": "Anil Seth on AI consciousness and Anthropic's constitution fits your consciousness and AI interests, in the vein of Annaka Harris.",
     "scored_at": "2026-12-20T15:43:32.186399+00:00"
+  },
+  "1665c545f26f": {
+    "score": 40,
+    "category": "news",
+    "filler": false,
+    "reason": "Daily headline roundup with no major event; skip unless you want a quick news catch-up.",
+    "scored_at": "2026-12-21T12:05:39.791803+00:00"
+  },
+  "7ac08bde1669": {
+    "score": 80,
+    "category": "ai",
+    "filler": false,
+    "reason": "You loved Decoder's Anthropic episode; Nilay on Gates, Musk and cheap intelligence fits your AI interests.",
+    "scored_at": "2026-12-21T12:05:39.791803+00:00"
+  },
+  "dd3ae12a0486": {
+    "score": 50,
+    "category": "business",
+    "filler": false,
+    "reason": "Markets year-end wrap with Lutnick testimony; you said you get enough Prof G markets.",
+    "scored_at": "2026-12-21T12:05:39.791803+00:00"
+  },
+  "81113ff9b318": {
+    "score": 25,
+    "category": "parenting",
+    "filler": false,
+    "reason": "Holiday happiness replay; off your core topics.",
+    "scored_at": "2026-12-21T12:05:39.791803+00:00"
+  },
+  "ca966cf3df72": {
+    "score": 84,
+    "category": "healthcare",
+    "filler": false,
+    "reason": "Dhruv Khullar is a sharp health policy voice reviewing 2026; Heart of Healthcare is a favorite.",
+    "scored_at": "2026-12-21T12:05:39.791803+00:00"
+  },
+  "0f17a2614f67": {
+    "score": 62,
+    "category": "big_ideas",
+    "filler": false,
+    "reason": "Mark Solms on the neuroscience of consciousness, a topic you like, though roundtable format is looser.",
+    "scored_at": "2026-12-21T12:05:39.791803+00:00"
+  },
+  "f14481f44a7b": {
+    "score": 93,
+    "category": "comedy",
+    "filler": false,
+    "reason": "Nate Bargatze with Mark Normand and Sam Morril; you've loved this show's recent episodes.",
+    "scored_at": "2026-12-21T12:05:39.791803+00:00"
+  },
+  "d6dcfca78cf2": {
+    "score": 45,
+    "category": "history",
+    "filler": false,
+    "reason": "Carlos the Jackal finale is terrorism history; it's the end of a series you'd need context for.",
+    "scored_at": "2026-12-21T12:05:39.791803+00:00"
+  },
+  "d0cca175ac41": {
+    "score": 42,
+    "category": "history",
+    "filler": false,
+    "reason": "Dickens biography is literary history and long; only occasional narrative history fits.",
+    "scored_at": "2026-12-21T12:05:39.791803+00:00"
+  },
+  "7d9a53479fa8": {
+    "score": 30,
+    "category": "big_ideas",
+    "filler": false,
+    "reason": "Epicurean philosophy in a jokey cult riff; mid-series and not very rigorous.",
+    "scored_at": "2026-12-21T12:05:39.791803+00:00"
+  },
+  "33b7bca44eea": {
+    "score": 66,
+    "category": "ai",
+    "filler": false,
+    "reason": "Oxford AI ethicist Carissa Veliz on AI's risks in a short, tight conversation.",
+    "scored_at": "2026-12-21T12:05:39.791803+00:00"
+  },
+  "c6c2575139e1": {
+    "score": 38,
+    "category": "news",
+    "filler": false,
+    "reason": "Year-end review of most-read Economist stories; light and off your main topics.",
+    "scored_at": "2026-12-21T12:05:39.791803+00:00"
+  },
+  "700c8e20f1fb": {
+    "score": 52,
+    "category": "business",
+    "filler": false,
+    "reason": "Economists Zwick and Zidar on business ownership and wealth; useful but a listener Q&A format.",
+    "scored_at": "2026-12-21T12:05:39.791803+00:00"
+  },
+  "12b98987d37d": {
+    "score": 38,
+    "category": "comedy",
+    "filler": false,
+    "reason": "Bad Friends is comedy but not your listed comedians; a loose hangout episode.",
+    "scored_at": "2026-12-21T12:05:39.791803+00:00"
+  },
+  "56b7ff374029": {
+    "score": 86,
+    "category": "history",
+    "filler": false,
+    "reason": "Adam Tooze is a deep-expertise guest on the Nazi economy; short and sharp on Odd Lots.",
+    "scored_at": "2026-12-21T12:05:39.791803+00:00"
+  },
+  "e5014193139e": {
+    "score": 28,
+    "category": "other",
+    "filler": false,
+    "reason": "Nick Cannon on fatherhood and Mariah Carey is celebrity talk; you said stop exploring Bill Maher.",
+    "scored_at": "2026-12-21T12:05:39.791803+00:00"
+  },
+  "4c0baf5b48a4": {
+    "score": 22,
+    "category": "business",
+    "filler": false,
+    "reason": "Passive income hustle talk at 166 minutes, beyond your cap and off your interests.",
+    "scored_at": "2026-12-21T12:05:39.791803+00:00"
+  },
+  "26c863f5eb54": {
+    "score": 80,
+    "category": "comedy",
+    "filler": false,
+    "reason": "Kevin Ryan and H. Foley's Christmas Secret Santa episode; you love the Are You Garbage? hosts.",
+    "scored_at": "2026-12-21T12:05:39.791803+00:00"
+  },
+  "fbd0f9391a07": {
+    "score": 58,
+    "category": "healthcare",
+    "filler": false,
+    "reason": "Wearables and AI in healthcare; on topic, but a small show with a lesser-known guest.",
+    "scored_at": "2026-12-21T12:05:39.791803+00:00"
+  },
+  "d9a9ec72e6ec": {
+    "score": 48,
+    "category": "healthcare",
+    "filler": false,
+    "reason": "Short year-end healthcare policy and AI recap; on topic but generic and revenue-cycle-focused.",
+    "scored_at": "2026-12-21T12:05:39.791803+00:00"
+  },
+  "b2c67a29c566": {
+    "score": 45,
+    "category": "ai",
+    "filler": false,
+    "reason": "Dario Amodei and AI risk are on-topic, but it's a streamer's reaction show, so depth is thin.",
+    "scored_at": "2026-12-21T12:05:39.791803+00:00"
+  },
+  "e5b3fa2d8d56": {
+    "score": 85,
+    "category": "ai",
+    "filler": false,
+    "reason": "Anthropic co-founder Jack Clark on AI fear, policy, and business, right in your Anthropic wheelhouse.",
+    "scored_at": "2026-12-21T12:05:39.791803+00:00"
+  },
+  "7d9710d57871": {
+    "score": 30,
+    "category": "ai",
+    "filler": true,
+    "reason": "French-language duplicate of the Jack Clark interview; the English version is the one to pick.",
+    "scored_at": "2026-12-21T12:05:39.791803+00:00"
+  },
+  "c14cbfd818ca": {
+    "score": 66,
+    "category": "comedy",
+    "filler": false,
+    "reason": "Sam Tallent, a Stavvy's World regular, with his comedy circle; likely your kind of funny.",
+    "scored_at": "2026-12-21T12:05:39.791803+00:00"
+  },
+  "1ec19c2c10bc": {
+    "score": 58,
+    "category": "geopolitics",
+    "filler": false,
+    "reason": "Export controls and middle powers in the US-China tech race; relevant, but a narrower policy-wonk episode.",
+    "scored_at": "2026-12-21T12:05:39.791803+00:00"
   }
 }
