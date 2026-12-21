@@ -5964,11 +5964,11 @@
     "scored_at": "2026-12-11T06:02:39.574835+00:00"
   },
   "6eedcb44a09d": {
-    "score": 90,
-    "category": "ai",
+    "score": 85,
+    "category": "healthcare",
     "filler": false,
-    "reason": "Zocdoc CEO Oliver Kharraz on AI agents and healthcare booking, on Decoder, a show you've starred before.",
-    "scored_at": "2026-12-11T11:52:32.578423+00:00"
+    "reason": "Decoder with Zocdoc's CEO on how AI agents could change healthcare booking, a match for AI and health strategy.",
+    "scored_at": "2026-12-21T19:51:44.377050+00:00"
   },
   "5a57ccaaf029": {
     "score": 80,
@@ -6625,36 +6625,36 @@
     "score": 70,
     "category": "ai",
     "filler": false,
-    "reason": "Short Economist explainer on AI breaking encryption and what it means for bitcoin.",
-    "scored_at": "2026-12-14T12:10:38.058808+00:00"
+    "reason": "Short Economist segment on AI cracking the math behind encryption and what it means for bitcoin.",
+    "scored_at": "2026-12-21T19:51:44.377050+00:00"
   },
   "5be59247cc26": {
-    "score": 42,
+    "score": 50,
     "category": "business",
     "filler": false,
-    "reason": "Listener Q&A with a Jensen Huang segment; jobs topics are mostly generic.",
-    "scored_at": "2026-12-14T12:10:38.058808+00:00"
+    "reason": "Office hours with a Jensen Huang segment, but it's Prof G and you wanted less of it.",
+    "scored_at": "2026-12-21T19:51:44.377050+00:00"
   },
   "0d57fcb6b311": {
-    "score": 30,
+    "score": 38,
     "category": "comedy",
     "filler": false,
-    "reason": "Bad Friends is comedy, but not from the comedians you follow.",
-    "scored_at": "2026-12-14T12:10:38.058808+00:00"
+    "reason": "Bad Friends is a loose banter show, not one of your preferred comedians.",
+    "scored_at": "2026-12-21T19:51:44.377050+00:00"
   },
   "032db0fa230d": {
-    "score": 82,
+    "score": 83,
     "category": "ai",
     "filler": false,
-    "reason": "Odd Lots on AI finding crypto vulnerabilities and the NSA's post-quantum warning, systems-level and timely.",
-    "scored_at": "2026-12-14T12:10:38.058808+00:00"
+    "reason": "Odd Lots on AI-found vulnerabilities and post-quantum cryptography, in line with your Moxie Marlinspike pick.",
+    "scored_at": "2026-12-21T19:51:44.377050+00:00"
   },
   "0876f296ff57": {
-    "score": 45,
-    "category": "comedy",
+    "score": 28,
+    "category": "other",
     "filler": false,
-    "reason": "Linda Perry's personal story on Club Random is long and the topic is a weak fit.",
-    "scored_at": "2026-12-14T12:10:38.058808+00:00"
+    "reason": "A musician interview on Club Random, a long off-topic episode, and you said to stop exploring Bill Maher.",
+    "scored_at": "2026-12-21T19:51:44.377050+00:00"
   },
   "dfa7baf1cdb4": {
     "score": 38,
@@ -7833,53 +7833,53 @@
     "scored_at": "2026-12-14T06:24:56.632085+00:00"
   },
   "3d9c94607b0a": {
-    "score": 45,
+    "score": 30,
     "category": "news",
     "filler": false,
-    "reason": "Daily headline roundup; touches G20, China trade truce and AI chip exports, but not a major explained event.",
-    "scored_at": "2026-12-14T12:10:38.058808+00:00"
+    "reason": "A daily headline roundup with no major event explained in depth.",
+    "scored_at": "2026-12-21T19:51:44.377050+00:00"
   },
   "ca4a14926702": {
-    "score": 66,
+    "score": 70,
     "category": "healthcare",
     "filler": false,
-    "reason": "Quick year-in-review of healthcare AI, mergers and ACA changes, useful for a health system strategist.",
-    "scored_at": "2026-12-14T12:10:38.058808+00:00"
+    "reason": "A quick 19-minute recap of 2026 health system news, including AI, mergers and ACA subsidies.",
+    "scored_at": "2026-12-21T19:51:44.377050+00:00"
   },
   "256d2fa91d40": {
     "score": 72,
     "category": "ai",
     "filler": false,
-    "reason": "Nilay Patel interviews Stack Overflow's CEO on how AI agents are reshaping a company, in your Decoder lane.",
-    "scored_at": "2026-12-14T12:10:38.058808+00:00"
+    "reason": "Decoder with Stack Overflow's CEO on how AI agents are reshaping a company's business, in the style you like.",
+    "scored_at": "2026-12-21T19:51:44.377050+00:00"
   },
   "a0346b3dd43e": {
-    "score": 62,
-    "category": "business",
+    "score": 66,
+    "category": "ai",
     "filler": false,
-    "reason": "OpenAI valuation and Altman's future are on-topic, but you asked for less Prof G markets.",
-    "scored_at": "2026-12-14T12:10:38.058808+00:00"
+    "reason": "Covers OpenAI's valuation and leadership risk, but you wanted less Prof G.",
+    "scored_at": "2026-12-21T19:51:44.377050+00:00"
   },
   "72b628f9b9a6": {
-    "score": 30,
+    "score": 25,
     "category": "other",
     "filler": false,
-    "reason": "Holiday happiness tips are off your core topics.",
-    "scored_at": "2026-12-14T12:10:38.058808+00:00"
+    "reason": "Holiday stress tips fall outside your topics.",
+    "scored_at": "2026-12-21T19:51:44.377050+00:00"
   },
   "5a7773a9cb86": {
-    "score": 78,
+    "score": 80,
     "category": "healthcare",
     "filler": false,
-    "reason": "WHOOP's Dr. Ami Bhatt, a cardiologist and ex-FDA advisor, on wearables entering Medicare clinical care.",
-    "scored_at": "2026-12-14T12:10:38.058808+00:00"
+    "reason": "WHOOP's CMO Dr. Ami Bhatt on wearables moving into clinical care and Medicare's ACCESS model.",
+    "scored_at": "2026-12-21T19:51:44.377050+00:00"
   },
   "2ecb87c2018c": {
-    "score": 66,
+    "score": 60,
     "category": "big_ideas",
     "filler": false,
-    "reason": "Mark Solms on the neuroscience of consciousness fits your interest, though it is part two of a book discussion.",
-    "scored_at": "2026-12-14T12:10:38.058808+00:00"
+    "reason": "Mark Solms' consciousness neuroscience fits your interests, but this is part two of a philosophy-group discussion.",
+    "scored_at": "2026-12-21T19:51:44.377050+00:00"
   },
   "d78ee31da1bd": {
     "score": 20,
@@ -7889,39 +7889,39 @@
     "scored_at": "2026-12-14T12:10:38.058808+00:00"
   },
   "c3767a42bf97": {
-    "score": 42,
+    "score": 38,
     "category": "news",
     "filler": false,
-    "reason": "French election and Africa music are mostly off-topic for you.",
-    "scored_at": "2026-12-14T12:10:38.058808+00:00"
+    "reason": "French election politics is only loosely connected to your interests.",
+    "scored_at": "2026-12-21T19:51:44.377050+00:00"
   },
   "cb66eef73582": {
     "score": 42,
-    "category": "other",
+    "category": "business",
     "filler": false,
-    "reason": "Q&A on adulting and getting fired, not your topics, and you wanted less Prof G.",
-    "scored_at": "2026-12-14T12:10:38.058808+00:00"
+    "reason": "Listener-question office hours on personal topics, not strategy.",
+    "scored_at": "2026-12-21T19:51:44.377050+00:00"
   },
   "74c597e222d1": {
-    "score": 30,
+    "score": 38,
     "category": "comedy",
     "filler": false,
-    "reason": "Bad Friends is comedy, but not from the comedians you follow.",
-    "scored_at": "2026-12-14T12:10:38.058808+00:00"
+    "reason": "Bad Friends is a loose banter show, not one of your preferred comedians.",
+    "scored_at": "2026-12-21T19:51:44.377050+00:00"
   },
   "c0f6cb79f5e0": {
-    "score": 84,
+    "score": 82,
     "category": "ai",
     "filler": false,
-    "reason": "Lina Khan on how to regulate AI, short and sharp, from Odd Lots, a show you asked for.",
-    "scored_at": "2026-12-14T12:10:38.058808+00:00"
+    "reason": "Lina Khan on regulating AI, short and sharp, in an Odd Lots format you asked for.",
+    "scored_at": "2026-12-21T19:51:44.377050+00:00"
   },
   "42c61631d529": {
-    "score": 62,
+    "score": 35,
     "category": "comedy",
     "filler": false,
-    "reason": "Bill Maher and Kid Rock on faith and redemption, a ideas-driven Club Random conversation.",
-    "scored_at": "2026-12-14T12:10:38.058808+00:00"
+    "reason": "Kid Rock and Bill Maher on faith. You said to stop exploring Bill Maher.",
+    "scored_at": "2026-12-21T19:51:44.377050+00:00"
   },
   "4b3a020c65c5": {
     "score": 66,
@@ -9140,5 +9140,47 @@
     "filler": false,
     "reason": "Export controls and middle powers in the US-China tech race; relevant, but a narrower policy-wonk episode.",
     "scored_at": "2026-12-21T12:05:39.791803+00:00"
+  },
+  "8f1c2558e174": {
+    "score": 45,
+    "category": "comedy",
+    "filler": false,
+    "reason": "Tom Segura and Bert Kreischer are funny, but they're not among your core comedians and this is mostly banter.",
+    "scored_at": "2026-12-21T19:51:44.377050+00:00"
+  },
+  "cd4a7bb928a5": {
+    "score": 62,
+    "category": "big_ideas",
+    "filler": false,
+    "reason": "Short big-ideas piece with Sean Carroll and Sara Walker on what life is, which fits your consciousness interests.",
+    "scored_at": "2026-12-21T19:51:44.377050+00:00"
+  },
+  "b2543c73bbb7": {
+    "score": 88,
+    "category": "ai",
+    "filler": false,
+    "reason": "Anthropic president Daniela Amodei on safety, her differences with Dario, and the company's biggest controversies.",
+    "scored_at": "2026-12-21T19:51:44.377050+00:00"
+  },
+  "43e4d8193d20": {
+    "score": 84,
+    "category": "ai",
+    "filler": false,
+    "reason": "Nobel laureate Daron Acemoglu on whether AI helps democracy or dictators, a deep-expert conversation.",
+    "scored_at": "2026-12-21T19:51:44.377050+00:00"
+  },
+  "2467ef8e7ace": {
+    "score": 76,
+    "category": "systems",
+    "filler": false,
+    "reason": "KPI Fireside on healthcare operations, capacity and strategy execution, close to your starred Theory of Constraints episode.",
+    "scored_at": "2026-12-21T19:51:44.377050+00:00"
+  },
+  "e8e2eb143c9f": {
+    "score": 32,
+    "category": "sports",
+    "filler": false,
+    "reason": "A college football and betting talk show with a brief AI health segment.",
+    "scored_at": "2026-12-21T19:51:44.377050+00:00"
   }
 }

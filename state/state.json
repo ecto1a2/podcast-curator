@@ -904,13 +904,6 @@
   },
   "health": [
     {
-      "date": "2026-12-07T05:42:52.675525+00:00",
-      "claude_ok": true,
-      "sent": 1,
-      "failed_feeds": [],
-      "problem": null
-    },
-    {
       "date": "2026-12-07T11:28:13.355423+00:00",
       "claude_ok": true,
       "sent": 0,
@@ -1114,6 +1107,13 @@
       "sent": 2,
       "failed_feeds": [],
       "problem": null
+    },
+    {
+      "date": "2026-12-21T19:51:44.377050+00:00",
+      "claude_ok": true,
+      "sent": 0,
+      "failed_feeds": [],
+      "problem": null
     }
   ],
   "feedback": [
@@ -1249,14 +1249,11 @@
     ]
   },
   "last_run": {
-    "at": "2026-12-21T12:05:39.791803+00:00",
+    "at": "2026-12-21T19:51:44.377050+00:00",
     "dry_run": false,
-    "candidates": 418,
-    "scored": 45,
-    "changes": [
-      "sent (exploring ChinaTalk, score 88): ChinaTalk / Cyber Pearl Harbor + Industrial Espionage with Ex-CIA Deputy Director David Cohen",
-      "sent (exploring Jack Clark, score 82): IMF Podcasts / Anthropic Cofounder Jack Clark Keeps It Human"
-    ],
+    "candidates": 422,
+    "scored": 24,
+    "changes": [],
     "errors": []
   },
   "checkin_meta": {
