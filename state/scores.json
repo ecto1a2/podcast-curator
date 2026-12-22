@@ -402,8 +402,8 @@
     "score": 86,
     "category": "comedy",
     "filler": false,
-    "reason": "Mark Normand and Sam Morril with Paul Schrader on Pryor, De Niro and Taxi Driver. A strong fit for your comedy taste.",
-    "scored_at": "2026-12-10T11:59:48.972148+00:00"
+    "reason": "Mark Normand and Sam Morril with Paul Schrader on Pryor, De Niro, and Taxi Driver; you loved this show.",
+    "scored_at": "2026-12-22T11:52:54.620025+00:00"
   },
   "4c567fba45ab": {
     "score": 55,
@@ -3577,11 +3577,11 @@
     "scored_at": "2026-12-08T05:28:48.159149+00:00"
   },
   "068963255948": {
-    "score": 68,
+    "score": 50,
     "category": "healthcare",
     "filler": false,
-    "reason": "Cardiac surgery chair Jo Chikwe on leadership, in a deep specialist interview in the Schwartz neurosurgery mold.",
-    "scored_at": "2026-12-08T05:28:48.159149+00:00"
+    "reason": "Cardiac surgeon Jo Chikwe on leadership; a strong expert guest, but light on AI and health policy.",
+    "scored_at": "2026-12-22T11:52:54.620025+00:00"
   },
   "5ffc56e9b573": {
     "score": 60,
@@ -4441,43 +4441,43 @@
     "score": 68,
     "category": "ai",
     "filler": false,
-    "reason": "AI apparently cracking the Riemann hypothesis, explained concisely by the Economist in a short slot.",
-    "scored_at": "2026-12-15T06:06:37.683443+00:00"
+    "reason": "AI apparently cracking the Riemann hypothesis, explained in a short Economist segment, is a notable AI development.",
+    "scored_at": "2026-12-22T11:52:54.620025+00:00"
   },
   "29d62b1b0490": {
-    "score": 68,
+    "score": 58,
     "category": "ai",
     "filler": false,
-    "reason": "Scott Galloway on whether AI creates more jobs than it destroys; short and on your AI-and-work theme.",
-    "scored_at": "2026-12-15T06:06:37.683443+00:00"
+    "reason": "Scott Galloway on AI and jobs is on-theme, but you want less Prof G.",
+    "scored_at": "2026-12-22T11:52:54.620025+00:00"
   },
   "e8a1f8e317c6": {
-    "score": 55,
+    "score": 42,
     "category": "comedy",
     "filler": false,
-    "reason": "Bad Friends Friendsgiving with Andrew Santino; casual hang comedy, not much depth.",
-    "scored_at": "2026-12-15T06:06:37.683443+00:00"
+    "reason": "Bad Friends holiday banter, mostly casual and not a clear fit for your comedians.",
+    "scored_at": "2026-12-22T11:52:54.620025+00:00"
   },
   "447ef6b71442": {
-    "score": 84,
-    "category": "ai",
+    "score": 80,
+    "category": "geopolitics",
     "filler": false,
-    "reason": "Afra Wang on China's AI enthusiasm and vibecoders; combines AI, China and the economy on Odd Lots.",
-    "scored_at": "2026-12-15T06:06:37.683443+00:00"
+    "reason": "Afra Wang on China's AI enthusiasm and its economy, blending AI and China themes you like.",
+    "scored_at": "2026-12-22T11:52:54.620025+00:00"
   },
   "0fbd3206fb1f": {
-    "score": 58,
-    "category": "comedy",
+    "score": 25,
+    "category": "other",
     "filler": false,
-    "reason": "Bill Maher and Ann Wilson on rock and music nerdery; a fun format, but a music guest.",
-    "scored_at": "2026-12-15T06:06:37.683443+00:00"
+    "reason": "Music chat with Ann Wilson; off-topic for you, and you said to stop exploring Bill Maher.",
+    "scored_at": "2026-12-22T11:52:54.620025+00:00"
   },
   "6d8a51be2c86": {
-    "score": 76,
+    "score": 72,
     "category": "business",
     "filler": false,
-    "reason": "Steve Eisman on the AI boom, bubbles and the next financial crisis; a sharp, specialized guest.",
-    "scored_at": "2026-12-15T06:06:37.683443+00:00"
+    "reason": "Steve Eisman on AI-driven bubble risk and market crashes; strong operator guest on an AI-adjacent topic.",
+    "scored_at": "2026-12-22T11:52:54.620025+00:00"
   },
   "748017364967": {
     "score": 60,
@@ -5537,32 +5537,32 @@
     "scored_at": "2026-11-30T11:29:10.817696+00:00"
   },
   "101fcff83884": {
-    "score": 45,
+    "score": 40,
     "category": "news",
     "filler": false,
-    "reason": "A regular Economist news roundup on Spain's election, not a major event explained in depth.",
-    "scored_at": "2026-12-15T06:06:37.683443+00:00"
+    "reason": "Economist daily news show on Spain's election; regional headlines, not a major explained event.",
+    "scored_at": "2026-12-22T11:52:54.620025+00:00"
   },
   "19171a031c2c": {
+    "score": 45,
+    "category": "comedy",
+    "filler": false,
+    "reason": "Bad Friends is loose, funny comedy banter, but not your core comedians.",
+    "scored_at": "2026-12-22T11:52:54.620025+00:00"
+  },
+  "a5b935adee90": {
+    "score": 83,
+    "category": "geopolitics",
+    "filler": false,
+    "reason": "Louis-Vincent Gave on US-China relations after Jensen Huang's return is great-power strategy meeting AI.",
+    "scored_at": "2026-12-22T11:52:54.620025+00:00"
+  },
+  "37fb25e40930": {
     "score": 62,
     "category": "comedy",
     "filler": false,
-    "reason": "Andrew Santino and Bobby Lee riffing on GTA VI; loose, but Santino is a favorite.",
-    "scored_at": "2026-12-15T06:06:37.683443+00:00"
-  },
-  "a5b935adee90": {
-    "score": 82,
-    "category": "geopolitics",
-    "filler": false,
-    "reason": "Louis-Vincent Gave on US-China relations after Jensen Huang's reinstatement; Odd Lots, which you asked for, with a sharp guest.",
-    "scored_at": "2026-12-15T06:06:37.683443+00:00"
-  },
-  "37fb25e40930": {
-    "score": 80,
-    "category": "comedy",
-    "filler": false,
-    "reason": "Jim Norton with Bill Maher on Club Random, comedians talking ideas, the format you've starred.",
-    "scored_at": "2026-12-15T06:06:37.683443+00:00"
+    "reason": "Jim Norton, a sharp comedian, talks comedy with Maher, though you asked to stop exploring Bill Maher.",
+    "scored_at": "2026-12-22T11:52:54.620025+00:00"
   },
   "25f6e7a9fb06": {
     "score": 80,
@@ -6552,11 +6552,11 @@
     "scored_at": "2026-12-16T05:04:47.797561+00:00"
   },
   "9b813d2f2e40": {
-    "score": 58,
+    "score": 55,
     "category": "ai",
     "filler": false,
-    "reason": "Diogo Almeida on TypeSafe's Jev model is relevant AI, but it's technical and runs about 157 minutes.",
-    "scored_at": "2026-12-14T06:24:56.632085+00:00"
+    "reason": "Technical AI model founder interview from Latent Space; on-topic but long and dense for a non-coder.",
+    "scored_at": "2026-12-22T11:52:54.620025+00:00"
   },
   "e5043ada99e3": {
     "score": 40,
@@ -6601,11 +6601,11 @@
     "scored_at": "2026-12-14T12:10:38.058808+00:00"
   },
   "27abc413f753": {
-    "score": 80,
+    "score": 78,
     "category": "systems",
     "filler": false,
-    "reason": "Patrick McKenzie on ATM infrastructure, the finance-plumbing deep dive you asked for.",
-    "scored_at": "2026-12-14T12:10:38.058808+00:00"
+    "reason": "Patrick McKenzie explains ATM infrastructure and payment rails; the finance-infrastructure content you asked for, in a short episode.",
+    "scored_at": "2026-12-22T11:52:54.620025+00:00"
   },
   "c4b6729f2542": {
     "score": 80,
@@ -6692,18 +6692,18 @@
     "scored_at": "2026-12-15T06:06:37.683443+00:00"
   },
   "e93878ffc49c": {
-    "score": 70,
+    "score": 35,
     "category": "comedy",
     "filler": false,
-    "reason": "Mark Normand and Joe List doing their usual loose Tuesday hang.",
-    "scored_at": "2026-12-15T06:06:37.683443+00:00"
+    "reason": "Rambling comedy storytelling with no guest or ideas, and not your comedians.",
+    "scored_at": "2026-12-22T11:52:54.620025+00:00"
   },
   "85693a5d855b": {
-    "score": 55,
-    "category": "business",
+    "score": 58,
+    "category": "systems",
     "filler": false,
-    "reason": "Marcel Petitpas's profitability forecasting framework; useful, but narrowly about agencies and service businesses.",
-    "scored_at": "2026-12-15T06:06:37.683443+00:00"
+    "reason": "Marcel Petitpas on forecasting and profitability suits your KPI Fireside taste, though it is less about constraints.",
+    "scored_at": "2026-12-22T11:52:54.620025+00:00"
   },
   "eb4a8a835428": {
     "score": 42,
@@ -7924,46 +7924,46 @@
     "scored_at": "2026-12-21T19:51:44.377050+00:00"
   },
   "4b3a020c65c5": {
-    "score": 66,
-    "category": "ai",
-    "filler": false,
-    "reason": "Anthropic's post-IPO lockup expiry, covered by Motley Fool's team; a fit for your AI-companies interest, if a light take.",
-    "scored_at": "2026-12-15T06:06:37.683443+00:00"
-  },
-  "49afef7ac967": {
-    "score": 60,
+    "score": 58,
     "category": "business",
     "filler": false,
-    "reason": "Kyla Scanlon gives a sharp economic explainer on Gen Z and the future of work, in a short slot.",
-    "scored_at": "2026-12-15T06:06:37.683443+00:00"
+    "reason": "Anthropic's lockup expiry and stock outlook touches your AI companies theme from an investor angle.",
+    "scored_at": "2026-12-22T11:52:54.620025+00:00"
+  },
+  "49afef7ac967": {
+    "score": 55,
+    "category": "business",
+    "filler": false,
+    "reason": "Kyla Scanlon on the economy and work is short and sharp, though not core.",
+    "scored_at": "2026-12-22T11:52:54.620025+00:00"
   },
   "e9ca1924754c": {
-    "score": 40,
+    "score": 50,
     "category": "comedy",
     "filler": false,
-    "reason": "Big comedy show, but not one of your core comedians and a fairly goofy topic.",
-    "scored_at": "2026-12-15T06:06:37.683443+00:00"
+    "reason": "Tom Segura and Bert Kreischer are comics, but not on your list and it is mostly banter.",
+    "scored_at": "2026-12-22T11:52:54.620025+00:00"
   },
   "21ece42ac8f3": {
-    "score": 74,
+    "score": 35,
     "category": "comedy",
     "filler": false,
-    "reason": "Mark Normand and Joe List riff on the Dane Cook documentary, right in your comedian wheelhouse.",
-    "scored_at": "2026-12-15T06:06:37.683443+00:00"
+    "reason": "Comedy storytelling and Dane Cook documentary chatter, not your preferred comedians.",
+    "scored_at": "2026-12-22T11:52:54.620025+00:00"
   },
   "59596aea63c8": {
     "score": 66,
     "category": "systems",
     "filler": false,
-    "reason": "KPI Fireside on what constrains growth, a constraints angle close to your starred Theory of Constraints episode.",
-    "scored_at": "2026-12-15T06:06:37.683443+00:00"
+    "reason": "KPI Fireside with a Lean Six Sigma master black belt fits your constraints-thinking interest.",
+    "scored_at": "2026-12-22T11:52:54.620025+00:00"
   },
   "d3325173f526": {
-    "score": 82,
+    "score": 78,
     "category": "business",
     "filler": false,
-    "reason": "Ron Johnson on building the Apple Store with Steve Jobs; an operator with unusual depth, on a show you've starred.",
-    "scored_at": "2026-12-15T06:06:37.683443+00:00"
+    "reason": "Ron Johnson on building the Apple Store with Steve Jobs is a strong operator deep dive.",
+    "scored_at": "2026-12-22T11:52:54.620025+00:00"
   },
   "dd21da3367f1": {
     "score": 66,
@@ -9182,5 +9182,194 @@
     "filler": false,
     "reason": "A college football and betting talk show with a brief AI health segment.",
     "scored_at": "2026-12-21T19:51:44.377050+00:00"
+  },
+  "ea9bc2377ab2": {
+    "score": 42,
+    "category": "news",
+    "filler": false,
+    "reason": "Daily headline roundup; the Eisenkot-Trump meeting is relevant, but this is not a major explained event.",
+    "scored_at": "2026-12-22T11:52:54.620025+00:00"
+  },
+  "8b8d73107c01": {
+    "score": 62,
+    "category": "sports",
+    "filler": false,
+    "reason": "Pablo Torre's investigation with Wyatt Cenac covers the business and culture side of sports, though it is lighter on corruption.",
+    "scored_at": "2026-12-22T11:52:54.620025+00:00"
+  },
+  "0a3a928bf1f1": {
+    "score": 66,
+    "category": "big_ideas",
+    "filler": false,
+    "reason": "Ezra Klein with Meghan O'Gieblyn on attention and meaning fits your big-ideas taste, though it is long.",
+    "scored_at": "2026-12-22T11:52:54.620025+00:00"
+  },
+  "ae10054bcf27": {
+    "score": 50,
+    "category": "business",
+    "filler": false,
+    "reason": "Robert Armstrong reviews the 2026 market, but you said you get enough markets content.",
+    "scored_at": "2026-12-22T11:52:54.620025+00:00"
+  },
+  "3c2726a60996": {
+    "score": 50,
+    "category": "business",
+    "filler": false,
+    "reason": "Covers AI agents and Anthropic's AI-improving-AI push, but it is mostly stock picks.",
+    "scored_at": "2026-12-22T11:52:54.620025+00:00"
+  },
+  "adc9b6170250": {
+    "score": 52,
+    "category": "business",
+    "filler": false,
+    "reason": "Short WSJ company deep dive on JetBlue's turnaround, but a modest topic fit.",
+    "scored_at": "2026-12-22T11:52:54.620025+00:00"
+  },
+  "e5789209c30a": {
+    "score": 42,
+    "category": "big_ideas",
+    "filler": true,
+    "reason": "A year-in-review clip compilation with no new content, so it is mostly a rerun.",
+    "scored_at": "2026-12-22T11:52:54.620025+00:00"
+  },
+  "6a5684e01d03": {
+    "score": 48,
+    "category": "history",
+    "filler": false,
+    "reason": "JFK studying Churchill is narrative history, but only an occasional interest.",
+    "scored_at": "2026-12-22T11:52:54.620025+00:00"
+  },
+  "49ab4c7fa87e": {
+    "score": 25,
+    "category": "other",
+    "filler": false,
+    "reason": "Economist correspondents discussing holiday book picks is off-topic for you.",
+    "scored_at": "2026-12-22T11:52:54.620025+00:00"
+  },
+  "562006b92ef2": {
+    "score": 88,
+    "category": "ai",
+    "filler": false,
+    "reason": "Jasmine Sun on how OpenAI lost ground to Anthropic and the AI power struggles fits your strongest theme.",
+    "scored_at": "2026-12-22T11:52:54.620025+00:00"
+  },
+  "129ece2d2c1e": {
+    "score": 74,
+    "category": "healthcare",
+    "filler": false,
+    "reason": "Nixon and Ted Kennedy's near miss at universal coverage is health policy history that suits a health strategist.",
+    "scored_at": "2026-12-22T11:52:54.620025+00:00"
+  },
+  "fab37605fac8": {
+    "score": 55,
+    "category": "parenting",
+    "filler": false,
+    "reason": "Dr. Becky with comedian Zarna Garg blends parenting and humor, a good occasional pick.",
+    "scored_at": "2026-12-22T11:52:54.620025+00:00"
+  },
+  "df1202fb66a1": {
+    "score": 38,
+    "category": "comedy",
+    "filler": false,
+    "reason": "Storytelling-comedy banter with Jeff Garland, not one of your comedians and not ideas-driven.",
+    "scored_at": "2026-12-22T11:52:54.620025+00:00"
+  },
+  "31954321df92": {
+    "score": 30,
+    "category": "business",
+    "filler": false,
+    "reason": "Startup how-to advice for would-be entrepreneurs is a weak fit and runs over two hours.",
+    "scored_at": "2026-12-22T11:52:54.620025+00:00"
+  },
+  "4170163a910d": {
+    "score": 32,
+    "category": "other",
+    "filler": false,
+    "reason": "Self-help coaching on habits and New Year's resolutions, and it runs over two hours.",
+    "scored_at": "2026-12-22T11:52:54.620025+00:00"
+  },
+  "67b6b80ea30c": {
+    "score": 66,
+    "category": "ai",
+    "filler": false,
+    "reason": "Covers AI regulation and Ruchir Sharma on China in 2027; solid but headline-style news roundup.",
+    "scored_at": "2026-12-22T11:52:54.620025+00:00"
+  },
+  "89de8d0c5535": {
+    "score": 38,
+    "category": "healthcare",
+    "filler": false,
+    "reason": "Healthcare payment reform, but from a partisan polemic host with little depth.",
+    "scored_at": "2026-12-22T11:52:54.620025+00:00"
+  },
+  "702e6b5cb888": {
+    "score": 62,
+    "category": "geopolitics",
+    "filler": false,
+    "reason": "George Friedman on chips, the US-China AI race, and Taiwan; short and on-theme.",
+    "scored_at": "2026-12-22T11:52:54.620025+00:00"
+  },
+  "9312ffa09b59": {
+    "score": 58,
+    "category": "ai",
+    "filler": false,
+    "reason": "Deep dive on US-China AI rivalry; relevant, though the hosts are less compelling than your usual picks.",
+    "scored_at": "2026-12-22T11:52:54.620025+00:00"
+  },
+  "f16e05886edb": {
+    "score": 22,
+    "category": "business",
+    "filler": false,
+    "reason": "Niche German antitrust enforcement interview; too legalistic for your interests.",
+    "scored_at": "2026-12-22T11:52:54.620025+00:00"
+  },
+  "29abeb3768f9": {
+    "score": 18,
+    "category": "business",
+    "filler": false,
+    "reason": "South African telecom and retail deals; a local business roundup that doesn't match your interests.",
+    "scored_at": "2026-12-22T11:52:54.620025+00:00"
+  },
+  "d690123188f1": {
+    "score": 50,
+    "category": "geopolitics",
+    "filler": false,
+    "reason": "Friedman on a Trump-Xi-Putin summit; relevant to great-power strategy but speculative.",
+    "scored_at": "2026-12-22T11:52:54.620025+00:00"
+  },
+  "e7922a846b51": {
+    "score": 15,
+    "category": "business",
+    "filler": false,
+    "reason": "South African telecom takeover talk; far from your interests.",
+    "scored_at": "2026-12-22T11:52:54.620025+00:00"
+  },
+  "65f22856532f": {
+    "score": 40,
+    "category": "history",
+    "filler": false,
+    "reason": "Spencer Waller on cartels and monopolies in Broadway history; a quirky angle but marginal fit.",
+    "scored_at": "2026-12-22T11:52:54.620025+00:00"
+  },
+  "bf82c827a58b": {
+    "score": 28,
+    "category": "other",
+    "filler": false,
+    "reason": "Men's loneliness and friendship self-help; not a topic you prioritize.",
+    "scored_at": "2026-12-22T11:52:54.620025+00:00"
+  },
+  "f9d52c41f783": {
+    "score": 55,
+    "category": "other",
+    "filler": false,
+    "reason": "Michael Lewis on storytelling and curiosity in a short episode; an echo of your Ground Truths pick.",
+    "scored_at": "2026-12-22T11:52:54.620025+00:00"
+  },
+  "1bd7b687cf2e": {
+    "score": 58,
+    "category": "business",
+    "filler": false,
+    "reason": "Matt Levine with Mary Childs on quirky finance and markets; fun and sharp, Odd Lots adjacent.",
+    "scored_at": "2026-12-22T11:52:54.620025+00:00"
   }
 }

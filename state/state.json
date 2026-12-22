@@ -133,7 +133,7 @@
         "tier": 2,
         "reason": "Listener requested: finance, fraud, infrastructure experts, Tyler Cowen style",
         "added": "2026-12-09T06:00:26.302242+00:00",
-        "hits": 1,
+        "hits": 2,
         "kept": false
       },
       {
@@ -214,7 +214,7 @@
         "tier": 2,
         "reason": "Government and systems storyteller; his Ground Truths episode was sent",
         "added": "2026-12-16T05:04:47.797561+00:00",
-        "hits": 0,
+        "hits": 1,
         "kept": false
       },
       {
@@ -408,7 +408,7 @@
     },
     "Are You Garbage? Comedy Podcast": {
       "url": "https://feeds.megaphone.fm/TPC7413106767",
-      "checked": "2026-11-22T05:22:30.870000+00:00",
+      "checked": "2026-12-22T11:52:54.620025+00:00",
       "matched": "Are You Garbage? Comedy Podcast"
     },
     "Nonzero with Robert Wright": {
@@ -904,13 +904,6 @@
   },
   "health": [
     {
-      "date": "2026-12-07T11:28:13.355423+00:00",
-      "claude_ok": true,
-      "sent": 0,
-      "failed_feeds": [],
-      "problem": null
-    },
-    {
       "date": "2026-12-08T05:28:48.159149+00:00",
       "claude_ok": true,
       "sent": 1,
@@ -1114,6 +1107,13 @@
       "sent": 0,
       "failed_feeds": [],
       "problem": null
+    },
+    {
+      "date": "2026-12-22T11:52:54.620025+00:00",
+      "claude_ok": true,
+      "sent": 2,
+      "failed_feeds": [],
+      "problem": null
     }
   ],
   "feedback": [
@@ -1249,11 +1249,14 @@
     ]
   },
   "last_run": {
-    "at": "2026-12-21T19:51:44.377050+00:00",
+    "at": "2026-12-22T11:52:54.620025+00:00",
     "dry_run": false,
-    "candidates": 422,
-    "scored": 24,
-    "changes": [],
+    "candidates": 414,
+    "scored": 49,
+    "changes": [
+      "sent (exploring Complex Systems with Patrick McKenzie, score 80): Complex Systems with Patrick McKenzie (patio11) / Evil Inc. automates its back office",
+      "sent (exploring Michael Lewis, score 76): The Prof G Pod with Scott Galloway / Michael Lewis on How DOGE Broke the Government"
+    ],
     "errors": []
   },
   "checkin_meta": {
