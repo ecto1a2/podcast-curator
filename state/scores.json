@@ -4249,11 +4249,11 @@
     "scored_at": "2026-11-30T05:42:46.889495+00:00"
   },
   "72702b08ab52": {
-    "score": 79,
+    "score": 80,
     "category": "comedy",
     "filler": false,
-    "reason": "Sam Tallent, whom you liked on Stavvy's World, joins Mark Normand and Sam Morril.",
-    "scored_at": "2026-12-15T06:06:37.683443+00:00"
+    "reason": "Mark Normand and Sam Morril with Sam Tallent, and you loved this show. It runs long, but it's a clear fit.",
+    "scored_at": "2026-12-22T17:36:44.014650+00:00"
   },
   "545a87f2d91f": {
     "score": 48,
@@ -4508,11 +4508,11 @@
     "scored_at": "2026-12-01T06:43:16.856747+00:00"
   },
   "79da4a51929c": {
-    "score": 45,
+    "score": 42,
     "category": "comedy",
     "filler": false,
-    "reason": "Comedy hangout show; not one of your listed comedians.",
-    "scored_at": "2026-12-15T11:57:06.003237+00:00"
+    "reason": "Tuesdays with Stories is casual comedy banter, but not with the comedians you follow.",
+    "scored_at": "2026-12-22T17:36:44.014650+00:00"
   },
   "beb8d9e227a1": {
     "score": 80,
@@ -4529,11 +4529,11 @@
     "scored_at": "2026-12-15T11:57:06.003237+00:00"
   },
   "abdec3fbe54b": {
-    "score": 79,
+    "score": 66,
     "category": "ai",
     "filler": false,
-    "reason": "Evan Lunt on building an AI Center of Excellence at a global manufacturer; practical AI-and-work strategy for you.",
-    "scored_at": "2026-12-15T11:57:06.003237+00:00"
+    "reason": "Evan Lunt on building an AI Center of Excellence at a large firm; practical AI-at-work content.",
+    "scored_at": "2026-12-22T17:36:44.014650+00:00"
   },
   "8d7f18f80f78": {
     "score": 72,
@@ -4557,11 +4557,11 @@
     "scored_at": "2026-11-24T02:55:50.323005+00:00"
   },
   "aaf5d00b6cbf": {
-    "score": 66,
+    "score": 55,
     "category": "geopolitics",
     "filler": false,
-    "reason": "Hoover's GoodFellows mailbag touching Jensen Huang's return and wartime resilience; informed hosts, but a loose format.",
-    "scored_at": "2026-12-15T11:57:06.003237+00:00"
+    "reason": "Hoover's GoodFellows answer viewer mail, touching on Jensen Huang and geopolitics; a looser mailbag format.",
+    "scored_at": "2026-12-22T17:36:44.014650+00:00"
   },
   "808440d33aa6": {
     "score": 42,
@@ -5600,18 +5600,18 @@
     "scored_at": "2026-12-08T11:22:23.101390+00:00"
   },
   "f38eb3f9aa6a": {
-    "score": 52,
+    "score": 50,
     "category": "comedy",
     "filler": false,
-    "reason": "Live comedy show with Sal Vulcano and Jim Norton; the audio is flawed and the hosts aren't on your list.",
-    "scored_at": "2026-12-15T11:57:06.003237+00:00"
+    "reason": "A live show with Sal Vulcano and Jim Norton, but the audio is poor and they aren't comics you follow.",
+    "scored_at": "2026-12-22T17:36:44.014650+00:00"
   },
   "9f4820123633": {
-    "score": 78,
+    "score": 68,
     "category": "systems",
     "filler": false,
-    "reason": "Séamus Maguire on finding facts before fixing problems; matches your starred KPI Fireside and asking-better-questions interests.",
-    "scored_at": "2026-12-15T11:57:06.003237+00:00"
+    "reason": "Séamus Maguire on finding facts before fixing problems; close to your continuous improvement and better-questions interests.",
+    "scored_at": "2026-12-22T17:36:44.014650+00:00"
   },
   "27f37b23dde0": {
     "score": 60,
@@ -6793,22 +6793,22 @@
     "score": 30,
     "category": "other",
     "filler": false,
-    "reason": "Fitness-trend grab bag; not a topic you follow.",
-    "scored_at": "2026-12-15T11:57:06.003237+00:00"
+    "reason": "A rundown of fitness trends with an exercise physiologist; off your core topics.",
+    "scored_at": "2026-12-22T17:36:44.014650+00:00"
   },
   "8f3f75a7ab75": {
-    "score": 25,
+    "score": 32,
     "category": "news",
     "filler": false,
-    "reason": "Partisan political commentary about AOC and Schumer; not a fit.",
-    "scored_at": "2026-12-15T11:57:06.003237+00:00"
+    "reason": "Partisan Democratic politics about AOC and Schumer, not a focus for you.",
+    "scored_at": "2026-12-22T17:36:44.014650+00:00"
   },
   "de187e149068": {
-    "score": 82,
+    "score": 78,
     "category": "geopolitics",
     "filler": false,
-    "reason": "Economist on how democracies can out-make China, plus Anthropic's IPO windfall; fits your China and AI interests.",
-    "scored_at": "2026-12-15T11:57:06.003237+00:00"
+    "reason": "How democracies can compete with China's manufacturing, plus Anthropic's IPO windfall; short and on target.",
+    "scored_at": "2026-12-22T17:36:44.014650+00:00"
   },
   "d321d1e39188": {
     "score": 74,
@@ -6818,11 +6818,11 @@
     "scored_at": "2026-12-15T11:57:06.003237+00:00"
   },
   "0946b01b4442": {
-    "score": 40,
+    "score": 45,
     "category": "parenting",
     "filler": false,
-    "reason": "Mark Rober with Dr. Becky on creativity and risk; fun, but only loosely tied to your interests.",
-    "scored_at": "2026-12-15T11:57:06.003237+00:00"
+    "reason": "Mark Rober with Dr. Becky on creativity and risk; relevant to parenting boys, and you rate her highly.",
+    "scored_at": "2026-12-22T17:36:44.014650+00:00"
   },
   "1311bc3a10fe": {
     "score": 42,
@@ -8008,53 +8008,53 @@
     "scored_at": "2026-12-15T06:06:37.683443+00:00"
   },
   "0ecd4a3e07c4": {
-    "score": 55,
+    "score": 66,
     "category": "comedy",
     "filler": false,
-    "reason": "Sam Tallent's Chubby Behemoth, from the Stavvy's World circle. Fun but a looser, lower-priority comedy hang.",
-    "scored_at": "2026-12-15T06:06:37.683443+00:00"
+    "reason": "Sam Tallent, whom you liked on Stavvy's World, with a comedy crowd you enjoy. It's long and loose.",
+    "scored_at": "2026-12-22T17:36:44.014650+00:00"
   },
   "6bbe0ad44574": {
-    "score": 55,
+    "score": 45,
     "category": "news",
     "filler": false,
-    "reason": "Short daily roundup, but the Trump-Xi G20 meeting touches your China interest; otherwise a headline digest.",
-    "scored_at": "2026-12-15T11:57:06.003237+00:00"
+    "reason": "Covers the Trump-Xi meeting, but it's a daily headline roundup, so it's only a modest fit.",
+    "scored_at": "2026-12-22T17:36:44.014650+00:00"
   },
   "1a18af6e030f": {
-    "score": 72,
+    "score": 66,
     "category": "sports",
     "filler": false,
-    "reason": "Pablo Torre with David Letterman on sports media and locker-room culture; a strong guest on a show you like.",
-    "scored_at": "2026-12-15T11:57:06.003237+00:00"
+    "reason": "David Letterman interviewed on Pablo Torre's show, with sports media and locker-room culture; fun but not hard business or corruption.",
+    "scored_at": "2026-12-22T17:36:44.014650+00:00"
   },
   "39967ced7dab": {
-    "score": 80,
+    "score": 72,
     "category": "geopolitics",
     "filler": false,
-    "reason": "Ian Bremmer on 2027 geopolitical risks and the G20, plus the Nvidia 10-Q legal angle.",
-    "scored_at": "2026-12-15T11:57:06.003237+00:00"
+    "reason": "Ian Bremmer on 2027 geopolitical risks and tariffs, plus Nvidia's filing; a solid, efficient listen.",
+    "scored_at": "2026-12-22T17:36:44.014650+00:00"
   },
   "414e34622c6c": {
-    "score": 22,
+    "score": 18,
     "category": "other",
     "filler": false,
-    "reason": "Reading-habits self-help; outside your core topics.",
-    "scored_at": "2026-12-15T11:57:06.003237+00:00"
+    "reason": "A self-help episode on reading types, outside your interests.",
+    "scored_at": "2026-12-22T17:36:44.014650+00:00"
   },
   "431043cf6cf7": {
-    "score": 25,
+    "score": 33,
     "category": "news",
     "filler": false,
-    "reason": "Partisan 2028 political chatter, not a big event explained well.",
-    "scored_at": "2026-12-15T11:57:06.003237+00:00"
+    "reason": "Partisan US politics chatter about Rubio and Vance, with little depth on topics you follow.",
+    "scored_at": "2026-12-22T17:36:44.014650+00:00"
   },
   "7a4ee1223efc": {
-    "score": 66,
+    "score": 62,
     "category": "geopolitics",
     "filler": false,
-    "reason": "Economist briefing on an October 7th inquiry and Israel's new government; solid Middle East context in a short slot.",
-    "scored_at": "2026-12-15T11:57:06.003237+00:00"
+    "reason": "The Economist covers an October 7th inquiry and Israel's new government; a concise Middle East explainer.",
+    "scored_at": "2026-12-22T17:36:44.014650+00:00"
   },
   "8475f5708516": {
     "score": 38,
@@ -8067,8 +8067,8 @@
     "score": 42,
     "category": "parenting",
     "filler": false,
-    "reason": "Dr. Becky is a favorite, but this one with Heather Gay centers on 'good girl' upbringing, so less relevant.",
-    "scored_at": "2026-12-15T11:57:06.003237+00:00"
+    "reason": "Dr. Becky with Heather Gay on growing up as the 'good girl'; a Dr. Becky episode, but the topic is less relevant to raising boys.",
+    "scored_at": "2026-12-22T17:36:44.014650+00:00"
   },
   "7bf9121d829b": {
     "score": 28,
@@ -9371,5 +9371,117 @@
     "filler": false,
     "reason": "Matt Levine with Mary Childs on quirky finance and markets; fun and sharp, Odd Lots adjacent.",
     "scored_at": "2026-12-22T11:52:54.620025+00:00"
+  },
+  "f452d6315f47": {
+    "score": 88,
+    "category": "ai",
+    "filler": false,
+    "reason": "Sergey Levine, a top RL expert, on robotics in a sharp Dwarkesh interview, which you've asked for.",
+    "scored_at": "2026-12-22T17:36:44.014650+00:00"
+  },
+  "4a1a0b89ecb6": {
+    "score": 30,
+    "category": "other",
+    "filler": true,
+    "reason": "A 2019 rerun on habit formation with James Clear; off-topic for you.",
+    "scored_at": "2026-12-22T17:36:44.014650+00:00"
+  },
+  "dc79118f7d0c": {
+    "score": 25,
+    "category": "business",
+    "filler": false,
+    "reason": "A 166-minute episode on one-person business ideas, over your two-hour cap and off-focus.",
+    "scored_at": "2026-12-22T17:36:44.014650+00:00"
+  },
+  "c68c5313294d": {
+    "score": 0,
+    "category": "other",
+    "filler": true,
+    "reason": "Placeholder",
+    "scored_at": "2026-12-22T17:36:44.014650+00:00"
+  },
+  "c3d856ffdb65": {
+    "score": 40,
+    "category": "sports",
+    "filler": false,
+    "reason": "AI in pro sports fan engagement, with a healthcare-tech tie-in, but it's thin.",
+    "scored_at": "2026-12-22T17:36:44.014650+00:00"
+  },
+  "f654e2c6eeb2": {
+    "score": 50,
+    "category": "sports",
+    "filler": false,
+    "reason": "Bobby Flay on food, media and the business of sports. It's a loose fit, but short and well run.",
+    "scored_at": "2026-12-22T17:36:44.014650+00:00"
+  },
+  "b81f3a9b6aaa": {
+    "score": 30,
+    "category": "sports",
+    "filler": false,
+    "reason": "Australian cricket and sports finance in a pilot format. Too niche and regional for your interests.",
+    "scored_at": "2026-12-22T17:36:44.014650+00:00"
+  },
+  "fdd3e34b6781": {
+    "score": 58,
+    "category": "healthcare",
+    "filler": false,
+    "reason": "Hospital CEO Dean Mazzoni on leadership and performance. Relevant to your health system work, though generic.",
+    "scored_at": "2026-12-22T17:36:44.014650+00:00"
+  },
+  "289b37040856": {
+    "score": 36,
+    "category": "sports",
+    "filler": false,
+    "reason": "Sports media industry roundup on ESPN moves and NFL scheduling. It's inside baseball, not Pablo Torre depth.",
+    "scored_at": "2026-12-22T17:36:44.014650+00:00"
+  },
+  "e2f243b88a4c": {
+    "score": 42,
+    "category": "sports",
+    "filler": false,
+    "reason": "Business of sports headlines including the MLB lockout. It's a roundup and light on depth.",
+    "scored_at": "2026-12-22T17:36:44.014650+00:00"
+  },
+  "04e94f7322f1": {
+    "score": 34,
+    "category": "sports",
+    "filler": false,
+    "reason": "Weekly sports media news on ESPN and Aaron Rodgers. It's a headline roundup, not a deep dive.",
+    "scored_at": "2026-12-22T17:36:44.014650+00:00"
+  },
+  "9b8fa1cdb85a": {
+    "score": 38,
+    "category": "business",
+    "filler": false,
+    "reason": "Marketing lessons from St. Jude's CMO. A tangential healthcare link, but mostly brand-marketing talk.",
+    "scored_at": "2026-12-22T17:36:44.014650+00:00"
+  },
+  "b926d4759654": {
+    "score": 52,
+    "category": "healthcare",
+    "filler": false,
+    "reason": "Community Health Network's Chief People Officer on making HR strategic. It fits health systems, but it's operational and narrow.",
+    "scored_at": "2026-12-22T17:36:44.014650+00:00"
+  },
+  "7cb37f18d711": {
+    "score": 72,
+    "category": "ai",
+    "filler": false,
+    "reason": "NVIDIA's David Niewolny on what an AI-native hospital takes. It combines AI and health system strategy.",
+    "scored_at": "2026-12-22T17:36:44.014650+00:00"
+  },
+  "dc28b46866e0": {
+    "score": 42,
+    "category": "healthcare",
+    "filler": true,
+    "reason": "A clip-compilation rerun of earlier hospital leadership interviews. Little new content.",
+    "scored_at": "2026-12-22T17:36:44.014650+00:00"
+  },
+  "dea271cd94d6": {
+    "score": 40,
+    "category": "healthcare",
+    "filler": true,
+    "reason": "Part 1 of a rerun series revisiting past interviews. Generic leadership content, nothing new.",
+    "scored_at": "2026-12-22T17:36:44.014650+00:00"
   }
 }
