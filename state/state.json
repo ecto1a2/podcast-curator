@@ -931,13 +931,6 @@
   },
   "health": [
     {
-      "date": "2026-12-08T11:22:23.101390+00:00",
-      "claude_ok": true,
-      "sent": 0,
-      "failed_feeds": [],
-      "problem": null
-    },
-    {
       "date": "2026-12-09T06:00:26.302242+00:00",
       "claude_ok": true,
       "sent": 1,
@@ -1143,6 +1136,13 @@
         "The Prof G Pod with Scott Galloway"
       ],
       "problem": null
+    },
+    {
+      "date": "2026-12-23T11:40:59.707541+00:00",
+      "claude_ok": true,
+      "sent": 2,
+      "failed_feeds": [],
+      "problem": null
     }
   ],
   "feedback": [
@@ -1278,14 +1278,15 @@
     ]
   },
   "last_run": {
-    "at": "2026-12-22T17:36:44.014650+00:00",
+    "at": "2026-12-23T11:40:59.707541+00:00",
     "dry_run": false,
-    "candidates": 399,
-    "scored": 34,
-    "changes": [],
-    "errors": [
-      "feed failed for The Prof G Pod with Scott Galloway: not well-formed (invalid token): line 36302, column 25"
-    ]
+    "candidates": 460,
+    "scored": 78,
+    "changes": [
+      "sent (best available, score 90): On Par with Maury Povich / Stavros Halkias Tells Maury the TRUTH About Shane Gillis & Cum Town",
+      "sent (best available, score 88): Search Engine / Everything’s more expensive. Why’s cocaine getting cheaper (and purer)?"
+    ],
+    "errors": []
   },
   "checkin_meta": {
     "2": {
