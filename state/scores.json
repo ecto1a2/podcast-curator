@@ -2835,11 +2835,11 @@
     "scored_at": "2026-11-26T11:18:57.920890+00:00"
   },
   "f701f0bcbc1e": {
-    "score": 45,
+    "score": 40,
     "category": "big_ideas",
     "filler": false,
-    "reason": "Cal Newport on extreme fixes for phone addiction; thoughtful but off your core topics.",
-    "scored_at": "2026-12-14T06:24:56.632085+00:00"
+    "reason": "Cal Newport on extreme fixes for phone addiction. Thoughtful but off your core topics, and it's from November.",
+    "scored_at": "2026-12-23T17:27:09.413345+00:00"
   },
   "ce16e02bccdb": {
     "score": 8,
@@ -4522,11 +4522,11 @@
     "scored_at": "2026-12-01T06:43:16.856747+00:00"
   },
   "ba17ab15dfb7": {
-    "score": 62,
+    "score": 58,
     "category": "business",
-    "filler": true,
-    "reason": "A preview clip of a later full episode; Adam Grant on Nvidia accountability, but short and partial.",
-    "scored_at": "2026-12-15T11:57:06.003237+00:00"
+    "filler": false,
+    "reason": "Short Adam Grant and Scott Galloway take on Jensen Huang's return to Nvidia. Relevant, but a preview and you want less Prof G.",
+    "scored_at": "2026-12-23T17:27:09.413345+00:00"
   },
   "abdec3fbe54b": {
     "score": 66,
@@ -8071,11 +8071,11 @@
     "scored_at": "2026-12-22T17:36:44.014650+00:00"
   },
   "7bf9121d829b": {
-    "score": 28,
-    "category": "history",
+    "score": 12,
+    "category": "other",
     "filler": false,
-    "reason": "Historical Jesus evidence; off your topics and at 137 minutes it runs past your cap.",
-    "scored_at": "2026-12-15T11:57:06.003237+00:00"
+    "reason": "Religious and historical-Jesus evidence at over two hours, with no connection to your topics.",
+    "scored_at": "2026-12-23T17:27:09.413345+00:00"
   },
   "dd8da3c35d68": {
     "score": 55,
@@ -9714,5 +9714,40 @@
     "filler": false,
     "reason": "Sandra Wachter, an Oxford expert, on AI liability and the EU AI Act, a decent policy listen.",
     "scored_at": "2026-12-23T11:40:59.707541+00:00"
+  },
+  "b6ba8913457d": {
+    "score": 22,
+    "category": "business",
+    "filler": false,
+    "reason": "A short explainer on stock market seasonality. Retail investing content, not the markets depth you want.",
+    "scored_at": "2026-12-23T17:27:09.413345+00:00"
+  },
+  "0335b7e976f6": {
+    "score": 80,
+    "category": "big_ideas",
+    "filler": false,
+    "reason": "Tyler Cowen's 300th-episode retrospective covers his AI predictions and standout guests, and it's a favorite show of yours.",
+    "scored_at": "2026-12-23T17:27:09.413345+00:00"
+  },
+  "0ee70dcc3ac9": {
+    "score": 15,
+    "category": "comedy",
+    "filler": false,
+    "reason": "Christmas-week comedy hangout from a show outside your comedian list, so it's a weak fit.",
+    "scored_at": "2026-12-23T17:27:09.413345+00:00"
+  },
+  "4ec103af04d4": {
+    "score": 12,
+    "category": "other",
+    "filler": false,
+    "reason": "Psychic premonitions and spiritual awakening, which is not your rigorous meditation and consciousness interest.",
+    "scored_at": "2026-12-23T17:27:09.413345+00:00"
+  },
+  "410ceaf471fd": {
+    "score": 14,
+    "category": "other",
+    "filler": false,
+    "reason": "Egyptian priestess talking ascension and Kundalini. Not the grounded big-ideas content you like.",
+    "scored_at": "2026-12-23T17:27:09.413345+00:00"
   }
 }
