@@ -936,13 +936,6 @@
   },
   "health": [
     {
-      "date": "2026-12-10T06:11:06.517079+00:00",
-      "claude_ok": true,
-      "sent": 0,
-      "failed_feeds": [],
-      "problem": null
-    },
-    {
       "date": "2026-12-10T11:59:48.972148+00:00",
       "claude_ok": true,
       "sent": 1,
@@ -1148,6 +1141,13 @@
       "sent": 0,
       "failed_feeds": [],
       "problem": null
+    },
+    {
+      "date": "2026-12-24T17:21:18.064544+00:00",
+      "claude_ok": true,
+      "sent": 0,
+      "failed_feeds": [],
+      "problem": null
     }
   ],
   "feedback": [
@@ -1283,14 +1283,12 @@
     ]
   },
   "last_run": {
-    "at": "2026-12-24T11:46:40.327648+00:00",
+    "at": "2026-12-24T17:21:18.064544+00:00",
     "dry_run": false,
-    "candidates": 413,
-    "scored": 62,
+    "candidates": 412,
+    "scored": 4,
     "changes": [],
-    "errors": [
-      "could not find a feed for discovery show 'Mindscape with Sean Carroll' (closest: Sean Carroll's Mindscape: Science, Society, Philosophy, Culture, Arts, and Ideas)"
-    ]
+    "errors": []
   },
   "checkin_meta": {
     "2": {

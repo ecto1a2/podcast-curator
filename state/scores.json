@@ -6454,11 +6454,11 @@
     "scored_at": "2026-12-24T11:46:40.327648+00:00"
   },
   "548d449055cc": {
-    "score": 76,
+    "score": 80,
     "category": "comedy",
     "filler": false,
-    "reason": "Michael Che on SNL, his career and growing up in New York; a favorite comedian in a long, candid talk.",
-    "scored_at": "2026-12-15T06:06:37.683443+00:00"
+    "reason": "Michael Che, a favorite of yours, on SNL, stand-up and New York with Chris Distefano.",
+    "scored_at": "2026-12-24T17:21:18.064544+00:00"
   },
   "2dc6d8f26438": {
     "score": 58,
@@ -9882,5 +9882,26 @@
     "filler": false,
     "reason": "Anil Seth on perception as a controlled hallucination; fits your consciousness interest.",
     "scored_at": "2026-12-24T11:46:40.327648+00:00"
+  },
+  "c0cebb312195": {
+    "score": 45,
+    "category": "business",
+    "filler": false,
+    "reason": "AI infrastructure from an investor angle is on-theme, but a 15-minute explainer is basic and lacks a standout guest.",
+    "scored_at": "2026-12-24T17:21:18.064544+00:00"
+  },
+  "d45b799ded2e": {
+    "score": 86,
+    "category": "ai",
+    "filler": false,
+    "reason": "Ex-Anthropic staff testify under oath about frontier AI risk. It's a short, widely discussed episode squarely in your AI risk lane.",
+    "scored_at": "2026-12-24T17:21:18.064544+00:00"
+  },
+  "828964c503d7": {
+    "score": 22,
+    "category": "history",
+    "filler": false,
+    "reason": "A Paul Johnson biography of Jesus is a religious-history rerun and sits outside your core interests.",
+    "scored_at": "2026-12-24T17:21:18.064544+00:00"
   }
 }
