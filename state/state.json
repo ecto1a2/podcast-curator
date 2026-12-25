@@ -160,7 +160,7 @@
         "tier": 2,
         "reason": "Stavvy's World guest he enjoyed; same comedy circle",
         "added": "2026-12-09T06:00:26.302242+00:00",
-        "hits": 0,
+        "hits": 1,
         "kept": false
       },
       {
@@ -639,11 +639,11 @@
     },
     "The Ezra Klein Show|Michael Pollan's Journey to the Borderlands of Consciousness": {
       "candidate": null,
-      "checked": "2026-12-18T05:08:36.068157+00:00"
+      "checked": "2026-12-25T11:40:52.678170+00:00"
     },
     "The Ezra Klein Show|Something That Traditional Economics": {
       "candidate": null,
-      "checked": "2026-12-18T05:08:36.068157+00:00"
+      "checked": "2026-12-25T11:40:52.678170+00:00"
     },
     "Prof G Markets|Cal Newport: The AI Industry Is Betting": {
       "candidate": {
@@ -936,13 +936,6 @@
   },
   "health": [
     {
-      "date": "2026-12-10T11:59:48.972148+00:00",
-      "claude_ok": true,
-      "sent": 1,
-      "failed_feeds": [],
-      "problem": null
-    },
-    {
       "date": "2026-12-11T06:02:39.574835+00:00",
       "claude_ok": true,
       "sent": 1,
@@ -1148,6 +1141,15 @@
       "sent": 0,
       "failed_feeds": [],
       "problem": null
+    },
+    {
+      "date": "2026-12-25T11:40:52.678170+00:00",
+      "claude_ok": true,
+      "sent": 1,
+      "failed_feeds": [
+        "The Prof G Pod with Scott Galloway"
+      ],
+      "problem": null
     }
   ],
   "feedback": [
@@ -1283,12 +1285,18 @@
     ]
   },
   "last_run": {
-    "at": "2026-12-24T17:21:18.064544+00:00",
+    "at": "2026-12-25T11:40:52.678170+00:00",
     "dry_run": false,
-    "candidates": 412,
-    "scored": 4,
-    "changes": [],
-    "errors": []
+    "candidates": 399,
+    "scored": 123,
+    "changes": [
+      "sent (exploring Sam Tallent, score 80): Whiskey Ginger with Andrew Santino / Sam Tallent on Comedy, Writing & His New Book Brut | Whiskey Ginger"
+    ],
+    "errors": [
+      "feed failed for The Prof G Pod with Scott Galloway: not well-formed (invalid token): line 36302, column 25",
+      "starred episode not found yet: The Ezra Klein Show / Michael Pollan's Journey to the Borderlands of Consciousness",
+      "starred episode not found yet: The Ezra Klein Show / Something That Traditional Economics"
+    ]
   },
   "checkin_meta": {
     "2": {
