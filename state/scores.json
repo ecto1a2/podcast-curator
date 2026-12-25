@@ -4760,11 +4760,11 @@
     "scored_at": "2026-12-25T11:40:52.678170+00:00"
   },
   "8408bd806224": {
-    "score": 38,
+    "score": 32,
     "category": "business",
     "filler": false,
-    "reason": "Creator economy economics from Prof G is a borderline fit, and you wanted less Prof G.",
-    "scored_at": "2026-12-18T05:08:36.068157+00:00"
+    "reason": "Creator economy economics is borderline for you, and it's a short solo Galloway riff.",
+    "scored_at": "2026-12-25T17:16:19.592166+00:00"
   },
   "93d389d1640a": {
     "score": 12,
@@ -6013,11 +6013,11 @@
     "scored_at": "2026-12-25T11:40:52.678170+00:00"
   },
   "607d6a3399b6": {
-    "score": 48,
-    "category": "news",
+    "score": 50,
+    "category": "geopolitics",
     "filler": false,
-    "reason": "Anne Applebaum is a strong guest, but the midterms and domestic politics are only a loose fit.",
-    "scored_at": "2026-12-18T11:00:27.179488+00:00"
+    "reason": "Anne Applebaum is a sharp guest, but the focus is domestic midterm politics rather than your core interests.",
+    "scored_at": "2026-12-25T17:16:19.592166+00:00"
   },
   "b93ed4dbf7ab": {
     "score": 94,
@@ -7238,11 +7238,11 @@
     "scored_at": "2026-12-25T11:40:52.678170+00:00"
   },
   "68632fd6b32e": {
-    "score": 55,
-    "category": "business",
+    "score": 45,
+    "category": "news",
     "filler": false,
-    "reason": "Katty Kay on Silicon Valley, AI skepticism and Jensen Huang's Senate grilling, though you wanted less Prof G.",
-    "scored_at": "2026-12-18T05:08:36.068157+00:00"
+    "reason": "Katty Kay touches on AI skepticism and Jensen Huang's Senate questioning, but it's mostly US partisan politics.",
+    "scored_at": "2026-12-25T17:16:19.592166+00:00"
   },
   "37197bba4f17": {
     "score": 60,
@@ -8120,11 +8120,11 @@
     "scored_at": "2026-12-23T11:40:59.707541+00:00"
   },
   "af6416fc4c7b": {
-    "score": 12,
+    "score": 15,
     "category": "other",
     "filler": false,
-    "reason": "Shroud of Turin and Jesus evidence is off your topics, and it runs over two hours.",
-    "scored_at": "2026-12-16T05:04:47.797561+00:00"
+    "reason": "Shroud of Turin and the historical Jesus are off-topic for you, and the episode runs over two hours.",
+    "scored_at": "2026-12-25T17:16:19.592166+00:00"
   },
   "b3a7b2e98aaa": {
     "score": 22,
@@ -8603,11 +8603,11 @@
     "scored_at": "2026-12-25T11:40:52.678170+00:00"
   },
   "f4b92354d4b2": {
-    "score": 58,
-    "category": "ai",
+    "score": 50,
+    "category": "business",
     "filler": false,
-    "reason": "A short weekly recap of OpenAI slipping to second place and the Nvidia case, useful for AI business context.",
-    "scored_at": "2026-12-18T11:00:27.179488+00:00"
+    "reason": "A short weekly roundup on OpenAI and Nvidia, but it's headline-style and you get enough markets content.",
+    "scored_at": "2026-12-25T17:16:19.592166+00:00"
   },
   "c9d0f268fc4b": {
     "score": 70,
@@ -10113,5 +10113,33 @@
     "filler": false,
     "reason": "Hospital leadership and trust-building is relevant to your health system work, but it's generic management advice with a lesser-known guest.",
     "scored_at": "2026-12-25T11:40:52.678170+00:00"
+  },
+  "bb920cd257a1": {
+    "score": 22,
+    "category": "other",
+    "filler": false,
+    "reason": "Sitcom holiday episodes are a pop-culture tangent, not the philosophy or big ideas you follow.",
+    "scored_at": "2026-12-25T17:16:19.592166+00:00"
+  },
+  "2d4fc1da6d97": {
+    "score": 72,
+    "category": "comedy",
+    "filler": false,
+    "reason": "Andrew Santino hosts a rising stand-up, Peyton Ruddy, in the Whiskey Ginger format you've loved.",
+    "scored_at": "2026-12-25T17:16:19.592166+00:00"
+  },
+  "e1505bb154e0": {
+    "score": 74,
+    "category": "parenting",
+    "filler": false,
+    "reason": "Dr. Becky Kennedy is a starred guest, and this one is on raising resilient kids, though it runs long.",
+    "scored_at": "2026-12-25T17:16:19.592166+00:00"
+  },
+  "8bf2bd60c9ef": {
+    "score": 52,
+    "category": "sports",
+    "filler": false,
+    "reason": "A business-of-sports roundup with ATP chair Gaudenzi, but lighter than Pablo Torre's corruption deep dives.",
+    "scored_at": "2026-12-25T17:16:19.592166+00:00"
   }
 }

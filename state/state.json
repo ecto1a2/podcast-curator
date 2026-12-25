@@ -936,13 +936,6 @@
   },
   "health": [
     {
-      "date": "2026-12-11T06:02:39.574835+00:00",
-      "claude_ok": true,
-      "sent": 1,
-      "failed_feeds": [],
-      "problem": null
-    },
-    {
       "date": "2026-12-11T11:52:32.578423+00:00",
       "claude_ok": true,
       "sent": 0,
@@ -1150,6 +1143,13 @@
         "The Prof G Pod with Scott Galloway"
       ],
       "problem": null
+    },
+    {
+      "date": "2026-12-25T17:16:19.592166+00:00",
+      "claude_ok": true,
+      "sent": 0,
+      "failed_feeds": [],
+      "problem": null
     }
   ],
   "feedback": [
@@ -1285,18 +1285,12 @@
     ]
   },
   "last_run": {
-    "at": "2026-12-25T11:40:52.678170+00:00",
+    "at": "2026-12-25T17:16:19.592166+00:00",
     "dry_run": false,
-    "candidates": 399,
-    "scored": 123,
-    "changes": [
-      "sent (exploring Sam Tallent, score 80): Whiskey Ginger with Andrew Santino / Sam Tallent on Comedy, Writing & His New Book Brut | Whiskey Ginger"
-    ],
-    "errors": [
-      "feed failed for The Prof G Pod with Scott Galloway: not well-formed (invalid token): line 36302, column 25",
-      "starred episode not found yet: The Ezra Klein Show / Michael Pollan's Journey to the Borderlands of Consciousness",
-      "starred episode not found yet: The Ezra Klein Show / Something That Traditional Economics"
-    ]
+    "candidates": 424,
+    "scored": 9,
+    "changes": [],
+    "errors": []
   },
   "checkin_meta": {
     "2": {
