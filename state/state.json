@@ -936,13 +936,6 @@
   },
   "health": [
     {
-      "date": "2026-12-11T11:52:32.578423+00:00",
-      "claude_ok": true,
-      "sent": 0,
-      "failed_feeds": [],
-      "problem": null
-    },
-    {
       "date": "2026-12-12T05:57:53.723999+00:00",
       "claude_ok": true,
       "sent": 1,
@@ -1150,6 +1143,13 @@
       "sent": 0,
       "failed_feeds": [],
       "problem": null
+    },
+    {
+      "date": "2026-12-26T11:09:46.272356+00:00",
+      "claude_ok": true,
+      "sent": 1,
+      "failed_feeds": [],
+      "problem": null
     }
   ],
   "feedback": [
@@ -1285,11 +1285,13 @@
     ]
   },
   "last_run": {
-    "at": "2026-12-25T17:16:19.592166+00:00",
+    "at": "2026-12-26T11:09:46.272356+00:00",
     "dry_run": false,
-    "candidates": 424,
-    "scored": 9,
-    "changes": [],
+    "candidates": 450,
+    "scored": 80,
+    "changes": [
+      "sent (best available, score 92): Decoder with Nilay Patel / Signal’s Meredith Whittaker warns AI could end private messaging within two years"
+    ],
     "errors": []
   },
   "checkin_meta": {
