@@ -8715,11 +8715,11 @@
     "scored_at": "2026-12-26T11:09:46.272356+00:00"
   },
   "f8d1ff67eb2c": {
-    "score": 18,
+    "score": 22,
     "category": "history",
     "filler": false,
-    "reason": "Handel's Messiah history, off your topics.",
-    "scored_at": "2026-12-19T04:59:19.367175+00:00"
+    "reason": "A story about Handel's Messiah and classical music, which isn't a topic you follow, even with Dubner hosting.",
+    "scored_at": "2026-12-26T16:29:57.818359+00:00"
   },
   "e7b1b2f5f59e": {
     "score": 58,
@@ -10225,5 +10225,12 @@
     "filler": false,
     "reason": "Nathan Labenz on OpenAI's GPT-Ada and Anthropic's automated AI research; strong on your AI themes, and it is long.",
     "scored_at": "2026-12-26T11:09:46.272356+00:00"
+  },
+  "5fd282eb66d7": {
+    "score": 30,
+    "category": "news",
+    "filler": false,
+    "reason": "A daily headline roundup with nothing major breaking, and the export controls item is only a passing mention.",
+    "scored_at": "2026-12-26T16:29:57.818359+00:00"
   }
 }
