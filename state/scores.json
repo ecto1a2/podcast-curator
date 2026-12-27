@@ -3216,8 +3216,8 @@
     "score": 80,
     "category": "big_ideas",
     "filler": false,
-    "reason": "Tyler Cowen with Richard Hanania on Nostromo, Latin American crime and populism; a buzzy Conversations with Tyler.",
-    "scored_at": "2026-12-14T06:24:56.632085+00:00"
+    "reason": "Tyler Cowen with Richard Hanania on Nostromo, Latin American crime, and populism. Classic Tyler depth.",
+    "scored_at": "2026-12-27T11:18:34.268370+00:00"
   },
   "b5d3f99e8213": {
     "score": 93,
@@ -3741,22 +3741,22 @@
     "score": 80,
     "category": "geopolitics",
     "filler": false,
-    "reason": "Kyle Chan on China's AI industrial policy on Odd Lots; fits your China and AI interests.",
-    "scored_at": "2026-12-20T10:16:25.284689+00:00"
+    "reason": "Kyle Chan on China's AI industrial policy; Odd Lots is a show you asked for.",
+    "scored_at": "2026-12-27T11:18:34.268370+00:00"
   },
   "4af5b7fa87cc": {
-    "score": 45,
+    "score": 22,
     "category": "comedy",
     "filler": false,
-    "reason": "Chaotic comedy podcast with Nate Marshall; not one of your core comedians.",
-    "scored_at": "2026-12-20T10:16:25.284689+00:00"
+    "reason": "Matt and Shane is a comedy podcast, but not one of your comedians.",
+    "scored_at": "2026-12-27T11:18:34.268370+00:00"
   },
   "04b071b06d9a": {
-    "score": 70,
+    "score": 66,
     "category": "comedy",
     "filler": false,
-    "reason": "Andrew Santino's Whiskey Ginger with Jeremiah Watkins; a show you've enjoyed, though a guest you haven't singled out.",
-    "scored_at": "2026-12-20T10:16:25.284689+00:00"
+    "reason": "Andrew Santino's Whiskey Ginger is a favorite; Jeremiah Watkins is a fun, lesser-known guest.",
+    "scored_at": "2026-12-27T11:18:34.268370+00:00"
   },
   "02b675624a27": {
     "score": 48,
@@ -3773,18 +3773,18 @@
     "scored_at": "2026-11-28T11:10:34.624160+00:00"
   },
   "fe332979870c": {
-    "score": 50,
-    "category": "big_ideas",
+    "score": 45,
+    "category": "systems",
     "filler": false,
-    "reason": "Freakonomics part two on housing regulation and Austin; an economics angle but not core.",
-    "scored_at": "2026-12-20T10:16:25.284689+00:00"
+    "reason": "Housing regulation is a systems topic, but it's part two of a series and only loosely your area.",
+    "scored_at": "2026-12-27T11:18:34.268370+00:00"
   },
   "ae7676034746": {
     "score": 35,
     "category": "news",
     "filler": false,
-    "reason": "Partisan political reaction show; only light tech and China content.",
-    "scored_at": "2026-12-20T10:16:25.284689+00:00"
+    "reason": "Partisan political commentary; only the tech and Jensen angle fits you.",
+    "scored_at": "2026-12-27T11:18:34.268370+00:00"
   },
   "87bcc38caf46": {
     "score": 42,
@@ -3902,15 +3902,15 @@
     "score": 78,
     "category": "ai",
     "filler": false,
-    "reason": "Estonia's ex-government CIO Luukas Ilves on how AI agents will rebuild government; sharp systems thinking.",
-    "scored_at": "2026-12-18T05:08:36.068157+00:00"
+    "reason": "Estonia's former government CIO Luukas Ilves on AI-agent governance; sharp systems and AI angle.",
+    "scored_at": "2026-12-27T11:18:34.268370+00:00"
   },
   "8f95cb7ad473": {
-    "score": 84,
+    "score": 82,
     "category": "geopolitics",
     "filler": false,
-    "reason": "Two Biden NSC alumni (Chris McGuire among them) on the new chip export rule and China's AI compute, tying AI to great-power strategy.",
-    "scored_at": "2026-12-18T05:08:36.068157+00:00"
+    "reason": "Biden NSC alumni on chip export controls and the cloud loophole; strong follow-up to your Jensen interest.",
+    "scored_at": "2026-12-27T11:18:34.268370+00:00"
   },
   "6568afdbba65": {
     "score": 58,
@@ -5099,8 +5099,8 @@
     "score": 82,
     "category": "comedy",
     "filler": false,
-    "reason": "Michael Che on building an hour, SNL, and Patrice O'Neal; a favorite of yours.",
-    "scored_at": "2026-12-18T05:08:36.068157+00:00"
+    "reason": "Michael Che on building a special and his SNL years; he's one of your starred comedians.",
+    "scored_at": "2026-12-27T11:18:34.268370+00:00"
   },
   "61b56a4ba17a": {
     "score": 38,
@@ -5285,11 +5285,11 @@
     "scored_at": "2026-12-05T11:14:24.790705+00:00"
   },
   "8fbec303a016": {
-    "score": 78,
+    "score": 68,
     "category": "ai",
     "filler": false,
-    "reason": "Max Tegmark on AI risk and consciousness with Lovett; hits both AI safety and big-ideas themes.",
-    "scored_at": "2026-12-20T10:16:25.284689+00:00"
+    "reason": "Max Tegmark on AI safety and consciousness hits your AI risk and big-ideas interests, though the show is political.",
+    "scored_at": "2026-12-27T11:18:34.268370+00:00"
   },
   "6ac7d7ec41a4": {
     "score": 35,
@@ -5439,11 +5439,11 @@
     "scored_at": "2026-12-21T12:05:39.791803+00:00"
   },
   "f31e54ac5f60": {
-    "score": 62,
-    "category": "ai",
+    "score": 66,
+    "category": "healthcare",
     "filler": false,
-    "reason": "Bill Hersh on testing knowledge after chatbots; relevant to AI and work, with niche informatics depth.",
-    "scored_at": "2026-12-18T05:08:36.068157+00:00"
+    "reason": "Bill Hersh on AI and education from the informatics world; relevant but fairly niche.",
+    "scored_at": "2026-12-27T11:18:34.268370+00:00"
   },
   "f0fcca689f7d": {
     "score": 30,
@@ -5453,11 +5453,11 @@
     "scored_at": "2026-12-21T12:05:39.791803+00:00"
   },
   "fb3fdfedd639": {
-    "score": 74,
-    "category": "ai",
+    "score": 70,
+    "category": "healthcare",
     "filler": false,
-    "reason": "OpenEvidence's Sam Mullangi on how the clinical AI tool works; practical for a healthcare strategist.",
-    "scored_at": "2026-12-18T05:08:36.068157+00:00"
+    "reason": "Inside OpenEvidence with its clinical strategy VP; practical AI-in-healthcare insight.",
+    "scored_at": "2026-12-27T11:18:34.268370+00:00"
   },
   "ceb62120b501": {
     "score": 70,
@@ -5785,15 +5785,15 @@
     "score": 66,
     "category": "healthcare",
     "filler": false,
-    "reason": "Short STAT biotech and health policy rundown on the FDA leadership vacuum, useful for a health system strategist.",
-    "scored_at": "2026-12-18T05:08:36.068157+00:00"
+    "reason": "Short STAT episode on FDA leadership and China's drugmakers; fits the Readout Loud you requested.",
+    "scored_at": "2026-12-27T11:18:34.268370+00:00"
   },
   "13020dd8177e": {
-    "score": 55,
+    "score": 58,
     "category": "healthcare",
     "filler": false,
-    "reason": "Quick, informed look at why cardiovascular drug research is stumbling, though it is more biotech than health system strategy.",
-    "scored_at": "2026-12-18T05:08:36.068157+00:00"
+    "reason": "STAT's biotech roundup on failed heart drugs; short and on-topic, but more pharma R&D than health system strategy.",
+    "scored_at": "2026-12-27T11:18:34.268370+00:00"
   },
   "8460d2c087a0": {
     "score": 68,
@@ -6881,18 +6881,18 @@
     "scored_at": "2026-12-09T06:00:26.302242+00:00"
   },
   "e31e46f6315e": {
-    "score": 52,
+    "score": 45,
     "category": "comedy",
     "filler": true,
-    "reason": "Mark Normand's show, but this is only a Patreon teaser of the full episode.",
-    "scored_at": "2026-12-18T05:08:36.068157+00:00"
+    "reason": "Mark Normand's show, but a 27-minute Patreon teaser of a full episode.",
+    "scored_at": "2026-12-27T11:18:34.268370+00:00"
   },
   "4ff5398e0a34": {
-    "score": 55,
-    "category": "ai",
+    "score": 45,
+    "category": "healthcare",
     "filler": true,
-    "reason": "Healthcare AI recap of past episodes; relevant, but a retrospective rather than new content.",
-    "scored_at": "2026-12-18T05:08:36.068157+00:00"
+    "reason": "Recap of earlier episodes on healthcare AI; less valuable than the original interviews.",
+    "scored_at": "2026-12-27T11:18:34.268370+00:00"
   },
   "b092f855bcb4": {
     "score": 68,
@@ -7070,11 +7070,11 @@
     "scored_at": "2026-12-24T11:46:40.327648+00:00"
   },
   "57242c8724f3": {
-    "score": 82,
-    "category": "ai",
+    "score": 78,
+    "category": "healthcare",
     "filler": false,
-    "reason": "OpenAI's physician network lead on testing ChatGPT for clinicians and the Epic connection; very relevant to your work.",
-    "scored_at": "2026-12-18T05:08:36.068157+00:00"
+    "reason": "OpenAI's physician-network lead on testing ChatGPT for clinicians and the Epic link. Squarely AI in healthcare.",
+    "scored_at": "2026-12-27T11:18:34.268370+00:00"
   },
   "361faf5f7816": {
     "score": 50,
@@ -8513,31 +8513,31 @@
   },
   "0507ef3d0a57": {
     "score": 58,
-    "category": "ai",
-    "filler": true,
-    "reason": "A 10-minute year-end recap of healthcare AI; useful but light.",
-    "scored_at": "2026-12-18T05:08:36.068157+00:00"
+    "category": "healthcare",
+    "filler": false,
+    "reason": "Short healthcare AI year-in-review, good for chores, though a recap carries less depth.",
+    "scored_at": "2026-12-27T11:18:34.268370+00:00"
   },
   "56dc954d7be1": {
     "score": 80,
-    "category": "ai",
+    "category": "healthcare",
     "filler": false,
-    "reason": "Seema Verma, ex-CMS head, on Oracle's AI-native EHR; strong fit for healthcare AI strategy.",
-    "scored_at": "2026-12-18T05:08:36.068157+00:00"
+    "reason": "Seema Verma, former CMS head, on rebuilding the EHR for AI. Fits your health system strategy work.",
+    "scored_at": "2026-12-27T11:18:34.268370+00:00"
   },
   "d2f71aaa7208": {
-    "score": 58,
+    "score": 62,
     "category": "systems",
     "filler": false,
-    "reason": "Systems thinking on how digital platforms break human connection, with AI angles; a smaller show.",
-    "scored_at": "2026-12-18T05:08:36.068157+00:00"
+    "reason": "Systems thinking on digital systems, trust, and AI; fits your interests but the show is lesser known.",
+    "scored_at": "2026-12-27T11:18:34.268370+00:00"
   },
   "0d626d7d0e98": {
-    "score": 90,
+    "score": 86,
     "category": "ai",
     "filler": false,
-    "reason": "Dario Amodei's extended 81-minute interview on Anthropic's promise and peril, squarely your top AI theme.",
-    "scored_at": "2026-12-18T05:08:36.068157+00:00"
+    "reason": "Extended Dario Amodei interview. Anthropic is your top interest, and the full cut goes deeper.",
+    "scored_at": "2026-12-27T11:18:34.268370+00:00"
   },
   "aacc8a782839": {
     "score": 58,
@@ -8550,22 +8550,22 @@
     "score": 84,
     "category": "ai",
     "filler": false,
-    "reason": "Dario Amodei with Ross Douthat on his path to Anthropic, plus the cocaine wars segment.",
-    "scored_at": "2026-12-18T05:08:36.068157+00:00"
+    "reason": "Dario Amodei with Ross Douthat on his path and Anthropic; the segment also covers cocaine wars.",
+    "scored_at": "2026-12-27T11:18:34.268370+00:00"
   },
   "826defc30e17": {
     "score": 66,
     "category": "big_ideas",
     "filler": false,
-    "reason": "Michael Pollan on The Omnivore's Dilemma at 20; he's a guest you've starred before.",
-    "scored_at": "2026-12-18T05:08:36.068157+00:00"
+    "reason": "Michael Pollan, whom you starred on consciousness, on The Omnivore's Dilemma; food-focused but thoughtful.",
+    "scored_at": "2026-12-27T11:18:34.268370+00:00"
   },
   "a3b66784dd67": {
-    "score": 50,
+    "score": 48,
     "category": "ai",
     "filler": false,
-    "reason": "ChinaTalk on GTA 6 and AI-made games is fun, but off the usual China focus.",
-    "scored_at": "2026-12-18T05:08:36.068157+00:00"
+    "reason": "GTA 6 and AI creativity is only loosely on topic, and this is a more casual ChinaTalk.",
+    "scored_at": "2026-12-27T11:18:34.268370+00:00"
   },
   "442bb6cc978c": {
     "score": 45,
@@ -8799,25 +8799,25 @@
     "scored_at": "2026-12-19T10:52:35.413714+00:00"
   },
   "a6f22e4cd2fa": {
-    "score": 38,
+    "score": 30,
     "category": "news",
     "filler": false,
-    "reason": "Daily headline-style news on National Guard costs; not a major explained event, so a low fit.",
-    "scored_at": "2026-12-20T10:16:25.284689+00:00"
+    "reason": "Daily news roundup-style story on National Guard costs; not a major explained event for you.",
+    "scored_at": "2026-12-27T11:18:34.268370+00:00"
   },
   "cfed96e94eb6": {
     "score": 15,
-    "category": "other",
+    "category": "business",
     "filler": false,
-    "reason": "Personal retirement account basics; outside your topics.",
-    "scored_at": "2026-12-20T10:16:25.284689+00:00"
+    "reason": "Retirement account basics, far from your interests.",
+    "scored_at": "2026-12-27T11:18:34.268370+00:00"
   },
   "57800cede701": {
-    "score": 35,
+    "score": 38,
     "category": "news",
     "filler": false,
     "reason": "Daily headline roundup; the AI chip smuggling item is brief.",
-    "scored_at": "2026-12-20T10:16:25.284689+00:00"
+    "scored_at": "2026-12-27T11:18:34.268370+00:00"
   },
   "ecbccc0fb0a7": {
     "score": 50,
@@ -10232,5 +10232,33 @@
     "filler": false,
     "reason": "A daily headline roundup with nothing major breaking, and the export controls item is only a passing mention.",
     "scored_at": "2026-12-26T16:29:57.818359+00:00"
+  },
+  "dcf2f40aadbb": {
+    "score": 15,
+    "category": "other",
+    "filler": false,
+    "reason": "Self-improvement goal-setting story; not in your topics, so it's a skip.",
+    "scored_at": "2026-12-27T11:18:34.268370+00:00"
+  },
+  "550d820f4d24": {
+    "score": 20,
+    "category": "business",
+    "filler": false,
+    "reason": "Personal-finance mailbag on Roth IRAs and bonds; not the strategy or markets depth you like.",
+    "scored_at": "2026-12-27T11:18:34.268370+00:00"
+  },
+  "66e1548a3fdc": {
+    "score": 58,
+    "category": "comedy",
+    "filler": false,
+    "reason": "Michael Che interview, though it's a best-of rerun clip from a radio show.",
+    "scored_at": "2026-12-27T11:18:34.268370+00:00"
+  },
+  "f7084be006f8": {
+    "score": 72,
+    "category": "geopolitics",
+    "filler": false,
+    "reason": "Robbie Barnett on Tibet and surveillance in China; deep expert in a ChinaTalk episode you'd likely rate well.",
+    "scored_at": "2026-12-27T11:18:34.268370+00:00"
   }
 }

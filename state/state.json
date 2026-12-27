@@ -936,13 +936,6 @@
   },
   "health": [
     {
-      "date": "2026-12-12T11:29:22.835106+00:00",
-      "claude_ok": true,
-      "sent": 0,
-      "failed_feeds": [],
-      "problem": null
-    },
-    {
       "date": "2026-12-13T06:33:53.545200+00:00",
       "claude_ok": true,
       "sent": 1,
@@ -1150,6 +1143,13 @@
       "sent": 0,
       "failed_feeds": [],
       "problem": null
+    },
+    {
+      "date": "2026-12-27T11:18:34.268370+00:00",
+      "claude_ok": true,
+      "sent": 1,
+      "failed_feeds": [],
+      "problem": null
     }
   ],
   "feedback": [
@@ -1285,11 +1285,13 @@
     ]
   },
   "last_run": {
-    "at": "2026-12-26T16:29:57.818359+00:00",
+    "at": "2026-12-27T11:18:34.268370+00:00",
     "dry_run": false,
-    "candidates": 447,
-    "scored": 2,
-    "changes": [],
+    "candidates": 394,
+    "scored": 31,
+    "changes": [
+      "sent (best available, score 87): Conversations with Tyler / Theodore Schwartz on Neurosurgery, Consciousness, and Brain-Computer Interfaces"
+    ],
     "errors": []
   },
   "checkin_meta": {
@@ -1478,7 +1480,38 @@
         null,
         null
       ]
+    },
+    "9": {
+      "picks": [
+        "The Heart of Healthcare | A Digital Health Podcast: Anthropic’s Bet on the Future of Healthcare | Healthcare and Life Sciences Lead, Sarah Russell",
+        "ChinaTalk: Cyber Pearl Harbor + Industrial Espionage with Ex-CIA Deputy Director David Cohen",
+        "IMF Podcasts: Anthropic Cofounder Jack Clark Keeps It Human",
+        "Complex Systems with Patrick McKenzie (patio11): Evil Inc. automates its back office",
+        "The Prof G Pod with Scott Galloway: Michael Lewis on How DOGE Broke the Government",
+        "On Par with Maury Povich: Stavros Halkias Tells Maury the TRUTH About Shane Gillis & Cum Town",
+        "Search Engine: Everything’s more expensive. Why’s cocaine getting cheaper (and purer)?",
+        "Whiskey Ginger with Andrew Santino: Sam Tallent on Comedy, Writing & His New Book Brut | Whiskey Ginger",
+        "Decoder with Nilay Patel: Signal’s Meredith Whittaker warns AI could end private messaging within two years",
+        "Conversations with Tyler: Theodore Schwartz on Neurosurgery, Consciousness, and Brain-Computer Interfaces"
+      ],
+      "poll": {
+        "A": "Statecraft with Santi Ruiz: Tyler-style interviews with policy operators on how government really works.",
+        "B": "Sharp Tech with Ben Thompson: AI strategy, semiconduct"
+      },
+      "terms": [],
+      "pick_terms": [
+        null,
+        "ChinaTalk",
+        "Jack Clark",
+        "Complex Systems with Patrick McKenzie",
+        "Michael Lewis",
+        null,
+        null,
+        "Sam Tallent",
+        null,
+        null
+      ]
     }
   },
-  "last_checkin_at": "2026-12-20T14:01:25.294010+00:00"
+  "last_checkin_at": "2026-12-27T11:18:34.268370+00:00"
 }
