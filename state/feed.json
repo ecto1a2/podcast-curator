@@ -367,6 +367,29 @@
       "explore_reason": null,
       "added_at": "2026-12-27T11:18:34.268370+00:00",
       "kind": "discovery"
+    },
+    {
+      "id": "56b7ff374029",
+      "show": "Odd Lots",
+      "title": "Adam Tooze on the 20th Anniversary of Wages of Destruction",
+      "audio_url": "https://podtrac.com/pts/redirect.mp3/tracking.swap.fm/track/UVBrz8bN8aM2Xe47PEPu/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/8a94442e-5a74-4fa2-8b8d-ae27003a8d6b/15fec185-7b02-4d40-8df1-b524013b0c88/audio.mp3?utm_source=Podcast&in_playlist=982f5071-765c-403d-969d-ae27003a8d83",
+      "audio_type": "audio/mpeg",
+      "published": "2026-12-21T09:00:00+00:00",
+      "minutes": 38,
+      "description": "We've been wanting to speak with Adam Tooze about The Wages of Destruction — which celebrated its 20th anniversary earlier this year — for a long time. Across the world, across disciplines, so many people have made this book a key part of their thinking, even their personalities. In this conversation — recorded at our NYC live show at City Winery — Tooze explains to us how he wrote his canonical book on the Nazi economy and how his thinking on it has changed in the two decades since its publication. We also talk about how different technologies — from search engines to social media to LLMs — h",
+      "link": "https://omny.fm/shows/odd-lots/adam-tooze-on-the-20th-anniversary-of-wages-of-destruction",
+      "guid": "15fec185-7b02-4d40-8df1-b524013b0c88",
+      "image": "https://www.omnycontent.com/d/playlist/e73c998e-6e60-432f-8610-ae210140c5b1/8a94442e-5a74-4fa2-8b8d-ae27003a8d6b/982f5071-765c-403d-969d-ae27003a8d83/image.jpg?t=1681322812&size=Large",
+      "source": "discovery",
+      "score": 86,
+      "category": "history",
+      "reason": "Adam Tooze is a deep-expertise guest on the Nazi economy; short and sharp on Odd Lots.",
+      "buzz": null,
+      "buzz_note": null,
+      "explore_term": null,
+      "explore_reason": null,
+      "added_at": "2026-12-27T17:00:13.534769+00:00",
+      "kind": "discovery"
     }
   ],
   "history": [
@@ -1025,6 +1048,20 @@
       "removed_at": null,
       "explore_term": null,
       "blurb": "Neurosurgeon Theodore Schwartz on consciousness and brain-computer interfaces, a deep-expert Tyler interview you starred."
+    },
+    {
+      "id": "56b7ff374029",
+      "show": "Odd Lots",
+      "title": "Adam Tooze on the 20th Anniversary of Wages of Destruction",
+      "source": "discovery",
+      "category": "history",
+      "score": 86,
+      "minutes": 38,
+      "kind": "discovery",
+      "added_at": "2026-12-27T17:00:13.534769+00:00",
+      "removed_at": null,
+      "explore_term": null,
+      "blurb": "Adam Tooze is a deep-expertise guest on the Nazi economy; short and sharp on Odd Lots."
     }
   ]
 }
