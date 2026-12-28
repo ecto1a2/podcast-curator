@@ -187,7 +187,7 @@
         "tier": 2,
         "reason": "Security and surveillance expert, like Moxie Marlinspike on Tyler",
         "added": "2026-12-16T05:04:47.797561+00:00",
-        "hits": 0,
+        "hits": 1,
         "kept": false
       },
       {
@@ -936,13 +936,6 @@
   },
   "health": [
     {
-      "date": "2026-12-13T11:40:59.459010+00:00",
-      "claude_ok": true,
-      "sent": 0,
-      "failed_feeds": [],
-      "problem": null
-    },
-    {
       "date": "2026-12-14T06:24:56.632085+00:00",
       "claude_ok": true,
       "sent": 1,
@@ -1150,6 +1143,13 @@
       "sent": 1,
       "failed_feeds": [],
       "problem": null
+    },
+    {
+      "date": "2026-12-28T13:30:07.811559+00:00",
+      "claude_ok": true,
+      "sent": 2,
+      "failed_feeds": [],
+      "problem": null
     }
   ],
   "feedback": [
@@ -1302,12 +1302,13 @@
     ]
   },
   "last_run": {
-    "at": "2026-12-27T17:00:13.534769+00:00",
+    "at": "2026-12-28T13:30:07.811559+00:00",
     "dry_run": false,
-    "candidates": 390,
-    "scored": 13,
+    "candidates": 413,
+    "scored": 60,
     "changes": [
-      "sent (best available, score 86): Odd Lots / Adam Tooze on the 20th Anniversary of Wages of Destruction"
+      "sent (exploring Bruce Schneier, score 72): The Dwayne Kerrigan Podcast / 170. The Quick and the Strong: Who Wins at AI? | Bruce Schneier",
+      "sent (short pick, score 80): Tradeoffs / California Sued a Hospital Giant Over High Prices. Did Anything Change?"
     ],
     "errors": []
   },

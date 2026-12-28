@@ -1,29 +1,6 @@
 {
   "items": [
     {
-      "id": "ec7d6445d440",
-      "show": "Ground Truths",
-      "title": "Ethan Mollick on AI: Where Are We Now and Where Are We Headed",
-      "audio_url": "https://api.substack.com/feed/podcast/223811643/3d1791b6006d2989edfa21faadf8f21f.mp3",
-      "audio_type": "audio/mpeg",
-      "published": "2026-11-10T22:29:34Z",
-      "minutes": 56,
-      "description": "Ethan Mollick is an Associate Professor at Wharton, University of Pennsylvania, head of their Generative AI Lab, and author of the new book CO-EXISTENCE, just released, and on the NY Times bestseller list right away. His prior book CO-INTELLIGENCE was also huge hit, NYT bestseller. He writes ONE USEFUL THING on Substack, which is one of the most insightful and popular series of essays on AI on the platform. Let me highlight that Ethan evaluates all of the new models independently and is not funded by any of the AI companies, which puts him in a singular or rarified group of experts. Here are s",
-      "link": "https://podcasts.apple.com/us/podcast/ethan-mollick-on-ai-where-are-we-now-and-where-are-we-headed/id1728526108?i=1000801080685&uo=4",
-      "guid": "substack:post:223811643",
-      "image": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/44/0d/8d/440d8ddf-03a2-5b08-f7c6-11907f2e9732/mza_12289963176262846584.jpg/600x600bb.jpg",
-      "source": "explore",
-      "score": 86,
-      "category": "ai",
-      "reason": "Wharton's Ethan Mollick on where AI stands and where it's heading, a top AI-and-work guest.",
-      "buzz": null,
-      "buzz_note": null,
-      "explore_term": "Eric Topol",
-      "explore_reason": "AI in healthcare, strong fit with Heart of Healthcare",
-      "added_at": "2026-12-14T06:24:56.632085+00:00",
-      "kind": "discovery"
-    },
-    {
       "id": "ffa1b973a59b",
       "show": "The Readout Loud",
       "title": "424: Novartis CEO Vas Narasimhan on AI and the pharma giant's future",
@@ -389,6 +366,52 @@
       "explore_term": null,
       "explore_reason": null,
       "added_at": "2026-12-27T17:00:13.534769+00:00",
+      "kind": "discovery"
+    },
+    {
+      "id": "70c1db525d56",
+      "show": "The Dwayne Kerrigan Podcast",
+      "title": "170. The Quick and the Strong: Who Wins at AI? | Bruce Schneier",
+      "audio_url": "https://episodes.captivate.fm/episode/2ed22ca3-489f-403d-926b-93a7c718b68c.mp3",
+      "audio_type": "audio/mpeg",
+      "published": "2026-12-16T11:00:00Z",
+      "minutes": 45,
+      "description": "Bruce Schneier doesn't like the phrase \"going rogue.\" When an AI agent deletes other people from a full gym class to get its user a spot, he says the company that built it is responsible, just as you are when your dog bites someone. In Part 1 of their conversation, Bruce tells Dwayne where AI helps, where it's dangerous, and what business owners should never hand over. In this episode: Why it's \"advantage attacker\" today but the defender in the long run, with Microsoft now patching over 1,000 AI-found vulnerabilities a month\"The quick versus the strong,\" and why un-patchable routers, refrigera",
+      "link": "https://podcasts.apple.com/us/podcast/170-the-quick-and-the-strong-who-wins-at-ai-bruce-schneier/id1708323202?i=1000807827543&uo=4",
+      "guid": "2ed22ca3-489f-403d-926b-93a7c718b68c",
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/bd/e4/c3/bde4c352-e9e0-d3f5-e150-a2de24c2101a/mza_748561272155685875.png/600x600bb.jpg",
+      "source": "explore",
+      "score": 72,
+      "category": "ai",
+      "reason": "Bruce Schneier on AI, attackers versus defenders and who is responsible, a security expert with real depth.",
+      "buzz": null,
+      "buzz_note": null,
+      "explore_term": "Bruce Schneier",
+      "explore_reason": "Security and surveillance expert, like Moxie Marlinspike on Tyler",
+      "added_at": "2026-12-28T13:30:07.811559+00:00",
+      "kind": "discovery"
+    },
+    {
+      "id": "ebcc2a53f4cf",
+      "show": "Tradeoffs",
+      "title": "California Sued a Hospital Giant Over High Prices. Did Anything Change?",
+      "audio_url": "https://sphinx.acast.com/p/acast/s/tradeoffs/e/6afe13ff9abb7468067a314c/media.mp3",
+      "audio_type": "audio/mpeg",
+      "published": "2026-11-19T08:00:00+00:00",
+      "minutes": 23,
+      "description": "Policymakers and advocates hoped landmark lawsuits against Sutter Health could be a blueprint to mitigate high prices driven by hospital consolidation. Guests: Cory Capps , partner, Bates White Economic Consulting Martin Gaynor , Emeritus University Professor of Economics and Public Policy at Carnegie Mellon University; former Director of the Bureau of Economics, Federal Trade Commission Katherine Gudiksen , Executive Editor, The Source on Healthcare Price and Competition, University of California College of the Law, San Francisco Glenn Melnick , Professor; Blue Cross of California Chair in He",
+      "link": "https://tradeoffs.org/2026/11/19/california-sued-a-hospital-giant-over-high-prices-did-anything-change/",
+      "guid": "6afe13ff9abb7468067a314c",
+      "image": "https://assets.pippa.io/shows/61435631f581aac8b8520e65/1738425512484-849e776c-47fc-4dd4-b56d-e7d075c8b5ce.jpeg",
+      "source": "discovery",
+      "score": 80,
+      "category": "healthcare",
+      "reason": "Tradeoffs with Martin Gaynor on hospital consolidation and pricing after the Sutter suits; strong health policy fit.",
+      "buzz": null,
+      "buzz_note": null,
+      "explore_term": null,
+      "explore_reason": null,
+      "added_at": "2026-12-28T13:30:07.811559+00:00",
       "kind": "discovery"
     }
   ],
@@ -841,7 +864,7 @@
       "minutes": 56,
       "kind": "discovery",
       "added_at": "2026-12-14T06:24:56.632085+00:00",
-      "removed_at": null,
+      "removed_at": "2026-12-28T13:30:07.811559+00:00",
       "explore_term": "Eric Topol"
     },
     {
@@ -1062,6 +1085,34 @@
       "removed_at": null,
       "explore_term": null,
       "blurb": "Adam Tooze is a deep-expertise guest on the Nazi economy; short and sharp on Odd Lots."
+    },
+    {
+      "id": "70c1db525d56",
+      "show": "The Dwayne Kerrigan Podcast",
+      "title": "170. The Quick and the Strong: Who Wins at AI? | Bruce Schneier",
+      "source": "explore",
+      "category": "ai",
+      "score": 72,
+      "minutes": 45,
+      "kind": "discovery",
+      "added_at": "2026-12-28T13:30:07.811559+00:00",
+      "removed_at": null,
+      "explore_term": "Bruce Schneier",
+      "blurb": "Bruce Schneier on AI, attackers versus defenders and who is responsible, a security expert with real depth."
+    },
+    {
+      "id": "ebcc2a53f4cf",
+      "show": "Tradeoffs",
+      "title": "California Sued a Hospital Giant Over High Prices. Did Anything Change?",
+      "source": "discovery",
+      "category": "healthcare",
+      "score": 80,
+      "minutes": 23,
+      "kind": "discovery",
+      "added_at": "2026-12-28T13:30:07.811559+00:00",
+      "removed_at": null,
+      "explore_term": null,
+      "blurb": "Tradeoffs with Martin Gaynor on hospital consolidation and pricing after the Sutter suits; strong health policy fit."
     }
   ]
 }
