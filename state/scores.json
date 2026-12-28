@@ -651,11 +651,11 @@
     "scored_at": "2026-11-18T21:49:08.368989+00:00"
   },
   "036593b70572": {
-    "score": 76,
+    "score": 86,
     "category": "big_ideas",
     "filler": false,
-    "reason": "Tyler Cowen interviews Terence Tao, a rare depth-of-expertise conversation; math is off your usual themes but the format fits.",
-    "scored_at": "2026-12-21T12:05:39.791803+00:00"
+    "reason": "Tyler Cowen interviewing Terence Tao on proof and beauty; a deep expert with sharp questions.",
+    "scored_at": "2026-12-28T20:55:20.755556+00:00"
   },
   "4112720c829f": {
     "score": 30,
@@ -6622,39 +6622,39 @@
     "scored_at": "2026-12-07T11:28:13.355423+00:00"
   },
   "3e61167093f3": {
-    "score": 70,
+    "score": 66,
     "category": "ai",
     "filler": false,
-    "reason": "Short Economist segment on AI cracking the math behind encryption and what it means for bitcoin.",
-    "scored_at": "2026-12-21T19:51:44.377050+00:00"
+    "reason": "Economist's short take on whether AI cracked the cryptography behind bitcoin; a quick AI-risk listen.",
+    "scored_at": "2026-12-28T20:55:20.755556+00:00"
   },
   "5be59247cc26": {
     "score": 50,
     "category": "business",
     "filler": false,
-    "reason": "Office hours with a Jensen Huang segment, but it's Prof G and you wanted less of it.",
-    "scored_at": "2026-12-21T19:51:44.377050+00:00"
+    "reason": "Galloway Q&A touching Jensen Huang's return and the jobs market; useful but light, and you wanted less Prof G.",
+    "scored_at": "2026-12-28T20:55:20.755556+00:00"
   },
   "0d57fcb6b311": {
-    "score": 38,
+    "score": 25,
     "category": "comedy",
     "filler": false,
-    "reason": "Bad Friends is a loose banter show, not one of your preferred comedians.",
-    "scored_at": "2026-12-21T19:51:44.377050+00:00"
+    "reason": "Bad Friends with Bobby Lee; not your comedians, and you passed on Bobby Lee.",
+    "scored_at": "2026-12-28T20:55:20.755556+00:00"
   },
   "032db0fa230d": {
-    "score": 83,
+    "score": 78,
     "category": "ai",
     "filler": false,
-    "reason": "Odd Lots on AI-found vulnerabilities and post-quantum cryptography, in line with your Moxie Marlinspike pick.",
-    "scored_at": "2026-12-21T19:51:44.377050+00:00"
+    "reason": "Odd Lots on AI-found cryptography flaws and the NSA warning; it links to your Moxie Marlinspike interest.",
+    "scored_at": "2026-12-28T20:55:20.755556+00:00"
   },
   "0876f296ff57": {
-    "score": 28,
+    "score": 22,
     "category": "other",
     "filler": false,
-    "reason": "A musician interview on Club Random, a long off-topic episode, and you said to stop exploring Bill Maher.",
-    "scored_at": "2026-12-21T19:51:44.377050+00:00"
+    "reason": "Linda Perry on a music and family-trauma episode of Club Random; off-topic and over 100 minutes.",
+    "scored_at": "2026-12-28T20:55:20.755556+00:00"
   },
   "dfa7baf1cdb4": {
     "score": 38,
@@ -7889,39 +7889,39 @@
     "scored_at": "2026-12-14T12:10:38.058808+00:00"
   },
   "c3767a42bf97": {
-    "score": 38,
+    "score": 42,
     "category": "news",
     "filler": false,
-    "reason": "French election politics is only loosely connected to your interests.",
-    "scored_at": "2026-12-21T19:51:44.377050+00:00"
+    "reason": "A daily Economist news roundup on French election politics; only loosely tied to your interests.",
+    "scored_at": "2026-12-28T20:55:20.755556+00:00"
   },
   "cb66eef73582": {
-    "score": 42,
+    "score": 45,
     "category": "business",
     "filler": false,
-    "reason": "Listener-question office hours on personal topics, not strategy.",
-    "scored_at": "2026-12-21T19:51:44.377050+00:00"
+    "reason": "Galloway Q&A on adulting and getting fired; you wanted less Prof G.",
+    "scored_at": "2026-12-28T20:55:20.755556+00:00"
   },
   "74c597e222d1": {
-    "score": 38,
+    "score": 25,
     "category": "comedy",
     "filler": false,
-    "reason": "Bad Friends is a loose banter show, not one of your preferred comedians.",
-    "scored_at": "2026-12-21T19:51:44.377050+00:00"
+    "reason": "Bad Friends Disney episode; not among your preferred comedians, low fit.",
+    "scored_at": "2026-12-28T20:55:20.755556+00:00"
   },
   "c0f6cb79f5e0": {
     "score": 82,
     "category": "ai",
     "filler": false,
-    "reason": "Lina Khan on regulating AI, short and sharp, in an Odd Lots format you asked for.",
-    "scored_at": "2026-12-21T19:51:44.377050+00:00"
+    "reason": "Lina Khan on how to regulate AI, in a tight 26 minutes on Odd Lots, which you wanted more of.",
+    "scored_at": "2026-12-28T20:55:20.755556+00:00"
   },
   "42c61631d529": {
-    "score": 35,
+    "score": 30,
     "category": "comedy",
     "filler": false,
-    "reason": "Kid Rock and Bill Maher on faith. You said to stop exploring Bill Maher.",
-    "scored_at": "2026-12-21T19:51:44.377050+00:00"
+    "reason": "Kid Rock on Club Random; you asked to stop exploring Bill Maher, and Kid Rock isn't a topic you follow.",
+    "scored_at": "2026-12-28T20:55:20.755556+00:00"
   },
   "4b3a020c65c5": {
     "score": 58,
@@ -9142,18 +9142,18 @@
     "scored_at": "2026-12-28T13:30:07.811559+00:00"
   },
   "8f1c2558e174": {
-    "score": 45,
+    "score": 30,
     "category": "comedy",
     "filler": false,
-    "reason": "Tom Segura and Bert Kreischer are funny, but they're not among your core comedians and this is mostly banter.",
-    "scored_at": "2026-12-21T19:51:44.377050+00:00"
+    "reason": "Tom Segura and Bert Kreischer banter isn't in your comedian list; low fit.",
+    "scored_at": "2026-12-28T20:55:20.755556+00:00"
   },
   "cd4a7bb928a5": {
     "score": 62,
     "category": "big_ideas",
     "filler": false,
-    "reason": "Short big-ideas piece with Sean Carroll and Sara Walker on what life is, which fits your consciousness interests.",
-    "scored_at": "2026-12-21T19:51:44.377050+00:00"
+    "reason": "Short big-ideas piece with Sean Carroll and Sara Walker on what life is; fits your consciousness and complexity interests.",
+    "scored_at": "2026-12-28T20:55:20.755556+00:00"
   },
   "b2543c73bbb7": {
     "score": 88,
@@ -9170,11 +9170,11 @@
     "scored_at": "2026-12-21T19:51:44.377050+00:00"
   },
   "2467ef8e7ace": {
-    "score": 76,
-    "category": "systems",
+    "score": 88,
+    "category": "healthcare",
     "filler": false,
-    "reason": "KPI Fireside on healthcare operations, capacity and strategy execution, close to your starred Theory of Constraints episode.",
-    "scored_at": "2026-12-21T19:51:44.377050+00:00"
+    "reason": "KPI Fireside with a healthcare ops executive on turning strategy into execution and capacity; strong fit for your health-system work.",
+    "scored_at": "2026-12-28T20:55:20.755556+00:00"
   },
   "e8e2eb143c9f": {
     "score": 32,
@@ -10435,5 +10435,61 @@
     "filler": false,
     "reason": "Partisan daily commentary on Trump and China, not the explained, deep analysis you want.",
     "scored_at": "2026-12-28T13:30:07.811559+00:00"
+  },
+  "12d0f5f27950": {
+    "score": 58,
+    "category": "geopolitics",
+    "filler": false,
+    "reason": "Rory and Alastair on the US strike on Cuba and great-power fallout; sharp, but headline-driven.",
+    "scored_at": "2026-12-28T20:55:20.755556+00:00"
+  },
+  "50fad1139014": {
+    "score": 35,
+    "category": "news",
+    "filler": true,
+    "reason": "An 8-minute What's News bulletin on the Cuba strike; it's a headline roundup with little depth.",
+    "scored_at": "2026-12-28T20:55:20.755556+00:00"
+  },
+  "5b9444c8d976": {
+    "score": 45,
+    "category": "history",
+    "filler": true,
+    "reason": "Rerun of a JFK and Cuba history episode; good storytelling, but it's an archive repeat.",
+    "scored_at": "2026-12-28T20:55:20.755556+00:00"
+  },
+  "774e5e7e762c": {
+    "score": 60,
+    "category": "business",
+    "filler": false,
+    "reason": "Slow Newscast on Jensen Huang's ouster at Nvidia; you've followed the saga, but Dylan Patel exploring was stopped.",
+    "scored_at": "2026-12-28T20:55:20.755556+00:00"
+  },
+  "183d41a6bd1c": {
+    "score": 80,
+    "category": "systems",
+    "filler": false,
+    "reason": "Statecraft with Joshua Schank on what worked and failed in a government innovation office; the exact Tyler-style operator interview you asked for.",
+    "scored_at": "2026-12-28T20:55:20.755556+00:00"
+  },
+  "7f22e953432f": {
+    "score": 84,
+    "category": "ai",
+    "filler": false,
+    "reason": "Dmitri Alperovitch with Ben Buchanan and Teddy Collins on the US-China AI race; ties AI strategy to great-power strategy.",
+    "scored_at": "2026-12-28T20:55:20.755556+00:00"
+  },
+  "4e7fbf25327a": {
+    "score": 76,
+    "category": "ai",
+    "filler": false,
+    "reason": "Bruce Schneier on AI and democracy; a security expert in the vein of Moxie Marlinspike, in 31 minutes.",
+    "scored_at": "2026-12-28T20:55:20.755556+00:00"
+  },
+  "f2f9c6a17161": {
+    "score": 52,
+    "category": "comedy",
+    "filler": false,
+    "reason": "Patreon preview with Doug Stanhope and Tom Dustin; Sam Tallent's circle, but a looser comedy hang.",
+    "scored_at": "2026-12-28T20:55:20.755556+00:00"
   }
 }
