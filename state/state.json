@@ -115,7 +115,7 @@
         "tier": 2,
         "reason": "Listener requested: finance, fraud, infrastructure experts, Tyler Cowen style",
         "added": "2026-12-09T06:00:26.302242+00:00",
-        "hits": 2,
+        "hits": 3,
         "kept": true
       },
       {
@@ -196,7 +196,7 @@
         "tier": 2,
         "reason": "Government and systems storyteller; his Ground Truths episode was sent",
         "added": "2026-12-16T05:04:47.797561+00:00",
-        "hits": 1,
+        "hits": 2,
         "kept": false
       },
       {
@@ -270,9 +270,54 @@
         "added": "2026-12-22T17:36:44.014650+00:00",
         "hits": 0,
         "kept": false
+      },
+      {
+        "term": "Statecraft with Santi Ruiz",
+        "kind": "show",
+        "tier": 2,
+        "reason": "Listener requested; Tyler-style interviews with policy operators",
+        "added": "2026-12-29T12:53:16.735069+00:00",
+        "hits": 0,
+        "kept": false
+      },
+      {
+        "term": "AI safety risk",
+        "kind": "topic",
+        "tier": 2,
+        "reason": "AI risk is a lead theme; loved Cognitive Revolution episode",
+        "added": "2026-12-29T12:53:16.735069+00:00",
+        "hits": 0,
+        "kept": false
+      },
+      {
+        "term": "Middle East politics",
+        "kind": "topic",
+        "tier": 2,
+        "reason": "Neighbors the Saudi Arabia starred episode and Iran pick",
+        "added": "2026-12-29T12:53:16.735069+00:00",
+        "hits": 0,
+        "kept": false
+      },
+      {
+        "term": "financial fraud",
+        "kind": "topic",
+        "tier": 3,
+        "reason": "Crime as economics lens; Complex Systems fraud interest",
+        "added": "2026-12-29T12:53:16.735069+00:00",
+        "hits": 0,
+        "kept": false
+      },
+      {
+        "term": "stand-up comedy",
+        "kind": "topic",
+        "tier": 2,
+        "reason": "Lead topic; comedians loved, find more comedian conversations",
+        "added": "2026-12-29T12:53:16.735069+00:00",
+        "hits": 0,
+        "kept": false
       }
     ],
-    "last_run": "2026-12-22T17:36:44.014650+00:00",
+    "last_run": "2026-12-29T12:53:16.735069+00:00",
     "blocked": [
       "bobby lee",
       "dylan patel",
@@ -472,6 +517,11 @@
       "url": null,
       "checked": "2026-12-24T11:46:40.327648+00:00",
       "matched": "Sean Carroll's Mindscape: Science, Society, Philosophy, Culture, Arts, and Ideas"
+    },
+    "Statecraft with Santi Ruiz": {
+      "url": null,
+      "checked": "2026-12-29T12:53:16.735069+00:00",
+      "matched": "Statecraft"
     }
   },
   "seed_cache": {
@@ -936,13 +986,6 @@
   },
   "health": [
     {
-      "date": "2026-12-14T12:10:38.058808+00:00",
-      "claude_ok": true,
-      "sent": 0,
-      "failed_feeds": [],
-      "problem": null
-    },
-    {
       "date": "2026-12-15T06:06:37.683443+00:00",
       "claude_ok": true,
       "sent": 1,
@@ -1150,6 +1193,13 @@
       "sent": 0,
       "failed_feeds": [],
       "problem": null
+    },
+    {
+      "date": "2026-12-29T12:53:16.735069+00:00",
+      "claude_ok": true,
+      "sent": 2,
+      "failed_feeds": [],
+      "problem": null
     }
   ],
   "feedback": [
@@ -1302,12 +1352,17 @@
     ]
   },
   "last_run": {
-    "at": "2026-12-28T20:55:20.755556+00:00",
+    "at": "2026-12-29T12:53:16.735069+00:00",
     "dry_run": false,
-    "candidates": 412,
-    "scored": 22,
-    "changes": [],
-    "errors": []
+    "candidates": 454,
+    "scored": 94,
+    "changes": [
+      "sent (exploring Complex Systems with Patrick McKenzie, score 84): Complex Systems with Patrick McKenzie (patio11) / Selling $40 of paper for $43: how ATMs actually work",
+      "sent (exploring Michael Lewis, score 70): Against the Rules: Blockers Companion Podcast / Michael Lewis Talks Easy"
+    ],
+    "errors": [
+      "could not find a feed for discovery show 'Statecraft with Santi Ruiz' (closest: Statecraft)"
+    ]
   },
   "checkin_meta": {
     "2": {

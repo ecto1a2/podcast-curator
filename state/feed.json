@@ -1,29 +1,6 @@
 {
   "items": [
     {
-      "id": "ffa1b973a59b",
-      "show": "The Readout Loud",
-      "title": "424: Novartis CEO Vas Narasimhan on AI and the pharma giant's future",
-      "audio_url": "https://traffic.megaphone.fm/TTSAA4919188792.mp3",
-      "audio_type": "audio/mpeg",
-      "published": "2026-12-11T13:30:00+00:00",
-      "minutes": 31,
-      "description": "On this week’s episode of \"The Readout LOUD\": an in-depth conversation with Novartis CEO Vas Narasimhan, discussing the ways in which the Swiss pharma giant is leveraging AI to both accelerate drug development and make the R&D process more productive. Novartis also has built up a broad pipeline of drugs, ranging from rare disease to autoimmune therapies. But it’s faced some setbacks with several drug candidates, including the failure of a closely watched cardiovascular study. Narasimhan spoke extensively with us about how much of the AI hype is real, and how the company is navigating its recen",
-      "link": "",
-      "guid": "e5a7ad80-f506-11f1-a09a-2fda18173000",
-      "image": "https://megaphone-images.spotifycdn.com/podcasts/2700b5c2-6d26-11ee-87eb-1f9099431c15/image/517bb4949d560305bb39448edbb32d7a.jpg?max-w=3000&max-h=3000&fit=crop&auto=format,compress",
-      "source": "explore",
-      "score": 85,
-      "category": "healthcare",
-      "reason": "Novartis CEO Vas Narasimhan on using AI in drug development is a healthcare, AI and operator fit, and short.",
-      "buzz": null,
-      "buzz_note": null,
-      "explore_term": "The Readout Loud",
-      "explore_reason": "STAT's weekly health policy and biotech show, which you requested",
-      "added_at": "2026-12-15T06:06:37.683443+00:00",
-      "kind": "discovery"
-    },
-    {
       "id": "ed1441cf357b",
       "show": "Pablo Torre Finds Out",
       "title": "Tiger, Phil, Trump and the $7 Billion Saudi Fail: A Scandalous Golf Autopsy, with Alan Shipnuck",
@@ -412,6 +389,52 @@
       "explore_term": null,
       "explore_reason": null,
       "added_at": "2026-12-28T13:30:07.811559+00:00",
+      "kind": "discovery"
+    },
+    {
+      "id": "27abc413f753",
+      "show": "Complex Systems with Patrick McKenzie (patio11)",
+      "title": "Selling $40 of paper for $43: how ATMs actually work",
+      "audio_url": "https://pscrb.fm/rss/p/prfx.byspotify.com/e/media.transistor.fm/aa43deb5/c4516950.mp3",
+      "audio_type": "audio/mpeg",
+      "published": "2026-11-24T00:45:00-08:00",
+      "minutes": 34,
+      "description": "Patrick McKenzie reads his 2023 Bits About Money essay on the infrastructure behind ATMs. It starts from the premise that taking cash out of an ATM is less a withdrawal than a purchase of paper, often at a markup. He covers how interbank networks like Cirrus (which Mastercard bought for $40 million) turned machines in bars and malls into a business, how those same networks quietly became the debit rails behind the \"debit or credit?\" prompt, and why ATMs in Japan hold 50 to 100 times a typical U.S. machine's cash before the national payday on the 25th. In a new postscript, he traces how the ban",
+      "link": "https://www.complexsystemspodcast.com/selling-40-of-paper-for-43-how-atms-actually-work/",
+      "guid": "4b83d616-ec46-4554-8aeb-69e5009fe1c8",
+      "image": "https://img.transistorcdn.com/rWJfk2EmcaQAWHBkKejj1UZqGMvbjb6fJJLongejwVs/rs:fill:0:0:1/w:1400/h:1400/q:60/mb:500000/aHR0cHM6Ly9pbWct/dXBsb2FkLXByb2R1/Y3Rpb24udHJhbnNp/c3Rvci5mbS82MTIw/MDgzMjY2NzJlMTVj/M2U2ZDY5YTkwODc2/YmVlMy5wbmc.jpg",
+      "source": "explore",
+      "score": 84,
+      "category": "systems",
+      "reason": "Patrick McKenzie on how ATMs and debit rails work, a short 34-minute pick that matches the finance-infrastructure interviews you asked for.",
+      "buzz": null,
+      "buzz_note": null,
+      "explore_term": "Complex Systems with Patrick McKenzie",
+      "explore_reason": "Listener requested: finance, fraud, infrastructure experts, Tyler Cowen style",
+      "added_at": "2026-12-29T12:53:16.735069+00:00",
+      "kind": "discovery"
+    },
+    {
+      "id": "6662d29d2284",
+      "show": "Against the Rules: Blockers Companion Podcast",
+      "title": "Michael Lewis Talks Easy",
+      "audio_url": "https://pdrl.fm/119642/podtrac.com/pts/redirect.mp3/tracking.swap.fm/track/SxlTEPDY7xDg35RXkASs/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/f4e26994-3ddb-4ec7-b855-ae32006cd5de/d5d60cc1-32cc-45cb-8438-b524013fccb2/audio.mp3?utm_source=Podcast&in_playlist=ea4fae0c-3282-4cfd-b315-ae32006cd5ec",
+      "audio_type": "audio/mpeg",
+      "published": "2026-12-29T08:00:00Z",
+      "minutes": 70,
+      "description": "One of Michael’s favorite moments from his Blockers book tour was speaking with Sam Fragoso, host of Talk Easy. In this episode, they discuss how Michael gets his book ideas, his thoughts on the relationship between a journalist and their subject, and why, ultimately, Blockers is a manifesto on how to lead a meaningful life. You can listen to or watch their full conversation at Talk Easy with Sam Fragoso. It originally aired October 11, 2026. Get Blockers now at blockersbook.com or wherever books are sold. You can save 25% on the audiobook when you use the code BLOCKERSBOOK at blockers.fm. See",
+      "link": "https://podcasts.apple.com/us/podcast/michael-lewis-talks-easy/id1455379351?i=1000808294568&uo=4",
+      "guid": "2e5216e7-e989-41d7-a3f3-748060136206",
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/1c/33/30/1c3330e1-ba63-6940-d18b-ecd48f572a6f/mza_1196717848472410259.jpg/600x600bb.jpg",
+      "source": "explore",
+      "score": 70,
+      "category": "big_ideas",
+      "reason": "Michael Lewis on how he finds his book ideas and why Blockers is about living a meaningful life.",
+      "buzz": null,
+      "buzz_note": null,
+      "explore_term": "Michael Lewis",
+      "explore_reason": "Government and systems storyteller; his Ground Truths episode was sent",
+      "added_at": "2026-12-29T12:53:16.735069+00:00",
       "kind": "discovery"
     }
   ],
@@ -877,7 +900,7 @@
       "minutes": 31,
       "kind": "discovery",
       "added_at": "2026-12-15T06:06:37.683443+00:00",
-      "removed_at": null,
+      "removed_at": "2026-12-29T12:53:16.735069+00:00",
       "explore_term": "The Readout Loud"
     },
     {
@@ -1113,6 +1136,34 @@
       "removed_at": null,
       "explore_term": null,
       "blurb": "Tradeoffs with Martin Gaynor on hospital consolidation and pricing after the Sutter suits; strong health policy fit."
+    },
+    {
+      "id": "27abc413f753",
+      "show": "Complex Systems with Patrick McKenzie (patio11)",
+      "title": "Selling $40 of paper for $43: how ATMs actually work",
+      "source": "explore",
+      "category": "systems",
+      "score": 84,
+      "minutes": 34,
+      "kind": "discovery",
+      "added_at": "2026-12-29T12:53:16.735069+00:00",
+      "removed_at": null,
+      "explore_term": "Complex Systems with Patrick McKenzie",
+      "blurb": "Patrick McKenzie on how ATMs and debit rails work, a short 34-minute pick that matches the finance-infrastructure interviews you asked for."
+    },
+    {
+      "id": "6662d29d2284",
+      "show": "Against the Rules: Blockers Companion Podcast",
+      "title": "Michael Lewis Talks Easy",
+      "source": "explore",
+      "category": "big_ideas",
+      "score": 70,
+      "minutes": 70,
+      "kind": "discovery",
+      "added_at": "2026-12-29T12:53:16.735069+00:00",
+      "removed_at": null,
+      "explore_term": "Michael Lewis",
+      "blurb": "Michael Lewis on how he finds his book ideas and why Blockers is about living a meaningful life."
     }
   ]
 }
