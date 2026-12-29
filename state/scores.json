@@ -4508,11 +4508,11 @@
     "scored_at": "2026-12-01T06:43:16.856747+00:00"
   },
   "79da4a51929c": {
-    "score": 42,
+    "score": 38,
     "category": "comedy",
     "filler": false,
-    "reason": "Tuesdays with Stories is casual comedy banter, but not with the comedians you follow.",
-    "scored_at": "2026-12-22T17:36:44.014650+00:00"
+    "reason": "A crude, rambling comedy podcast from people outside your list of favorite comedians.",
+    "scored_at": "2026-12-29T18:09:02.903694+00:00"
   },
   "beb8d9e227a1": {
     "score": 80,
@@ -4529,11 +4529,11 @@
     "scored_at": "2026-12-23T17:27:09.413345+00:00"
   },
   "abdec3fbe54b": {
-    "score": 66,
+    "score": 74,
     "category": "ai",
     "filler": false,
-    "reason": "Evan Lunt on building an AI Center of Excellence at a large firm; practical AI-at-work content.",
-    "scored_at": "2026-12-22T17:36:44.014650+00:00"
+    "reason": "Evan Lunt on building an AI Center of Excellence at a global manufacturer is a practical AI-and-work operator story.",
+    "scored_at": "2026-12-29T18:09:02.903694+00:00"
   },
   "8d7f18f80f78": {
     "score": 72,
@@ -4557,11 +4557,11 @@
     "scored_at": "2026-11-24T02:55:50.323005+00:00"
   },
   "aaf5d00b6cbf": {
-    "score": 55,
+    "score": 50,
     "category": "geopolitics",
     "filler": false,
-    "reason": "Hoover's GoodFellows answer viewer mail, touching on Jensen Huang and geopolitics; a looser mailbag format.",
-    "scored_at": "2026-12-22T17:36:44.014650+00:00"
+    "reason": "The Hoover GoodFellows mailbag has an interesting cast, but it's a loose format and a bit dated.",
+    "scored_at": "2026-12-29T18:09:02.903694+00:00"
   },
   "808440d33aa6": {
     "score": 42,
@@ -5603,15 +5603,15 @@
     "score": 50,
     "category": "comedy",
     "filler": false,
-    "reason": "A live show with Sal Vulcano and Jim Norton, but the audio is poor and they aren't comics you follow.",
-    "scored_at": "2026-12-22T17:36:44.014650+00:00"
+    "reason": "A live comedy episode with Sal Vulcano and Jim Norton, but the audio has soundboard issues.",
+    "scored_at": "2026-12-29T18:09:02.903694+00:00"
   },
   "9f4820123633": {
-    "score": 68,
+    "score": 78,
     "category": "systems",
     "filler": false,
-    "reason": "Séamus Maguire on finding facts before fixing problems; close to your continuous improvement and better-questions interests.",
-    "scored_at": "2026-12-22T17:36:44.014650+00:00"
+    "reason": "Séamus Maguire on finding facts before fixing problems fits your KPI Fireside and asking-better-questions taste.",
+    "scored_at": "2026-12-29T18:09:02.903694+00:00"
   },
   "27f37b23dde0": {
     "score": 42,
@@ -6790,25 +6790,25 @@
     "scored_at": "2026-12-08T11:22:23.101390+00:00"
   },
   "876174b80407": {
-    "score": 30,
+    "score": 28,
     "category": "other",
     "filler": false,
-    "reason": "A rundown of fitness trends with an exercise physiologist; off your core topics.",
-    "scored_at": "2026-12-22T17:36:44.014650+00:00"
+    "reason": "A fitness trends grab bag falls outside your core topics.",
+    "scored_at": "2026-12-29T18:09:02.903694+00:00"
   },
   "8f3f75a7ab75": {
-    "score": 32,
+    "score": 28,
     "category": "news",
     "filler": false,
-    "reason": "Partisan Democratic politics about AOC and Schumer, not a focus for you.",
-    "scored_at": "2026-12-22T17:36:44.014650+00:00"
+    "reason": "A partisan political podcast on AOC and Schumer, not a major event explained deeply.",
+    "scored_at": "2026-12-29T18:09:02.903694+00:00"
   },
   "de187e149068": {
-    "score": 78,
+    "score": 80,
     "category": "geopolitics",
     "filler": false,
-    "reason": "How democracies can compete with China's manufacturing, plus Anthropic's IPO windfall; short and on target.",
-    "scored_at": "2026-12-22T17:36:44.014650+00:00"
+    "reason": "A short Economist episode on out-manufacturing China, plus Anthropic's IPO windfall. Strong fit for your China and AI interests.",
+    "scored_at": "2026-12-29T18:09:02.903694+00:00"
   },
   "d321d1e39188": {
     "score": 60,
@@ -6821,8 +6821,8 @@
     "score": 45,
     "category": "parenting",
     "filler": false,
-    "reason": "Mark Rober with Dr. Becky on creativity and risk; relevant to parenting boys, and you rate her highly.",
-    "scored_at": "2026-12-22T17:36:44.014650+00:00"
+    "reason": "Dr. Becky with Mark Rober on creativity and risk is a fun parenting-adjacent listen, though it's only occasional-tier for you.",
+    "scored_at": "2026-12-29T18:09:02.903694+00:00"
   },
   "1311bc3a10fe": {
     "score": 42,
@@ -8036,25 +8036,25 @@
     "scored_at": "2026-12-22T17:36:44.014650+00:00"
   },
   "414e34622c6c": {
-    "score": 18,
+    "score": 15,
     "category": "other",
     "filler": false,
-    "reason": "A self-help episode on reading types, outside your interests.",
-    "scored_at": "2026-12-22T17:36:44.014650+00:00"
+    "reason": "A self-help episode about reading types, which is off your topics.",
+    "scored_at": "2026-12-29T18:09:02.903694+00:00"
   },
   "431043cf6cf7": {
-    "score": 33,
+    "score": 30,
     "category": "news",
     "filler": false,
-    "reason": "Partisan US politics chatter about Rubio and Vance, with little depth on topics you follow.",
-    "scored_at": "2026-12-22T17:36:44.014650+00:00"
+    "reason": "A partisan political roundup on Rubio and Vance, not a major event explained well.",
+    "scored_at": "2026-12-29T18:09:02.903694+00:00"
   },
   "7a4ee1223efc": {
-    "score": 62,
+    "score": 58,
     "category": "geopolitics",
     "filler": false,
-    "reason": "The Economist covers an October 7th inquiry and Israel's new government; a concise Middle East explainer.",
-    "scored_at": "2026-12-22T17:36:44.014650+00:00"
+    "reason": "A short Economist episode with an Israel inquiry segment, decent for chores but a daily-style roundup.",
+    "scored_at": "2026-12-29T18:09:02.903694+00:00"
   },
   "8475f5708516": {
     "score": 40,
@@ -8067,8 +8067,8 @@
     "score": 42,
     "category": "parenting",
     "filler": false,
-    "reason": "Dr. Becky with Heather Gay on growing up as the 'good girl'; a Dr. Becky episode, but the topic is less relevant to raising boys.",
-    "scored_at": "2026-12-22T17:36:44.014650+00:00"
+    "reason": "Dr. Becky with Heather Gay is more about adult self-worth than parenting, and Heather Gay is reality-TV adjacent.",
+    "scored_at": "2026-12-29T18:09:02.903694+00:00"
   },
   "7bf9121d829b": {
     "score": 12,
@@ -9373,18 +9373,18 @@
     "scored_at": "2026-12-29T12:53:16.735069+00:00"
   },
   "f452d6315f47": {
-    "score": 88,
+    "score": 90,
     "category": "ai",
     "filler": false,
-    "reason": "Sergey Levine, a top RL expert, on robotics in a sharp Dwarkesh interview, which you've asked for.",
-    "scored_at": "2026-12-22T17:36:44.014650+00:00"
+    "reason": "Dwarkesh's sharp interview with Sergey Levine, a leading RL researcher, on whether the big labs will absorb robotics.",
+    "scored_at": "2026-12-29T18:09:02.903694+00:00"
   },
   "4a1a0b89ecb6": {
     "score": 30,
     "category": "other",
     "filler": true,
-    "reason": "A 2019 rerun on habit formation with James Clear; off-topic for you.",
-    "scored_at": "2026-12-22T17:36:44.014650+00:00"
+    "reason": "A 2019 rerun on habit formation with James Clear, with no new content.",
+    "scored_at": "2026-12-29T18:09:02.903694+00:00"
   },
   "dc79118f7d0c": {
     "score": 25,
@@ -10764,5 +10764,12 @@
     "filler": false,
     "reason": "A 6-minute AI-narrated chapter on the SEC complaint against Stanford, a fragment.",
     "scored_at": "2026-12-29T12:53:16.735069+00:00"
+  },
+  "c3b59d39961a": {
+    "score": 50,
+    "category": "big_ideas",
+    "filler": false,
+    "reason": "Dr. Anna Lembke on surrender and the brain is thoughtful, but self-help and dopamine sit at the edge of your topics.",
+    "scored_at": "2026-12-29T18:09:02.903694+00:00"
   }
 }
