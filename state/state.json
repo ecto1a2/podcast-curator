@@ -986,13 +986,6 @@
   },
   "health": [
     {
-      "date": "2026-12-16T05:04:47.797561+00:00",
-      "claude_ok": true,
-      "sent": 0,
-      "failed_feeds": [],
-      "problem": null
-    },
-    {
       "date": "2026-12-16T11:08:18.811859+00:00",
       "claude_ok": true,
       "sent": 1,
@@ -1200,6 +1193,13 @@
       "sent": 2,
       "failed_feeds": [],
       "problem": null
+    },
+    {
+      "date": "2026-12-30T17:48:25.361695+00:00",
+      "claude_ok": true,
+      "sent": 0,
+      "failed_feeds": [],
+      "problem": null
     }
   ],
   "feedback": [
@@ -1352,14 +1352,11 @@
     ]
   },
   "last_run": {
-    "at": "2026-12-30T12:03:11.188906+00:00",
+    "at": "2026-12-30T17:48:25.361695+00:00",
     "dry_run": false,
-    "candidates": 408,
-    "scored": 70,
-    "changes": [
-      "sent (best available, score 88): We Might Be Drunk / Dave Attell, Tom Papa & Louis Katz w/ Mark Normand & Sam Morril - We Might Be Drunk Christmas",
-      "sent (exploring ChinaTalk, score 82): ChinaTalk / Emergency Pod: BIS Finally Closes Loopholes!? What Will Xi Do Next?"
-    ],
+    "candidates": 406,
+    "scored": 6,
+    "changes": [],
     "errors": []
   },
   "checkin_meta": {

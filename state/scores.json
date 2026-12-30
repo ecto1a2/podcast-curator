@@ -4522,11 +4522,11 @@
     "scored_at": "2026-12-01T06:43:16.856747+00:00"
   },
   "ba17ab15dfb7": {
-    "score": 58,
+    "score": 66,
     "category": "business",
     "filler": false,
-    "reason": "Short Adam Grant and Scott Galloway take on Jensen Huang's return to Nvidia. Relevant, but a preview and you want less Prof G.",
-    "scored_at": "2026-12-23T17:27:09.413345+00:00"
+    "reason": "Adam Grant and Scott Galloway on Jensen Huang's return to Nvidia and accountability; short and on AI business strategy.",
+    "scored_at": "2026-12-30T17:48:25.361695+00:00"
   },
   "abdec3fbe54b": {
     "score": 74,
@@ -7182,11 +7182,11 @@
     "scored_at": "2026-12-17T11:00:21.459904+00:00"
   },
   "fa38cca6fef6": {
-    "score": 42,
+    "score": 45,
     "category": "news",
     "filler": false,
-    "reason": "A 107-minute local radio show; the Zeke Emanuel AI-in-healthcare segment is the only strong part and is buried.",
-    "scored_at": "2026-12-18T05:08:36.068157+00:00"
+    "reason": "Zeke Emanuel on AI in healthcare is relevant, but it's a buried segment in a 107-minute political show.",
+    "scored_at": "2026-12-30T17:48:25.361695+00:00"
   },
   "93e04b0cd3dd": {
     "score": 50,
@@ -8247,10 +8247,10 @@
   },
   "854c886e921f": {
     "score": 38,
-    "category": "cooking",
-    "filler": true,
-    "reason": "A 2017 rerun with an interesting FDA history story, but it's an archive episode.",
-    "scored_at": "2026-12-23T11:40:59.707541+00:00"
+    "category": "history",
+    "filler": false,
+    "reason": "A 2017 rerun on the Poison Squad and the FDA. It's interesting history but off your main topics.",
+    "scored_at": "2026-12-30T17:48:25.361695+00:00"
   },
   "5e595ede7e90": {
     "score": 48,
@@ -9719,22 +9719,22 @@
     "score": 22,
     "category": "business",
     "filler": false,
-    "reason": "A short explainer on stock market seasonality. Retail investing content, not the markets depth you want.",
-    "scored_at": "2026-12-23T17:27:09.413345+00:00"
+    "reason": "Generic seasonal market explainer; shallow and not the deep business or strategy content you favor.",
+    "scored_at": "2026-12-30T17:48:25.361695+00:00"
   },
   "0335b7e976f6": {
-    "score": 80,
+    "score": 72,
     "category": "big_ideas",
     "filler": false,
-    "reason": "Tyler Cowen's 300th-episode retrospective covers his AI predictions and standout guests, and it's a favorite show of yours.",
-    "scored_at": "2026-12-23T17:27:09.413345+00:00"
+    "reason": "Tyler Cowen's 300th-episode look back, with his AI predictions and top guests. Good for a fan of the show.",
+    "scored_at": "2026-12-30T17:48:25.361695+00:00"
   },
   "0ee70dcc3ac9": {
-    "score": 15,
+    "score": 30,
     "category": "comedy",
     "filler": false,
-    "reason": "Christmas-week comedy hangout from a show outside your comedian list, so it's a weak fit.",
-    "scored_at": "2026-12-23T17:27:09.413345+00:00"
+    "reason": "Shane Gillis's show is a long, loose comedy hang, and it isn't one of your comedians.",
+    "scored_at": "2026-12-30T17:48:25.361695+00:00"
   },
   "4ec103af04d4": {
     "score": 12,
