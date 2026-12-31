@@ -399,11 +399,11 @@
     "scored_at": "2026-11-26T05:29:50.933212+00:00"
   },
   "d202875422ff": {
-    "score": 86,
+    "score": 80,
     "category": "comedy",
     "filler": false,
-    "reason": "Mark Normand and Sam Morril with Paul Schrader on Pryor, De Niro, and Taxi Driver; you loved this show.",
-    "scored_at": "2026-12-22T11:52:54.620025+00:00"
+    "reason": "Mark Normand and Sam Morril talk with Paul Schrader about Pryor, De Niro, and Taxi Driver.",
+    "scored_at": "2026-12-31T17:58:10.547121+00:00"
   },
   "4c567fba45ab": {
     "score": 55,
@@ -9156,11 +9156,11 @@
     "scored_at": "2026-12-28T20:55:20.755556+00:00"
   },
   "b2543c73bbb7": {
-    "score": 88,
+    "score": 90,
     "category": "ai",
     "filler": false,
-    "reason": "Anthropic president Daniela Amodei on safety, her differences with Dario, and the company's biggest controversies.",
-    "scored_at": "2026-12-21T19:51:44.377050+00:00"
+    "reason": "Anthropic president Daniela Amodei on safety, encryption fears, and how she differs from Dario. Strong buzz.",
+    "scored_at": "2026-12-31T17:58:10.547121+00:00"
   },
   "43e4d8193d20": {
     "score": 84,
@@ -9436,11 +9436,11 @@
     "scored_at": "2026-12-22T17:36:44.014650+00:00"
   },
   "e2f243b88a4c": {
-    "score": 42,
+    "score": 52,
     "category": "sports",
     "filler": false,
-    "reason": "Business of sports headlines including the MLB lockout. It's a roundup and light on depth.",
-    "scored_at": "2026-12-22T17:36:44.014650+00:00"
+    "reason": "Business-of-sports roundup on the MLB lockout and college sports, a modest fit for the Pablo Torre angle.",
+    "scored_at": "2026-12-31T17:58:10.547121+00:00"
   },
   "04e94f7322f1": {
     "score": 34,
@@ -9884,11 +9884,11 @@
     "scored_at": "2026-12-24T11:46:40.327648+00:00"
   },
   "c0cebb312195": {
-    "score": 45,
+    "score": 50,
     "category": "business",
     "filler": false,
-    "reason": "AI infrastructure from an investor angle is on-theme, but a 15-minute explainer is basic and lacks a standout guest.",
-    "scored_at": "2026-12-24T17:21:18.064544+00:00"
+    "reason": "Short explainer on data centers and the AI buildout, useful for chores but fairly basic.",
+    "scored_at": "2026-12-31T17:58:10.547121+00:00"
   },
   "d45b799ded2e": {
     "score": 86,
@@ -9899,10 +9899,10 @@
   },
   "828964c503d7": {
     "score": 22,
-    "category": "history",
-    "filler": false,
-    "reason": "A Paul Johnson biography of Jesus is a religious-history rerun and sits outside your core interests.",
-    "scored_at": "2026-12-24T17:21:18.064544+00:00"
+    "category": "other",
+    "filler": true,
+    "reason": "A rerun from 2023 about Jesus's life, off-topic for you.",
+    "scored_at": "2026-12-31T17:58:10.547121+00:00"
   },
   "b2bd3fd0bead": {
     "score": 42,
@@ -11205,5 +11205,75 @@
     "filler": false,
     "reason": "Chip export controls and the China tech fight; relevant, though a retail-investor show.",
     "scored_at": "2026-12-31T12:32:59.242061+00:00"
+  },
+  "cdccc064d83b": {
+    "score": 55,
+    "category": "news",
+    "filler": false,
+    "reason": "Quick, well-run briefing on the Cuba strikes and Ukraine talks, but it is a daily roundup.",
+    "scored_at": "2026-12-31T17:58:10.547121+00:00"
+  },
+  "b22cfa5e5f0e": {
+    "score": 88,
+    "category": "ai",
+    "filler": false,
+    "reason": "Zak Kohane, NEJM AI editor, on how to judge clinical evidence for medical AI. Squarely your lane.",
+    "scored_at": "2026-12-31T17:58:10.547121+00:00"
+  },
+  "3fc609fea4e8": {
+    "score": 80,
+    "category": "healthcare",
+    "filler": false,
+    "reason": "Nilay Patel interviews Zocdoc CEO Oliver Kharraz on AI replacing Dr. Google. Healthcare strategy meets Decoder.",
+    "scored_at": "2026-12-31T17:58:10.547121+00:00"
+  },
+  "f6f41d0a5e6e": {
+    "score": 50,
+    "category": "history",
+    "filler": false,
+    "reason": "Shane Gillis and Matt McCusker do a comedic history cast on the Civil War. Fun but long.",
+    "scored_at": "2026-12-31T17:58:10.547121+00:00"
+  },
+  "011410c3782e": {
+    "score": 30,
+    "category": "other",
+    "filler": true,
+    "reason": "A UFO and spy clip compilation year-end special, off-topic for you.",
+    "scored_at": "2026-12-31T17:58:10.547121+00:00"
+  },
+  "d9a9a3191e60": {
+    "score": 38,
+    "category": "other",
+    "filler": false,
+    "reason": "Dopamine detox with Anna Lembke. Interesting guest but self-help and long.",
+    "scored_at": "2026-12-31T17:58:10.547121+00:00"
+  },
+  "87ad835c14ce": {
+    "score": 35,
+    "category": "news",
+    "filler": false,
+    "reason": "Partisan talk-show take on the Cuba strikes, weaker than a straight explainer.",
+    "scored_at": "2026-12-31T17:58:10.547121+00:00"
+  },
+  "1091f5aca67e": {
+    "score": 30,
+    "category": "news",
+    "filler": false,
+    "reason": "Legal-advocacy commentary on the UN meeting about Cuba, a partisan headline roundup.",
+    "scored_at": "2026-12-31T17:58:10.547121+00:00"
+  },
+  "8e3b70b4c903": {
+    "score": 58,
+    "category": "history",
+    "filler": false,
+    "reason": "Short crash course on the Israeli-Palestinian conflict. Decent Middle East background, though the topic is familiar.",
+    "scored_at": "2026-12-31T17:58:10.547121+00:00"
+  },
+  "7635a3341d43": {
+    "score": 62,
+    "category": "geopolitics",
+    "filler": false,
+    "reason": "New Yorker Radio Hour on Gadi Eisenkot and Israel's possible political shift. Short and well reported.",
+    "scored_at": "2026-12-31T17:58:10.547121+00:00"
   }
 }
