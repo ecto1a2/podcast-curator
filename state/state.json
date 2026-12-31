@@ -986,13 +986,6 @@
   },
   "health": [
     {
-      "date": "2026-12-16T11:08:18.811859+00:00",
-      "claude_ok": true,
-      "sent": 1,
-      "failed_feeds": [],
-      "problem": null
-    },
-    {
       "date": "2026-12-17T05:08:15.071952+00:00",
       "claude_ok": true,
       "sent": 0,
@@ -1200,6 +1193,17 @@
       "sent": 0,
       "failed_feeds": [],
       "problem": null
+    },
+    {
+      "date": "2026-12-31T12:32:59.242061+00:00",
+      "claude_ok": true,
+      "sent": 0,
+      "failed_feeds": [
+        "The Partially Examined Life",
+        "Conversations with Tyler",
+        "Tuesdays with Stories"
+      ],
+      "problem": null
     }
   ],
   "feedback": [
@@ -1352,12 +1356,16 @@
     ]
   },
   "last_run": {
-    "at": "2026-12-30T17:48:25.361695+00:00",
+    "at": "2026-12-31T12:32:59.242061+00:00",
     "dry_run": false,
-    "candidates": 406,
-    "scored": 6,
+    "candidates": 411,
+    "scored": 84,
     "changes": [],
-    "errors": []
+    "errors": [
+      "feed failed for The Partially Examined Life: <urlopen error timed out>",
+      "feed failed for Conversations with Tyler: <urlopen error timed out>",
+      "feed failed for Tuesdays with Stories: <urlopen error timed out>"
+    ]
   },
   "checkin_meta": {
     "2": {
