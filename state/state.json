@@ -986,13 +986,6 @@
   },
   "health": [
     {
-      "date": "2026-12-18T05:08:36.068157+00:00",
-      "claude_ok": true,
-      "sent": 1,
-      "failed_feeds": [],
-      "problem": null
-    },
-    {
       "date": "2026-12-18T11:00:27.179488+00:00",
       "claude_ok": true,
       "sent": 0,
@@ -1204,6 +1197,13 @@
       "sent": 1,
       "failed_feeds": [],
       "problem": null
+    },
+    {
+      "date": "2027-01-01T18:19:56.201871+00:00",
+      "claude_ok": true,
+      "sent": 0,
+      "failed_feeds": [],
+      "problem": null
     }
   ],
   "feedback": [
@@ -1356,17 +1356,12 @@
     ]
   },
   "last_run": {
-    "at": "2027-01-01T13:00:04.786613+00:00",
+    "at": "2027-01-01T18:19:56.201871+00:00",
     "dry_run": false,
-    "candidates": 403,
-    "scored": 92,
-    "changes": [
-      "sent (exploring The Readout Loud, score 74): The Readout Loud / 425: What to expect in biotech in 2027"
-    ],
-    "errors": [
-      "starred episode not found yet: The Ezra Klein Show / Michael Pollan's Journey to the Borderlands of Consciousness",
-      "starred episode not found yet: The Ezra Klein Show / Something That Traditional Economics"
-    ]
+    "candidates": 402,
+    "scored": 8,
+    "changes": [],
+    "errors": []
   },
   "checkin_meta": {
     "2": {

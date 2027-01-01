@@ -4760,11 +4760,11 @@
     "scored_at": "2026-12-25T11:40:52.678170+00:00"
   },
   "8408bd806224": {
-    "score": 32,
+    "score": 36,
     "category": "business",
     "filler": false,
-    "reason": "Creator economy economics is borderline for you, and it's a short solo Galloway riff.",
-    "scored_at": "2026-12-25T17:16:19.592166+00:00"
+    "reason": "A look at creator economy economics and Substack earnings, which is a borderline topic for you.",
+    "scored_at": "2027-01-01T18:19:56.201871+00:00"
   },
   "93d389d1640a": {
     "score": 22,
@@ -6014,10 +6014,10 @@
   },
   "607d6a3399b6": {
     "score": 50,
-    "category": "geopolitics",
+    "category": "news",
     "filler": false,
-    "reason": "Anne Applebaum is a sharp guest, but the focus is domestic midterm politics rather than your core interests.",
-    "scored_at": "2026-12-25T17:16:19.592166+00:00"
+    "reason": "Anne Applebaum is a strong guest, but this is midterm politics rather than your core topics.",
+    "scored_at": "2027-01-01T18:19:56.201871+00:00"
   },
   "b93ed4dbf7ab": {
     "score": 94,
@@ -7241,8 +7241,8 @@
     "score": 45,
     "category": "news",
     "filler": false,
-    "reason": "Katty Kay touches on AI skepticism and Jensen Huang's Senate questioning, but it's mostly US partisan politics.",
-    "scored_at": "2026-12-25T17:16:19.592166+00:00"
+    "reason": "Katty Kay on Jensen Huang's Senate questioning and AI skepticism is relevant, but most of it is US politics.",
+    "scored_at": "2027-01-01T18:19:56.201871+00:00"
   },
   "37197bba4f17": {
     "score": 68,
@@ -8603,11 +8603,11 @@
     "scored_at": "2027-01-01T13:00:04.786613+00:00"
   },
   "f4b92354d4b2": {
-    "score": 50,
-    "category": "business",
+    "score": 64,
+    "category": "ai",
     "filler": false,
-    "reason": "A short weekly roundup on OpenAI and Nvidia, but it's headline-style and you get enough markets content.",
-    "scored_at": "2026-12-25T17:16:19.592166+00:00"
+    "reason": "A quick 27-minute weekly recap on OpenAI slipping to second place and the case against Nvidia.",
+    "scored_at": "2027-01-01T18:19:56.201871+00:00"
   },
   "c9d0f268fc4b": {
     "score": 74,
@@ -10115,18 +10115,18 @@
     "scored_at": "2026-12-25T11:40:52.678170+00:00"
   },
   "bb920cd257a1": {
-    "score": 22,
+    "score": 30,
     "category": "other",
     "filler": false,
-    "reason": "Sitcom holiday episodes are a pop-culture tangent, not the philosophy or big ideas you follow.",
-    "scored_at": "2026-12-25T17:16:19.592166+00:00"
+    "reason": "A panel on Christmas TV episodes, which is pop culture rather than ideas or philosophy you follow.",
+    "scored_at": "2027-01-01T18:19:56.201871+00:00"
   },
   "2d4fc1da6d97": {
-    "score": 72,
+    "score": 66,
     "category": "comedy",
     "filler": false,
-    "reason": "Andrew Santino hosts a rising stand-up, Peyton Ruddy, in the Whiskey Ginger format you've loved.",
-    "scored_at": "2026-12-25T17:16:19.592166+00:00"
+    "reason": "Andrew Santino is a favorite host, and Peyton Ruddy is a rising Kill Tony comic, so expect a fun hangout.",
+    "scored_at": "2027-01-01T18:19:56.201871+00:00"
   },
   "e1505bb154e0": {
     "score": 74,
@@ -11443,5 +11443,19 @@
     "filler": true,
     "reason": "A 4.5-hour public-domain humor reading; it's not a fit.",
     "scored_at": "2027-01-01T13:00:04.786613+00:00"
+  },
+  "d419eccb10ac": {
+    "score": 62,
+    "category": "big_ideas",
+    "filler": false,
+    "reason": "A short Stoic meditation on friction and difficulty, a good fit for chores and your interest in Stoicism.",
+    "scored_at": "2027-01-01T18:19:56.201871+00:00"
+  },
+  "c5f2ed5df156": {
+    "score": 60,
+    "category": "big_ideas",
+    "filler": false,
+    "reason": "Dr. Anna Lembke is a real expert, and her surrender and grief angle touches equanimity, but it runs nearly two hours.",
+    "scored_at": "2027-01-01T18:19:56.201871+00:00"
   }
 }
