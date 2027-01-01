@@ -97,7 +97,7 @@
         "tier": 2,
         "reason": "STAT's weekly health policy and biotech show, which you requested",
         "added": "2026-12-02T06:33:12.621763+00:00",
-        "hits": 1,
+        "hits": 2,
         "kept": false
       },
       {
@@ -490,7 +490,7 @@
     },
     "The Readout Loud": {
       "url": "https://feeds.megaphone.fm/thereadoutloud",
-      "checked": "2026-12-02T06:33:12.621763+00:00",
+      "checked": "2027-01-01T13:00:04.786613+00:00",
       "matched": "The Readout Loud"
     },
     "Tough Crowd with Colin Quinn": {
@@ -689,11 +689,11 @@
     },
     "The Ezra Klein Show|Michael Pollan's Journey to the Borderlands of Consciousness": {
       "candidate": null,
-      "checked": "2026-12-25T11:40:52.678170+00:00"
+      "checked": "2027-01-01T13:00:04.786613+00:00"
     },
     "The Ezra Klein Show|Something That Traditional Economics": {
       "candidate": null,
-      "checked": "2026-12-25T11:40:52.678170+00:00"
+      "checked": "2027-01-01T13:00:04.786613+00:00"
     },
     "Prof G Markets|Cal Newport: The AI Industry Is Betting": {
       "candidate": {
@@ -986,13 +986,6 @@
   },
   "health": [
     {
-      "date": "2026-12-17T11:00:21.459904+00:00",
-      "claude_ok": true,
-      "sent": 0,
-      "failed_feeds": [],
-      "problem": null
-    },
-    {
       "date": "2026-12-18T05:08:36.068157+00:00",
       "claude_ok": true,
       "sent": 1,
@@ -1204,6 +1197,13 @@
       "sent": 0,
       "failed_feeds": [],
       "problem": null
+    },
+    {
+      "date": "2027-01-01T13:00:04.786613+00:00",
+      "claude_ok": true,
+      "sent": 1,
+      "failed_feeds": [],
+      "problem": null
     }
   ],
   "feedback": [
@@ -1356,12 +1356,17 @@
     ]
   },
   "last_run": {
-    "at": "2026-12-31T17:58:10.547121+00:00",
+    "at": "2027-01-01T13:00:04.786613+00:00",
     "dry_run": false,
-    "candidates": 421,
-    "scored": 15,
-    "changes": [],
-    "errors": []
+    "candidates": 403,
+    "scored": 92,
+    "changes": [
+      "sent (exploring The Readout Loud, score 74): The Readout Loud / 425: What to expect in biotech in 2027"
+    ],
+    "errors": [
+      "starred episode not found yet: The Ezra Klein Show / Michael Pollan's Journey to the Borderlands of Consciousness",
+      "starred episode not found yet: The Ezra Klein Show / Something That Traditional Economics"
+    ]
   },
   "checkin_meta": {
     "2": {

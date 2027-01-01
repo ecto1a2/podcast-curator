@@ -1,29 +1,6 @@
 {
   "items": [
     {
-      "id": "b5d3f99e8213",
-      "show": "We Might Be Drunk",
-      "title": "Michael Che w/ Sam Morril & Mark Normand - We Might Be Drunk Podcast",
-      "audio_url": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/pfx.vpixl.com/u8u9X/mgln.ai/e/1118/clrtpod.com/m/arttrk.com/p/YMH00/traffic.megaphone.fm/YMH1003310634.mp3",
-      "audio_type": "audio/mpeg",
-      "published": "2026-11-02T02:00:00Z",
-      "minutes": 91,
-      "description": "Michael Che joins Mark and Sam to talk about his new Netflix special, Shot in Minnesota, the origins of his brutal joke swaps with Colin Jost, and what really goes on behind the scenes at SNL. Plus, bombing at the Beacon, making his Letterman debut during Hurricane Sandy, awkward celebrity encounters, and why nobody wants reassurance after a terrible set. Watch Michael Che: Shot in Minnesota, streaming now on Netflix:https://www.netflix.com/title/82816770 Sponsored by: Whisker: Get 10% off your Litter-Robothttps://www.whisker.com/WMBD Willie’s Remedy: Get 20% off your first order with code WMB",
-      "link": "https://podcasts.apple.com/us/podcast/michael-che-w-sam-morril-mark-normand-we-might-be-drunk/id1548251094?i=1000799306594&uo=4",
-      "guid": "a7506d62-d15a-11f1-95a7-17304b651ac9",
-      "image": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/e1/2b/1d/e12b1dd7-4316-8336-49a1-c91f5c05b64d/mza_11777513484654496970.jpeg/600x600bb.jpg",
-      "source": "search",
-      "score": 93,
-      "category": "comedy",
-      "reason": "Michael Che with Mark Normand and Sam Morril, two of your favorites. SNL stories and joke swaps.",
-      "buzz": null,
-      "buzz_note": null,
-      "explore_term": null,
-      "explore_reason": null,
-      "added_at": "2026-12-18T05:08:36.068157+00:00",
-      "kind": "discovery"
-    },
-    {
       "id": "f91ba9e79760",
       "show": "The Journal.",
       "title": "A Sneak Peek Into Anthropic’s Business",
@@ -458,6 +435,29 @@
       "explore_term": "ChinaTalk",
       "explore_reason": "Dan Wang-style China analysis and tech geopolitics",
       "added_at": "2026-12-30T12:03:11.188906+00:00",
+      "kind": "discovery"
+    },
+    {
+      "id": "3a6e79aa0fb1",
+      "show": "The Readout Loud",
+      "title": "425: What to expect in biotech in 2027",
+      "audio_url": "https://traffic.megaphone.fm/TTSAA6482041076.mp3",
+      "audio_type": "audio/mpeg",
+      "published": "2026-12-18T14:54:00+00:00",
+      "minutes": 29,
+      "description": "How will Robert F. Kennedy Jr. fare under a Democratic-controlled Congress? How concerned should we be about measles and bird flu? And who made it on Adam’s annual best and worst CEO lists? On this week’s episode of “The Readout LOUD,” STAT’s biotech podcast, we bring on a special guest (hint: an old host) to look back on this year and to discuss the biggest stories we’re watching in 2027, including the fate of the Food and Drug Administration, artificial intelligence, China, and measles. We also chat about the latest news in the life sciences, including promising new data from Moderna and Mer",
+      "link": "",
+      "guid": "ef0ffca0-faf2-11f1-b3a3-c733c3aa87a2",
+      "image": "https://megaphone-images.spotifycdn.com/podcasts/2700b5c2-6d26-11ee-87eb-1f9099431c15/image/517bb4949d560305bb39448edbb32d7a.jpg?max-w=3000&max-h=3000&fit=crop&auto=format,compress",
+      "source": "explore",
+      "score": 74,
+      "category": "healthcare",
+      "reason": "STAT's 2027 biotech outlook covers the FDA, RFK Jr., and Congress, a quick 29 minutes for a strategist.",
+      "buzz": null,
+      "buzz_note": null,
+      "explore_term": "The Readout Loud",
+      "explore_reason": "STAT's weekly health policy and biotech show, which you requested",
+      "added_at": "2027-01-01T13:00:04.786613+00:00",
       "kind": "discovery"
     }
   ],
@@ -949,7 +949,7 @@
       "minutes": 91,
       "kind": "discovery",
       "added_at": "2026-12-18T05:08:36.068157+00:00",
-      "removed_at": null,
+      "removed_at": "2027-01-01T13:00:04.786613+00:00",
       "explore_term": null
     },
     {
@@ -1215,6 +1215,20 @@
       "removed_at": null,
       "explore_term": "ChinaTalk",
       "blurb": "Biden NSC alumni on chip export controls and the cloud loophole; strong follow-up to your Jensen interest."
+    },
+    {
+      "id": "3a6e79aa0fb1",
+      "show": "The Readout Loud",
+      "title": "425: What to expect in biotech in 2027",
+      "source": "explore",
+      "category": "healthcare",
+      "score": 74,
+      "minutes": 29,
+      "kind": "discovery",
+      "added_at": "2027-01-01T13:00:04.786613+00:00",
+      "removed_at": null,
+      "explore_term": "The Readout Loud",
+      "blurb": "STAT's 2027 biotech outlook covers the FDA, RFK Jr., and Congress, a quick 29 minutes for a strategist."
     }
   ]
 }
