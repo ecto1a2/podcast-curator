@@ -1,29 +1,6 @@
 {
   "items": [
     {
-      "id": "f91ba9e79760",
-      "show": "The Journal.",
-      "title": "A Sneak Peek Into Anthropic’s Business",
-      "audio_url": "https://pdst.fm/e/traffic.megaphone.fm/WSJ6473319531.mp3",
-      "audio_type": "audio/mpeg",
-      "published": "2026-10-21T20:34:00+00:00",
-      "minutes": 18,
-      "description": "Anthropic is preparing for what could be one of the biggest IPOs in history. WSJ's Anissa Gardizy got a look at a draft of the company's S-1. It reveals soaring revenue, a business heavily reliant on a few customers and a long list of risk factors, including the possibility of a catastrophic AI incident. Ryan Knutson hosts. Further Listening: - The Great AI Freakout Has Begun - A Data Center Offered $26 Million for Her Land. She Said No. Sign up for WSJ’s free What’s News newsletter. Learn more about your ad choices. Visit megaphone.fm/adchoices",
-      "link": "",
-      "guid": "f52c324c-cd8f-11f1-98a9-8fd4af4ec809",
-      "image": "https://megaphone.imgix.net/podcasts/b84f9932-8174-11e9-bbd8-7f261513f0c9/image/d84a4f4d55158df9d14f6f2d4b219a28.jpg?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
-      "source": "seed",
-      "score": 94,
-      "category": "ai",
-      "reason": "Anthropic's S-1 revealed: revenue, customer concentration and catastrophic-risk disclosures, squarely your AI-business lane and a starred episode.",
-      "buzz": null,
-      "buzz_note": null,
-      "explore_term": null,
-      "explore_reason": null,
-      "added_at": "2026-12-19T10:52:35.413714+00:00",
-      "kind": "discovery"
-    },
-    {
       "id": "730d6d53b9cb",
       "show": "Conversations with Tyler",
       "title": "Walter Isaacson on Fading Elites, Dark Geniuses, and the Limits of AI",
@@ -458,6 +435,29 @@
       "explore_term": "The Readout Loud",
       "explore_reason": "STAT's weekly health policy and biotech show, which you requested",
       "added_at": "2027-01-01T13:00:04.786613+00:00",
+      "kind": "discovery"
+    },
+    {
+      "id": "3d10e7f06c7c",
+      "show": "Prof G Markets",
+      "title": "Cal Newport: The AI Industry Is Betting On The Wrong Kind Of AI",
+      "audio_url": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP1239526480.mp3",
+      "audio_type": "audio/mpeg",
+      "published": "2026-10-09T08:15:00+00:00",
+      "minutes": 80,
+      "description": "Ed Elson is joined by Cal Newport to discuss AI’s impact on children and mental health and how AI companies are addressing these risks. They also explore what AI “gone right” would look like, whether large language models are the future of the industry, and what role the government should play in regulating the technology. Cal Newport is a Professor of Computer Science at Georgetown University and New York Times bestselling author of eight books. Vote for Prof G Markets at the Signal Awards here Subscribe to the Prof G Markets Youtube Channel Check out our latest Prof G Markets newsletter Foll",
+      "link": "",
+      "guid": "e911f022-c3c8-11f0-b1f3-778cd566f238",
+      "image": "https://megaphone.imgix.net/podcasts/e911f022-c3c8-11f0-b1f3-778cd566f238/image/89bf7447486b89813be1657f5eb603b6.jpg?ixlib=rails-4.3.1&max-w=3000&max-h=3000&fit=crop&auto=format,compress",
+      "source": "seed",
+      "score": 93,
+      "category": "ai",
+      "reason": "Cal Newport on whether the AI industry is betting on the wrong kind of AI, plus risks to kids.",
+      "buzz": null,
+      "buzz_note": null,
+      "explore_term": null,
+      "explore_reason": null,
+      "added_at": "2027-01-02T11:39:28.184122+00:00",
       "kind": "discovery"
     }
   ],
@@ -962,7 +962,7 @@
       "minutes": 18,
       "kind": "discovery",
       "added_at": "2026-12-19T10:52:35.413714+00:00",
-      "removed_at": null,
+      "removed_at": "2027-01-02T11:39:28.184122+00:00",
       "explore_term": null
     },
     {
@@ -1229,6 +1229,20 @@
       "removed_at": null,
       "explore_term": "The Readout Loud",
       "blurb": "STAT's 2027 biotech outlook covers the FDA, RFK Jr., and Congress, a quick 29 minutes for a strategist."
+    },
+    {
+      "id": "3d10e7f06c7c",
+      "show": "Prof G Markets",
+      "title": "Cal Newport: The AI Industry Is Betting On The Wrong Kind Of AI",
+      "source": "seed",
+      "category": "ai",
+      "score": 93,
+      "minutes": 80,
+      "kind": "discovery",
+      "added_at": "2027-01-02T11:39:28.184122+00:00",
+      "removed_at": null,
+      "explore_term": null,
+      "blurb": "Cal Newport on whether the AI industry is betting on the wrong kind of AI, plus risks to kids."
     }
   ]
 }

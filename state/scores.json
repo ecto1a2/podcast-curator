@@ -3325,11 +3325,11 @@
     "scored_at": "2026-11-27T11:14:17.812523+00:00"
   },
   "823f2671231d": {
-    "score": 25,
+    "score": 38,
     "category": "cooking",
     "filler": false,
-    "reason": "Ottolenghi on Thanksgiving is a good guest, but cooking is only occasional for you.",
-    "scored_at": "2026-12-26T11:09:46.272356+00:00"
+    "reason": "Ottolenghi is a great chef, but this Thanksgiving-themed episode is dated and off your usual path.",
+    "scored_at": "2027-01-02T11:39:28.184122+00:00"
   },
   "13d3b0e002f2": {
     "score": 40,
@@ -3339,32 +3339,32 @@
     "scored_at": "2026-12-19T04:59:19.367175+00:00"
   },
   "e8b1a0291022": {
-    "score": 20,
+    "score": 28,
     "category": "healthcare",
     "filler": true,
-    "reason": "A clip of a David Sinclair episode on aging, more wellness than health strategy.",
-    "scored_at": "2026-12-26T11:09:46.272356+00:00"
+    "reason": "A short replay clip of David Sinclair on aging, not a full episode.",
+    "scored_at": "2027-01-02T11:39:28.184122+00:00"
   },
   "0f90a1f2d464": {
     "score": 30,
     "category": "other",
     "filler": true,
-    "reason": "A Club Random classic rerun with Tarantino on movies, and you asked for less Bill Maher.",
-    "scored_at": "2026-12-26T11:09:46.272356+00:00"
+    "reason": "A Club Random classic rerun about movies with Tarantino, off your topics.",
+    "scored_at": "2027-01-02T11:39:28.184122+00:00"
   },
   "ac9049b7402f": {
-    "score": 25,
+    "score": 40,
     "category": "cooking",
     "filler": false,
-    "reason": "Chapter 2 of a Jacques Pépin series is nice but off your core topics.",
-    "scored_at": "2026-12-26T11:09:46.272356+00:00"
+    "reason": "Jacques Pépin's life story is charming, but it's chapter 2 of a series and only loosely your topic.",
+    "scored_at": "2027-01-02T11:39:28.184122+00:00"
   },
   "83db6e91d8f6": {
-    "score": 86,
+    "score": 82,
     "category": "ai",
     "filler": false,
-    "reason": "Jack Dorsey on reorganizing Block around AI hits AI and work and strategy, in a tight 36 minutes.",
-    "scored_at": "2026-12-26T11:09:46.272356+00:00"
+    "reason": "Jack Dorsey on reorganizing Block around AI and intelligence, squarely AI and work strategy, in 36 minutes.",
+    "scored_at": "2027-01-02T11:39:28.184122+00:00"
   },
   "537dc4b9a515": {
     "score": 55,
@@ -3444,18 +3444,18 @@
     "scored_at": "2026-11-27T11:14:17.812523+00:00"
   },
   "dfd260dcf574": {
-    "score": 88,
+    "score": 76,
     "category": "ai",
     "filler": false,
-    "reason": "Odd Lots on how a US AI company uses Chinese open-weight models mixes AI business and China strategy.",
-    "scored_at": "2026-12-26T11:09:46.272356+00:00"
+    "reason": "How a US AI company uses Chinese open-weight models, with AI business and China strategy angles you like.",
+    "scored_at": "2027-01-02T11:39:28.184122+00:00"
   },
   "020a07d0e872": {
-    "score": 18,
-    "category": "cooking",
-    "filler": true,
-    "reason": "Thanksgiving call-in show, seasonal and off your topics.",
-    "scored_at": "2026-12-26T11:09:46.272356+00:00"
+    "score": 0,
+    "category": "other",
+    "filler": false,
+    "reason": "placeholder",
+    "scored_at": "2027-01-02T11:39:28.184122+00:00"
   },
   "f2a50d5f946b": {
     "score": 50,
@@ -5152,11 +5152,11 @@
     "scored_at": "2026-12-11T11:52:32.578423+00:00"
   },
   "ced223587efd": {
-    "score": 66,
+    "score": 62,
     "category": "big_ideas",
     "filler": false,
-    "reason": "Philosopher Thi Nguyen on games, meaning and score-keeping fits your big-ideas interest.",
-    "scored_at": "2026-12-26T11:09:46.272356+00:00"
+    "reason": "Philosopher Thi Nguyen on games, meaning and whose scoreboard you're chasing, a thoughtful big-ideas listen.",
+    "scored_at": "2027-01-02T11:39:28.184122+00:00"
   },
   "501e401e33dc": {
     "score": 35,
@@ -5166,25 +5166,25 @@
     "scored_at": "2026-12-26T11:09:46.272356+00:00"
   },
   "70acde63a891": {
-    "score": 72,
-    "category": "geopolitics",
+    "score": 66,
+    "category": "business",
     "filler": false,
-    "reason": "Odd Lots with Isabella Weber on affordability and pricing, a specialist guest explaining how the economy works.",
-    "scored_at": "2026-12-26T11:09:46.272356+00:00"
+    "reason": "Isabella Weber on affordability and inflation policy, a solid Odd Lots economics episode you wanted more of.",
+    "scored_at": "2027-01-02T11:39:28.184122+00:00"
   },
   "ce0c0affb0b6": {
-    "score": 25,
+    "score": 33,
     "category": "cooking",
     "filler": false,
-    "reason": "Baking with Rose Levy Beranbaum is solid cooking content, but off your core topics.",
-    "scored_at": "2026-12-26T11:09:46.272356+00:00"
+    "reason": "Cake baking deep dive with Rose Levy Beranbaum; niche for your cooking interest.",
+    "scored_at": "2027-01-02T11:39:28.184122+00:00"
   },
   "f41d97c2cf8b": {
-    "score": 12,
+    "score": 15,
     "category": "other",
     "filler": true,
-    "reason": "A clip from a prior MMA episode, with no topic fit.",
-    "scored_at": "2026-12-26T11:09:46.272356+00:00"
+    "reason": "A short clip recap of a UFC fighter's story, not a full episode.",
+    "scored_at": "2027-01-02T11:39:28.184122+00:00"
   },
   "15aa4433b9bb": {
     "score": 55,
@@ -5243,18 +5243,18 @@
     "scored_at": "2026-12-05T05:27:10.036990+00:00"
   },
   "a12b856108e6": {
-    "score": 90,
+    "score": 88,
     "category": "ai",
     "filler": false,
-    "reason": "Dwarkesh hosts Daniel Kokotajlo and Ege Erdil on AI timelines and intelligence explosion risk, squarely your AI-risk interest.",
-    "scored_at": "2026-12-26T11:09:46.272356+00:00"
+    "reason": "Kokotajlo and Erdil on the odds of an intelligence explosion, a sharp Dwarkesh AI-risk debate you'd likely value.",
+    "scored_at": "2027-01-02T11:39:28.184122+00:00"
   },
   "f69127392a6e": {
-    "score": 55,
+    "score": 66,
     "category": "comedy",
     "filler": false,
-    "reason": "Andrew Santino interviewing Heather McMahan is a decent comedy hang, though she's not on your list.",
-    "scored_at": "2026-12-26T11:09:46.272356+00:00"
+    "reason": "Andrew Santino's Whiskey Ginger is a show you love; Heather McMahan is a fun, lighter guest.",
+    "scored_at": "2027-01-02T11:39:28.184122+00:00"
   },
   "99efd420b605": {
     "score": 77,
@@ -6230,32 +6230,32 @@
     "scored_at": "2026-12-11T11:52:32.578423+00:00"
   },
   "7f85770dab7f": {
-    "score": 62,
+    "score": 66,
     "category": "big_ideas",
     "filler": false,
-    "reason": "Freakonomics asks whether happiness is the wrong goal, with a behavioral economics pioneer.",
-    "scored_at": "2026-12-26T11:09:46.272356+00:00"
+    "reason": "Freakonomics on whether happiness is the wrong goal, from a behavioral economics pioneer; it fits your meaning themes.",
+    "scored_at": "2027-01-02T11:39:28.184122+00:00"
   },
   "2c04e4512baf": {
-    "score": 55,
+    "score": 58,
     "category": "geopolitics",
     "filler": false,
-    "reason": "Short Economist briefing on Israel's coalition and Asia's AI enthusiasm.",
-    "scored_at": "2026-12-26T11:09:46.272356+00:00"
+    "reason": "Economist's short take on Israel's coalition fight plus Asia's enthusiasm for AI; decent but a bit dated.",
+    "scored_at": "2027-01-02T11:39:28.184122+00:00"
   },
   "48f15457bdc9": {
-    "score": 55,
+    "score": 40,
     "category": "news",
     "filler": false,
-    "reason": "Jensen Huang's Senate grilling over chip smuggling touches AI and China, but it's a partisan political recap.",
-    "scored_at": "2026-12-26T11:09:46.272356+00:00"
+    "reason": "Partisan Pod Save America recap of Jensen Huang's Senate grilling; you've already covered Jensen elsewhere.",
+    "scored_at": "2027-01-02T11:39:28.184122+00:00"
   },
   "303acc147052": {
-    "score": 50,
-    "category": "business",
+    "score": 32,
+    "category": "news",
     "filler": false,
-    "reason": "Short weekly roundup touching Jensen and markets; you said less Prof G, so it's a modest fit.",
-    "scored_at": "2026-12-26T11:09:46.272356+00:00"
+    "reason": "Weekly Prof G roundup, short but mostly headline recap you've said you get enough of.",
+    "scored_at": "2027-01-02T11:39:28.184122+00:00"
   },
   "928c5e8e4026": {
     "score": 68,
@@ -6265,25 +6265,25 @@
     "scored_at": "2026-12-04T11:21:31.513319+00:00"
   },
   "bf67b1b37c85": {
-    "score": 30,
+    "score": 50,
     "category": "cooking",
     "filler": false,
-    "reason": "Jacques Pépin and Julia Child is fun, but it's a chapter 3 finale of a series and cooking is occasional.",
-    "scored_at": "2026-12-26T11:09:46.272356+00:00"
+    "reason": "Jacques Pépin's story with Julia Child, good cooking history, but it's the final chapter of a series.",
+    "scored_at": "2027-01-02T11:39:28.184122+00:00"
   },
   "2dfbb0e8bccb": {
-    "score": 28,
+    "score": 40,
     "category": "cooking",
     "filler": false,
-    "reason": "Southern food history with Michael Twitty is good, but it's an occasional topic and not a priority.",
-    "scored_at": "2026-12-26T11:09:46.272356+00:00"
+    "reason": "Southern food history with Michael Twitty; thoughtful, but the topic is only occasional for you.",
+    "scored_at": "2027-01-02T11:39:28.184122+00:00"
   },
   "1c4c9c8355b3": {
-    "score": 15,
-    "category": "other",
+    "score": 22,
+    "category": "business",
     "filler": true,
-    "reason": "A clip of a prior episode about founder life, with no topic fit.",
-    "scored_at": "2026-12-26T11:09:46.272356+00:00"
+    "reason": "Replay clip of Emma Grede, a founder story off your topics.",
+    "scored_at": "2027-01-02T11:39:28.184122+00:00"
   },
   "e524d63e6c99": {
     "score": 84,
@@ -6293,11 +6293,11 @@
     "scored_at": "2026-12-28T13:30:07.811559+00:00"
   },
   "e5e73f5ff6b0": {
-    "score": 22,
+    "score": 33,
     "category": "cooking",
     "filler": false,
-    "reason": "Simple dessert episode has little to do with your core interests.",
-    "scored_at": "2026-12-26T11:09:46.272356+00:00"
+    "reason": "Dessert-focused baking talk, not the weeknight cooking you care about.",
+    "scored_at": "2027-01-02T11:39:28.184122+00:00"
   },
   "57cd540626a1": {
     "score": 50,
@@ -6349,11 +6349,11 @@
     "scored_at": "2026-12-12T05:57:53.723999+00:00"
   },
   "d7bc757a8013": {
-    "score": 60,
+    "score": 52,
     "category": "comedy",
     "filler": false,
-    "reason": "Andrew Santino with British stand-up Red Richardson, an entertaining comedy hang.",
-    "scored_at": "2026-12-26T11:09:46.272356+00:00"
+    "reason": "Whiskey Ginger with British comic Red Richardson; a decent comedy hang but not one of your favorites.",
+    "scored_at": "2027-01-02T11:39:28.184122+00:00"
   },
   "dd09b8069d28": {
     "score": 30,
@@ -6538,18 +6538,18 @@
     "scored_at": "2026-12-28T13:30:07.811559+00:00"
   },
   "2b01092beccf": {
-    "score": 45,
+    "score": 60,
     "category": "crime_econ",
-    "filler": true,
-    "reason": "The drug-market economics lens fits, but at 4 minutes it's a thin explainer.",
-    "scored_at": "2026-12-25T11:40:52.678170+00:00"
+    "filler": false,
+    "reason": "Quick 4-minute look at fentanyl and prohibition economics, a good short one for chores.",
+    "scored_at": "2027-01-02T11:39:28.184122+00:00"
   },
   "b27180d04ccf": {
-    "score": 40,
+    "score": 42,
     "category": "geopolitics",
-    "filler": true,
-    "reason": "Sarah Paine is an automatic yes, but this is the Spanish dub of the Diary episode you already got.",
-    "scored_at": "2026-12-25T11:40:52.678170+00:00"
+    "filler": false,
+    "reason": "Spanish-language version of the Sarah Paine episode you already starred.",
+    "scored_at": "2027-01-02T11:39:28.184122+00:00"
   },
   "9b813d2f2e40": {
     "score": 50,
@@ -7336,11 +7336,11 @@
     "scored_at": "2026-12-11T06:02:39.574835+00:00"
   },
   "e7b852e11229": {
-    "score": 50,
+    "score": 55,
     "category": "big_ideas",
     "filler": false,
-    "reason": "Tina Seelig on engineering luck is thoughtful but self-help and long.",
-    "scored_at": "2026-12-26T11:09:46.272356+00:00"
+    "reason": "Dr. Tina Seelig on engineering luck; an interesting expert, but self-help and over 100 minutes.",
+    "scored_at": "2027-01-02T11:39:28.184122+00:00"
   },
   "66d2211fc632": {
     "score": 55,
@@ -7518,53 +7518,53 @@
     "scored_at": "2026-12-19T04:59:19.367175+00:00"
   },
   "e5c5615ea49f": {
-    "score": 74,
+    "score": 76,
     "category": "ai",
     "filler": false,
-    "reason": "Hard Fork explains the chips behind AI, a useful grounding for your AI interest.",
-    "scored_at": "2026-12-26T11:09:46.272356+00:00"
+    "reason": "Hard Fork on chips and the AI supply chain; it connects to your interest in Nvidia and Jensen Huang.",
+    "scored_at": "2027-01-02T11:39:28.184122+00:00"
   },
   "2e0b952f2378": {
-    "score": 66,
+    "score": 72,
     "category": "healthcare",
     "filler": false,
-    "reason": "Chatbot therapy research bridges AI and healthcare, which is squarely your area.",
-    "scored_at": "2026-12-26T11:09:46.272356+00:00"
+    "reason": "Freakonomics on AI chatbots as therapists; strong on AI in healthcare and mental health access.",
+    "scored_at": "2027-01-02T11:39:28.184122+00:00"
   },
   "b3affb61a466": {
-    "score": 30,
+    "score": 22,
     "category": "news",
     "filler": false,
-    "reason": "Partisan US politics talk, not your preferred kind of news.",
-    "scored_at": "2026-12-26T11:09:46.272356+00:00"
+    "reason": "Partisan 2028 horse-race talk, a daily-politics episode you'd skip.",
+    "scored_at": "2027-01-02T11:39:28.184122+00:00"
   },
   "19c2aa161de7": {
-    "score": 60,
+    "score": 66,
     "category": "geopolitics",
     "filler": false,
-    "reason": "The Economist's short briefing on Israel's new government and China's prison expansion.",
-    "scored_at": "2026-12-26T11:09:46.272356+00:00"
+    "reason": "Short Economist briefing on Israel's new government and China's Qincheng prison; quick geopolitics for a chore.",
+    "scored_at": "2027-01-02T11:39:28.184122+00:00"
   },
   "990be5a30393": {
-    "score": 45,
-    "category": "business",
+    "score": 36,
+    "category": "news",
     "filler": false,
-    "reason": "Weekly roundup touching Nvidia's crash and Jensen Huang's Senate grilling, but a headline recap.",
-    "scored_at": "2026-12-26T11:09:46.272356+00:00"
+    "reason": "Weekly Prof G headline roundup; you want less Prof G and you skip roundups.",
+    "scored_at": "2027-01-02T11:39:28.184122+00:00"
   },
   "0d54cf1b92e5": {
     "score": 82,
     "category": "geopolitics",
     "filler": false,
-    "reason": "Odd Lots on state seizure of companies like Nexperia, mixing China, chips and economics.",
-    "scored_at": "2026-12-26T11:09:46.272356+00:00"
+    "reason": "Odd Lots on state seizures like Nexperia and the rise of state capitalism; it touches China, chips and great-power strategy.",
+    "scored_at": "2027-01-02T11:39:28.184122+00:00"
   },
   "16728e2b5812": {
-    "score": 40,
+    "score": 30,
     "category": "cooking",
     "filler": false,
-    "reason": "Milk Street on London's restaurant scene is fun, but mostly gossip and stories.",
-    "scored_at": "2026-12-26T11:09:46.272356+00:00"
+    "reason": "London restaurant gossip and stories; more celebrity scandal than cooking substance.",
+    "scored_at": "2027-01-02T11:39:28.184122+00:00"
   },
   "51cb16b0e8ba": {
     "score": 30,
@@ -7630,18 +7630,18 @@
     "scored_at": "2026-12-19T10:52:35.413714+00:00"
   },
   "f48d0ad53076": {
-    "score": 55,
+    "score": 62,
     "category": "big_ideas",
     "filler": false,
-    "reason": "Within Reason philosophy conversation on utilitarianism with Jonny Thomson, in line with your big-ideas taste.",
-    "scored_at": "2026-12-26T11:09:46.272356+00:00"
+    "reason": "Within Reason philosophy episode with Jonny Thomson on utilitarianism; good ideas, but not a star-level guest.",
+    "scored_at": "2027-01-02T11:39:28.184122+00:00"
   },
   "c013e76d8cf6": {
     "score": 62,
     "category": "comedy",
     "filler": false,
-    "reason": "Andrew Santino with Lamorne Morris. Funny, but an actor more than a stand-up.",
-    "scored_at": "2026-12-26T11:09:46.272356+00:00"
+    "reason": "Lamorne Morris on Whiskey Ginger; a fun Santino conversation, though he's an actor more than a stand-up.",
+    "scored_at": "2027-01-02T11:39:28.184122+00:00"
   },
   "7c980f26906d": {
     "score": 30,
@@ -8253,11 +8253,11 @@
     "scored_at": "2026-12-30T17:48:25.361695+00:00"
   },
   "5e595ede7e90": {
-    "score": 48,
+    "score": 44,
     "category": "business",
     "filler": false,
-    "reason": "Export controls and the chip arms race fit your interests, but this is an investor-focused show.",
-    "scored_at": "2026-12-25T11:40:52.678170+00:00"
+    "reason": "AI chip smuggling and export controls framed for investors; on-theme but a generic investing show.",
+    "scored_at": "2027-01-02T11:39:28.184122+00:00"
   },
   "0fffc561d2d7": {
     "score": 30,
@@ -8687,32 +8687,32 @@
     "scored_at": "2026-12-26T11:09:46.272356+00:00"
   },
   "c1c505c76058": {
-    "score": 35,
+    "score": 25,
     "category": "business",
     "filler": false,
-    "reason": "Book takeaways on Mike Tyson and Cus D'Amato, only loosely tied to your interests.",
-    "scored_at": "2026-12-26T11:09:46.272356+00:00"
+    "reason": "Book takeaways on Mike Tyson and Cus D'Amato; sports biography is not your lane.",
+    "scored_at": "2027-01-02T11:39:28.184122+00:00"
   },
   "0b46f08447f1": {
-    "score": 30,
+    "score": 45,
     "category": "comedy",
     "filler": false,
-    "reason": "Chaotic comedy hangout from hosts outside your list.",
-    "scored_at": "2026-12-26T11:09:46.272356+00:00"
+    "reason": "Comedy podcast with Shane Gillis-circle humor, but not one of your named comedians.",
+    "scored_at": "2027-01-02T11:39:28.184122+00:00"
   },
   "72071d5e4c0d": {
-    "score": 72,
+    "score": 70,
     "category": "comedy",
     "filler": false,
-    "reason": "Andrew Santino's show with Yannis Pappas, a sharp New York comic, and you love Whiskey Ginger.",
-    "scored_at": "2026-12-26T11:09:46.272356+00:00"
+    "reason": "Andrew Santino's Whiskey Ginger, a show you've loved, with Yannis Pappas riffing on social commentary.",
+    "scored_at": "2027-01-02T11:39:28.184122+00:00"
   },
   "ce4028b50294": {
-    "score": 78,
+    "score": 68,
     "category": "ai",
     "filler": false,
-    "reason": "Hard Fork's year-end review of AI and tech, the NYT show you asked for.",
-    "scored_at": "2026-12-26T11:09:46.272356+00:00"
+    "reason": "Hard Fork's year-in-review on AI and tech, in the spirit of Decoder that you asked for.",
+    "scored_at": "2027-01-02T11:39:28.184122+00:00"
   },
   "f8d1ff67eb2c": {
     "score": 22,
@@ -8785,11 +8785,11 @@
     "scored_at": "2026-12-26T11:09:46.272356+00:00"
   },
   "3976ab782085": {
-    "score": 38,
+    "score": 30,
     "category": "business",
     "filler": false,
-    "reason": "Scott Galloway's 2027 predictions, but you wanted less Prof G.",
-    "scored_at": "2026-12-26T11:09:46.272356+00:00"
+    "reason": "Short Prof G predictions read-aloud; you wanted less Prof G and it's a generic essay.",
+    "scored_at": "2027-01-02T11:39:28.184122+00:00"
   },
   "69560ad2ca43": {
     "score": 50,
@@ -9352,11 +9352,11 @@
     "scored_at": "2026-12-31T12:32:59.242061+00:00"
   },
   "bf82c827a58b": {
-    "score": 28,
+    "score": 30,
     "category": "other",
     "filler": false,
-    "reason": "Men's loneliness and friendship self-help; not a topic you prioritize.",
-    "scored_at": "2026-12-22T11:52:54.620025+00:00"
+    "reason": "Men's loneliness and friendship chat, only loosely related to your interests.",
+    "scored_at": "2027-01-02T11:39:28.184122+00:00"
   },
   "f9d52c41f783": {
     "score": 55,
@@ -9821,11 +9821,11 @@
     "scored_at": "2026-12-31T12:32:59.242061+00:00"
   },
   "cfd82af172f0": {
-    "score": 60,
+    "score": 74,
     "category": "parenting",
     "filler": false,
-    "reason": "Dr. Becky Kennedy, whom you starred before, on raising resilient kids, though it runs over two hours.",
-    "scored_at": "2026-12-24T11:46:40.327648+00:00"
+    "reason": "Dr. Becky Kennedy, whom you starred before, on resilient kids. It runs long, and parenting is an occasional topic.",
+    "scored_at": "2027-01-02T11:39:28.184122+00:00"
   },
   "b365e50b0d7b": {
     "score": 72,
@@ -9968,18 +9968,18 @@
     "scored_at": "2026-12-25T11:40:52.678170+00:00"
   },
   "0ffbdec18271": {
-    "score": 50,
+    "score": 48,
     "category": "geopolitics",
     "filler": false,
-    "reason": "China from a 25-year resident's view, but the guest is lesser known and the show leans ideological at 131 minutes.",
-    "scored_at": "2026-12-25T11:40:52.678170+00:00"
+    "reason": "Firsthand China view from a long-time resident, though the framing is one-sided and the episode is long.",
+    "scored_at": "2027-01-02T11:39:28.184122+00:00"
   },
   "b74298b7f49e": {
-    "score": 55,
+    "score": 45,
     "category": "geopolitics",
     "filler": false,
-    "reason": "A geopolitics roundup on Cuba, Russia and China; relevant, but more headline coverage than deep analysis.",
-    "scored_at": "2026-12-25T11:40:52.678170+00:00"
+    "reason": "Cuba and Russia geopolitics breakdown, timely but a commentary-style show.",
+    "scored_at": "2027-01-02T11:39:28.184122+00:00"
   },
   "9396fc2e158b": {
     "score": 28,
@@ -9999,50 +9999,50 @@
     "score": 42,
     "category": "sports",
     "filler": false,
-    "reason": "Sports business angle on SailGP's growth, but a niche league and a promotional conversation.",
-    "scored_at": "2026-12-25T11:40:52.678170+00:00"
+    "reason": "SailGP revenue chief on building a league; niche sports business and not very sharp.",
+    "scored_at": "2027-01-02T11:39:28.184122+00:00"
   },
   "22602d381610": {
-    "score": 66,
+    "score": 78,
     "category": "ai",
     "filler": false,
-    "reason": "Bruce Schneier is a deep security expert on AI and power, in a Tyler-style vein; this is part 2.",
-    "scored_at": "2026-12-25T11:40:52.678170+00:00"
+    "reason": "Bruce Schneier, a deep security expert, on who controls AI and the rules he'd impose on Big Tech.",
+    "scored_at": "2027-01-02T11:39:28.184122+00:00"
   },
   "43f4f909198a": {
     "score": 40,
     "category": "sports",
     "filler": false,
-    "reason": "Year-in-review of sports media; the Netflix angle has some business interest, but it's light.",
-    "scored_at": "2026-12-25T11:40:52.678170+00:00"
+    "reason": "Sports media year-in-review touching Netflix and Fox; only loosely fits your sports-business interest.",
+    "scored_at": "2027-01-02T11:39:28.184122+00:00"
   },
   "8e4989e30e65": {
-    "score": 12,
+    "score": 15,
     "category": "news",
     "filler": true,
-    "reason": "A two-minute Japan headline roundup that only touches chips in passing.",
-    "scored_at": "2026-12-25T11:40:52.678170+00:00"
+    "reason": "Two-minute Japan headline digest; too thin to be worth a slot.",
+    "scored_at": "2027-01-02T11:39:28.184122+00:00"
   },
   "9d41b516501f": {
-    "score": 45,
+    "score": 46,
     "category": "business",
     "filler": false,
-    "reason": "Market wrap on AI chip export controls; relevant, but a daily markets recap.",
-    "scored_at": "2026-12-25T11:40:52.678170+00:00"
+    "reason": "Daily markets show on AI chip export controls and China retaliation; relevant but a routine briefing.",
+    "scored_at": "2027-01-02T11:39:28.184122+00:00"
   },
   "6cb3a48e2ba4": {
-    "score": 12,
+    "score": 10,
     "category": "news",
     "filler": true,
-    "reason": "A two-minute local headline roundup with little depth.",
-    "scored_at": "2026-12-25T11:40:52.678170+00:00"
+    "reason": "Two-minute local news digest with little substance for you.",
+    "scored_at": "2027-01-02T11:39:28.184122+00:00"
   },
   "7ce1b049062e": {
     "score": 40,
     "category": "sports",
     "filler": false,
-    "reason": "Sports business year in review at nearly two hours; too long for a niche interest.",
-    "scored_at": "2026-12-25T11:40:52.678170+00:00"
+    "reason": "A long top-10 sports business countdown plus Ian Eagle; probably too sprawling for you.",
+    "scored_at": "2027-01-02T11:39:28.184122+00:00"
   },
   "cd83a78f8bcc": {
     "score": 22,
@@ -10052,18 +10052,18 @@
     "scored_at": "2026-12-25T11:40:52.678170+00:00"
   },
   "bb099a4eebe8": {
-    "score": 40,
+    "score": 42,
     "category": "sports",
     "filler": false,
-    "reason": "Business of sports headlines with Derrick Rose, but it reads more as a sports-news roundup.",
-    "scored_at": "2026-12-25T11:40:52.678170+00:00"
+    "reason": "Derrick Rose on a new basketball league; some business angle but lightweight.",
+    "scored_at": "2027-01-02T11:39:28.184122+00:00"
   },
   "0130c5700b09": {
-    "score": 33,
+    "score": 38,
     "category": "sports",
     "filler": false,
-    "reason": "Curling league business is a niche topic, though short and well framed.",
-    "scored_at": "2026-12-25T11:40:52.678170+00:00"
+    "reason": "Business of launching a pro curling league; a niche topic that is a stretch for you.",
+    "scored_at": "2027-01-02T11:39:28.184122+00:00"
   },
   "32e176b897a6": {
     "score": 58,
@@ -10080,11 +10080,11 @@
     "scored_at": "2026-12-25T11:40:52.678170+00:00"
   },
   "925a8165cf76": {
-    "score": 40,
+    "score": 45,
     "category": "sports",
     "filler": false,
-    "reason": "A VC turned sports-team investor is interesting, but the 75 minutes lean niche.",
-    "scored_at": "2026-12-25T11:40:52.678170+00:00"
+    "reason": "VC Theresia Gouw on sports team investing; a business angle, but long and niche.",
+    "scored_at": "2027-01-02T11:39:28.184122+00:00"
   },
   "c3d16135270e": {
     "score": 35,
@@ -10094,25 +10094,25 @@
     "scored_at": "2026-12-25T11:40:52.678170+00:00"
   },
   "2da1329e8f01": {
-    "score": 32,
+    "score": 45,
     "category": "sports",
     "filler": false,
-    "reason": "A friendly owner interview on Vikings and Orlando branding, with little on corruption or culture.",
-    "scored_at": "2026-12-25T11:40:52.678170+00:00"
+    "reason": "Vikings owner Mark Wilf on his ownership strategy; a short, moderate sports-business listen.",
+    "scored_at": "2027-01-02T11:39:28.184122+00:00"
   },
   "ef1c084b3a91": {
     "score": 66,
     "category": "ai",
     "filler": false,
-    "reason": "Daniel Kokotajlo on AI risk fits your Christiano interest, though Piers Morgan's format is noisier and politics-heavy.",
-    "scored_at": "2026-12-25T11:40:52.678170+00:00"
+    "reason": "AI 2027 author Daniel Kokotajlo on AI risk and the Huang scandal, though Piers Morgan's format is noisy.",
+    "scored_at": "2027-01-02T11:39:28.184122+00:00"
   },
   "d3242aabcf87": {
-    "score": 50,
+    "score": 58,
     "category": "healthcare",
     "filler": false,
-    "reason": "Hospital leadership and trust-building is relevant to your health system work, but it's generic management advice with a lesser-known guest.",
-    "scored_at": "2026-12-25T11:40:52.678170+00:00"
+    "reason": "Hospital CEO on trust and empowering teams; useful for health system strategy, but leadership-generic.",
+    "scored_at": "2027-01-02T11:39:28.184122+00:00"
   },
   "bb920cd257a1": {
     "score": 30,
@@ -10136,32 +10136,32 @@
     "scored_at": "2026-12-25T17:16:19.592166+00:00"
   },
   "8bf2bd60c9ef": {
-    "score": 52,
+    "score": 44,
     "category": "sports",
     "filler": false,
-    "reason": "A business-of-sports roundup with ATP chair Gaudenzi, but lighter than Pablo Torre's corruption deep dives.",
-    "scored_at": "2026-12-25T17:16:19.592166+00:00"
+    "reason": "Business of sports weekly with Jake Paul and the ATP chair; only mildly on your sports-business lane.",
+    "scored_at": "2027-01-02T11:39:28.184122+00:00"
   },
   "905bac1c4bce": {
-    "score": 48,
+    "score": 38,
     "category": "business",
     "filler": false,
-    "reason": "Year-end investing recap touching AI IPOs, but generic stock-picking with no standout guest.",
-    "scored_at": "2026-12-26T11:09:46.272356+00:00"
+    "reason": "Year-end investing recap with some AI hype debate; mostly stock picking, not your core interest.",
+    "scored_at": "2027-01-02T11:39:28.184122+00:00"
   },
   "7d08f4ab83a2": {
-    "score": 30,
-    "category": "business",
-    "filler": true,
-    "reason": "A holiday classic rerun about a movie, off your core interests.",
-    "scored_at": "2026-12-26T11:09:46.272356+00:00"
-  },
-  "6002cf6e1ffd": {
-    "score": 15,
+    "score": 12,
     "category": "other",
     "filler": true,
-    "reason": "A re-air of a spoiler guide for a TV show, off-topic.",
-    "scored_at": "2026-12-26T11:09:46.272356+00:00"
+    "reason": "Holiday classic rerun about a movie, nothing new on your topics.",
+    "scored_at": "2027-01-02T11:39:28.184122+00:00"
+  },
+  "6002cf6e1ffd": {
+    "score": 8,
+    "category": "other",
+    "filler": true,
+    "reason": "Re-air of a game-themed guide with no new content for you.",
+    "scored_at": "2027-01-02T11:39:28.184122+00:00"
   },
   "b397fbda91dc": {
     "score": 66,
@@ -11457,5 +11457,145 @@
     "filler": false,
     "reason": "Dr. Anna Lembke is a real expert, and her surrender and grief angle touches equanimity, but it runs nearly two hours.",
     "scored_at": "2027-01-01T18:19:56.201871+00:00"
+  },
+  "7a53149d03cb": {
+    "score": 72,
+    "category": "ai",
+    "filler": false,
+    "reason": "Short, sharp look at how AI summaries are breaking web business models, with Reddit and Shopify as case studies.",
+    "scored_at": "2027-01-02T11:39:28.184122+00:00"
+  },
+  "5c76577dd512": {
+    "score": 42,
+    "category": "business",
+    "filler": false,
+    "reason": "Stock predictions with an AI and OpenAI IPO angle, but generic market talk you already get elsewhere.",
+    "scored_at": "2027-01-02T11:39:28.184122+00:00"
+  },
+  "14a3a31bd086": {
+    "score": 30,
+    "category": "business",
+    "filler": false,
+    "reason": "Founders book summary on Cormac McCarthy, a literary subject that is off-topic for you.",
+    "scored_at": "2027-01-02T11:39:28.184122+00:00"
+  },
+  "0276e0da1642": {
+    "score": 35,
+    "category": "geopolitics",
+    "filler": false,
+    "reason": "State-media style China business roundup with little depth on your interests.",
+    "scored_at": "2027-01-02T11:39:28.184122+00:00"
+  },
+  "709756be5453": {
+    "score": 45,
+    "category": "geopolitics",
+    "filler": false,
+    "reason": "Cuba and conflict-zone outlook with Sarah Bils, but a looser, less expert conversation.",
+    "scored_at": "2027-01-02T11:39:28.184122+00:00"
+  },
+  "5bbe9da84197": {
+    "score": 90,
+    "category": "geopolitics",
+    "filler": false,
+    "reason": "Dr. Sarah Paine on World War III warning signs; an automatic yes for you.",
+    "scored_at": "2027-01-02T11:39:28.184122+00:00"
+  },
+  "c418616948ea": {
+    "score": 52,
+    "category": "systems",
+    "filler": false,
+    "reason": "First principles thinking and decomposition, on-topic but from a generic self-improvement show.",
+    "scored_at": "2027-01-02T11:39:28.184122+00:00"
+  },
+  "38fda5cd2e03": {
+    "score": 40,
+    "category": "ai",
+    "filler": false,
+    "reason": "Bruce Schneier on AI and security is a great topic, but this is a Chinese-language clone.",
+    "scored_at": "2027-01-02T11:39:28.184122+00:00"
+  },
+  "d76b2b496fca": {
+    "score": 40,
+    "category": "news",
+    "filler": false,
+    "reason": "Daily news roundup on Cuba and Iran strikes; only partly a big-event explainer.",
+    "scored_at": "2027-01-02T11:39:28.184122+00:00"
+  },
+  "0894f42776ea": {
+    "score": 48,
+    "category": "news",
+    "filler": false,
+    "reason": "Short briefing on a possible second round of Iran strikes, a big Middle East story.",
+    "scored_at": "2027-01-02T11:39:28.184122+00:00"
+  },
+  "0a5ee615ffdb": {
+    "score": 28,
+    "category": "news",
+    "filler": false,
+    "reason": "Partisan media-mocking commentary, not the well-explained news you want.",
+    "scored_at": "2027-01-02T11:39:28.184122+00:00"
+  },
+  "317c3ec073d7": {
+    "score": 18,
+    "category": "news",
+    "filler": false,
+    "reason": "Partisan culture-war commentary outside your interests.",
+    "scored_at": "2027-01-02T11:39:28.184122+00:00"
+  },
+  "5056de8ad580": {
+    "score": 25,
+    "category": "news",
+    "filler": false,
+    "reason": "Daily partisan headline show, not the explained big-event news you prefer.",
+    "scored_at": "2027-01-02T11:39:28.184122+00:00"
+  },
+  "605ef1e8c618": {
+    "score": 20,
+    "category": "news",
+    "filler": false,
+    "reason": "Short partisan Trump reaction piece with little depth.",
+    "scored_at": "2027-01-02T11:39:28.184122+00:00"
+  },
+  "bcb5746e9219": {
+    "score": 30,
+    "category": "news",
+    "filler": false,
+    "reason": "Daily partisan news roundup; you only want big events explained in depth, and this is headline chatter.",
+    "scored_at": "2027-01-02T11:39:28.184122+00:00"
+  },
+  "7198a55df84b": {
+    "score": 27,
+    "category": "news",
+    "filler": false,
+    "reason": "Another daily Morning Joe headline hour with Cuba, Iran and Epstein talk, not deep explanation.",
+    "scored_at": "2027-01-02T11:39:28.184122+00:00"
+  },
+  "968e808e82f6": {
+    "score": 20,
+    "category": "news",
+    "filler": false,
+    "reason": "Opinionated daily political commentary, far from the expert-led geopolitics you like.",
+    "scored_at": "2027-01-02T11:39:28.184122+00:00"
+  },
+  "e7e27a76e9c9": {
+    "score": 14,
+    "category": "news",
+    "filler": false,
+    "reason": "Short partisan headline rant with little depth or expert insight.",
+    "scored_at": "2027-01-02T11:39:28.184122+00:00"
+  },
+  "1486cc5fb3f8": {
+    "score": 48,
+    "category": "sports",
+    "filler": false,
+    "reason": "Year-end business of sports recap covering the MLB lockout and the World Cup; decent but not exceptional.",
+    "scored_at": "2027-01-02T11:39:28.184122+00:00"
+  },
+  "905bd491fe3e": {
+    "score": 38,
+    "category": "news",
+    "filler": false,
+    "reason": "Daily news show with Peter Baker and Michael McFaul, but still mostly a headline roundup.",
+    "scored_at": "2027-01-02T11:39:28.184122+00:00"
   }
 }

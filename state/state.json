@@ -986,13 +986,6 @@
   },
   "health": [
     {
-      "date": "2026-12-18T11:00:27.179488+00:00",
-      "claude_ok": true,
-      "sent": 0,
-      "failed_feeds": [],
-      "problem": null
-    },
-    {
       "date": "2026-12-19T04:59:19.367175+00:00",
       "claude_ok": true,
       "sent": 0,
@@ -1204,6 +1197,13 @@
       "sent": 0,
       "failed_feeds": [],
       "problem": null
+    },
+    {
+      "date": "2027-01-02T11:39:28.184122+00:00",
+      "claude_ok": true,
+      "sent": 1,
+      "failed_feeds": [],
+      "problem": null
     }
   ],
   "feedback": [
@@ -1356,11 +1356,13 @@
     ]
   },
   "last_run": {
-    "at": "2027-01-01T18:19:56.201871+00:00",
+    "at": "2027-01-02T11:39:28.184122+00:00",
     "dry_run": false,
-    "candidates": 402,
-    "scored": 8,
-    "changes": [],
+    "candidates": 407,
+    "scored": 81,
+    "changes": [
+      "sent (best available, score 93): Prof G Markets / Cal Newport: The AI Industry Is Betting On The Wrong Kind Of AI"
+    ],
     "errors": []
   },
   "checkin_meta": {
